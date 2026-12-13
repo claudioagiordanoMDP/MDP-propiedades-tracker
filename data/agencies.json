@@ -1,0 +1,289 @@
+{
+  "source": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
+  "updated_at": "2026-12-13T20:26:14.127456+00:00",
+  "total_fichas_found": 40,
+  "total_agencies": 40,
+  "agencies_with_website": 40,
+  "agencies": [
+    {
+      "name": "Alejandro Martínez Bienes Raices",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/alejandro-martinez-bienes-raices-mar-del-plata/",
+      "website": "https://www.alefmartinez.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Allende Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/allende-propiedades-mar-del-plata/",
+      "website": "https://allendepropiedades.com.ar/",
+      "platform": "wordpress",
+      "has_sitemap": true
+    },
+    {
+      "name": "Alonso Chapadmalal S.A.",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/alonso-chapadmalal-s-a-mar-del-plata/",
+      "website": "https://www.alonsochapadmalal.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Aramayo Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/aramayo-propiedades-mar-del-plata/",
+      "website": "https://aramayopropiedades.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Arbini Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/arbini-propiedades-mar-del-plata/",
+      "website": "http://arbinipropiedades.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Auzmendia Pernice Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/auzmendia-pernice-inmobiliaria-mar-del-plata/",
+      "website": "https://www.auzmendiaperniceinmobiliaria.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": true
+    },
+    {
+      "name": "BIANCHIVENDE",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/bianchivende-mar-del-plata/",
+      "website": "https://bianchivende.com/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Cecilia Martini Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cecilia-martini-inmobiliaria-mar-del-plata/",
+      "website": "https://www.ceciliamartini.com/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Certiat Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/certiat-propiedades-mar-del-plata/",
+      "website": "http://certiatpropiedades.com.ar/",
+      "platform": "generic",
+      "has_sitemap": false
+    },
+    {
+      "name": "Damián Fernández Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/damian-fernandez-inmobiliaria-mar-del-plata/",
+      "website": "https://www.damianfernandez.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "DEL VALLE estudio inmobiliario (reg 2886)",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-valle-estudio-inmobiliario-reg-2886-mar-del-plata/",
+      "website": "https://www.estudiodelvalle.com.ar/",
+      "platform": "generic",
+      "has_sitemap": false
+    },
+    {
+      "name": "Eduardo Ciriza & Asoc",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/eduardo-ciriza-asoc-mar-del-plata/",
+      "website": "https://www.eduardociriza.com/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Emmanuel Jara Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/emmanuel-jara-propiedades-mar-del-plata/",
+      "website": "http://www.jarapropiedades.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Fernando Bressi Estudio Inmobiliario",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/fernando-bressi-estudio-inmobiliario-mar-del-plata/",
+      "website": "https://www.fernandobressi.com/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Filippini Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/filippini-propiedades-mar-del-plata/",
+      "website": "https://filippiniprop.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "GAMA Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gama-inmobiliaria-mar-del-plata/",
+      "website": "https://gama-inmobiliaria.com.ar/",
+      "platform": "nextjs",
+      "has_sitemap": true
+    },
+    {
+      "name": "Girard Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/girard-propiedades-mar-del-plata/",
+      "website": "https://www.girardpropiedades.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Grupo Garcia S.R.L",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/grupo-garcia-s-r-l-mar-del-plata/",
+      "website": "https://www.garciapropiedades.com.ar/",
+      "platform": "xintel",
+      "has_sitemap": false
+    },
+    {
+      "name": "Gustavo Teruel Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gustavo-teruel-inmobiliaria-mar-del-plata/",
+      "website": "https://gustavoteruel.com/",
+      "platform": "wordpress",
+      "has_sitemap": true
+    },
+    {
+      "name": "Herreros Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/herreros-propiedades-mar-del-plata/",
+      "website": "https://herrerosprop.com/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Indra Persic Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/indra-persic-propiedades-mar-del-plata/",
+      "website": "https://www.indrapersicpropiedades.com/",
+      "platform": "wordpress",
+      "has_sitemap": true
+    },
+    {
+      "name": "Inmobiliaria Dal Molin",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-dal-molin-mar-del-plata/",
+      "website": "https://www.alejandradalmolin.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Introcaso Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/introcaso-propiedades-mar-del-plata/",
+      "website": "https://www.introcasopropiedades.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Leila Montenegro Bienes Raices",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/leila-montenegro-bienes-raices-mar-del-plata/",
+      "website": "https://leilamontenegro.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Matías Sosa Broker Inmobiliario",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/matias-sosa-broker-inmobiliario-mar-del-plata/",
+      "website": "https://www.matiassosa.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "MELINA ACAMPORA PROPIEDADES",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
+      "website": "https://www.melinaacamporapropiedades.com/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "NEP Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nep-inmobiliaria-mar-del-plata/",
+      "website": "https://nepinmobiliaria.com/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Nizzi Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nizzi-propiedades-mar-del-plata/",
+      "website": "https://www.nizzipropiedades.com/",
+      "platform": "nextjs",
+      "has_sitemap": true
+    },
+    {
+      "name": "Parodi Giaquinta Propiedades Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/parodi-giaquinta-propiedades-inmobiliaria-mar-del-plata/",
+      "website": "http://www.parodigiaquinta.com/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "PROPIEDADES OLIVERA",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/propiedades-olivera-mar-del-plata/",
+      "website": "https://propiedadesolivera.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Re/Max Arena",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/re-max-arena-mar-del-plata/",
+      "website": "https://remax-arena.com.ar/",
+      "platform": "wordpress",
+      "has_sitemap": true
+    },
+    {
+      "name": "Redondo Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/redondo-inmobiliaria-mar-del-plata/",
+      "website": "https://www.redondo.com.ar/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "RUGER NEGOCIOS INMOBILIARIOS",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/ruger-negocios-inmobiliarios-mar-del-plata/",
+      "website": "https://www.matiasrugerpropiedades.com/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Sauce Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/sauce-propiedades-mar-del-plata/",
+      "website": "https://www.saucepropiedades.com/",
+      "platform": "generic",
+      "has_sitemap": false
+    },
+    {
+      "name": "Suaznabal Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/suaznabal-propiedades-mar-del-plata/",
+      "website": "https://www.suaznabalpropiedades.com/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Suyai Anglada Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/suyai-anglada-propiedades-mar-del-plata/",
+      "website": "https://www.suyaiangladapropiedades.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "Tormes Propiedades",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tormes-propiedades-mar-del-plata/",
+      "website": "https://www.tormespropiedades.com/",
+      "platform": "tokko",
+      "has_sitemap": false
+    },
+    {
+      "name": "TORRES INMOBILIARIA",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/torres-inmobiliaria-mar-del-plata/",
+      "website": "https://torresmardelplata.inmo.co/",
+      "platform": "sitemap",
+      "has_sitemap": true
+    },
+    {
+      "name": "Turdo Group Inmobiliaria",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/turdo-group-inmobiliaria-mar-del-plata/",
+      "website": "https://www.turdogroup.com/",
+      "platform": "tokko",
+      "has_sitemap": true
+    },
+    {
+      "name": "VAN GOOL Bienes Raices",
+      "ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/van-gool-bienes-raices-mar-del-plata/",
+      "website": "http://www.vangool.com.ar/",
+      "platform": "tokko",
+      "has_sitemap": false
+    }
+  ]
+}

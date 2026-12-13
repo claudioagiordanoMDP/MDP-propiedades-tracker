@@ -1,0 +1,269 @@
+const DATA_URL = "./data/properties.json";
+const STATUS_URL = "./data/status.json";
+const AUTO_RELOAD_MS = 5 * 60 * 1000; // Refresca la vista cada 5 min para tomar nuevas corridas horarias
+
+let allProperties = [];
+let modalPhotos = [];
+let modalPhotoIndex = 0;
+
+const els = {
+  lastUpdated: document.getElementById("last-updated"),
+  statMatches: document.getElementById("stat-matches"),
+  statAgencies: document.getElementById("stat-agencies"),
+  statPages: document.getElementById("stat-pages"),
+  statAvgPrice: document.getElementById("stat-avg-price"),
+  searchInput: document.getElementById("search-input"),
+  typeFilter: document.getElementById("type-filter"),
+  sortSelect: document.getElementById("sort-select"),
+  tbody: document.getElementById("properties-tbody"),
+  btnRefresh: document.getElementById("btn-refresh"),
+  btnCoverage: document.getElementById("btn-coverage"),
+  photoModal: document.getElementById("photo-modal"),
+  photoModalClose: document.getElementById("photo-modal-close"),
+  photoModalTitle: document.getElementById("photo-modal-title"),
+  photoModalImg: document.getElementById("photo-modal-img"),
+  photoPrev: document.getElementById("photo-prev"),
+  photoNext: document.getElementById("photo-next"),
+  photoCounter: document.getElementById("photo-counter"),
+  coverageModal: document.getElementById("coverage-modal"),
+  coverageModalClose: document.getElementById("coverage-modal-close"),
+  coverageSummary: document.getElementById("coverage-summary"),
+  coverageTbody: document.getElementById("coverage-tbody"),
+};
+
+function formatUSD(amount) {
+  if (!amount && amount !== 0) return "Consultar";
+  return "USD " + Number(amount).toLocaleString("es-AR");
+}
+
+function formatArgentinaDate(isoStr) {
+  if (!isoStr) return "Sin datos";
+  try {
+    const dt = new Date(isoStr);
+    return new Intl.DateTimeFormat("es-AR", {
+      timeZone: "America/Argentina/Buenos_Aires",
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    }).format(dt) + " hs";
+  } catch {
+    return isoStr;
+  }
+}
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function openPhotoModal(photos, title) {
+  if (!photos || !photos.length) return;
+  modalPhotos = photos;
+  modalPhotoIndex = 0;
+  els.photoModalTitle.textContent = title || "Fotos de la propiedad";
+  renderModalPhoto();
+  els.photoModal.classList.remove("hidden");
+}
+
+function renderModalPhoto() {
+  els.photoModalImg.src = modalPhotos[modalPhotoIndex];
+  els.photoCounter.textContent = `Foto ${modalPhotoIndex + 1} de ${modalPhotos.length}`;
+  els.photoPrev.style.visibility = modalPhotos.length > 1 ? "visible" : "hidden";
+  els.photoNext.style.visibility = modalPhotos.length > 1 ? "visible" : "hidden";
+}
+
+function renderTable() {
+  const q = els.searchInput.value.trim().toLowerCase();
+  const typeVal = els.typeFilter.value;
+  const sortVal = els.sortSelect.value;
+
+  let filtered = allProperties.filter((p) => {
+    if (typeVal && p.property_type !== typeVal) return false;
+    if (q) {
+      const hay = `${p.address || ""} ${p.title || ""} ${p.seller || ""} ${p.agency_name || ""} ${p.property_type || ""}`.toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  filtered.sort((a, b) => {
+    if (sortVal === "price-desc") return (b.price_usd || 0) - (a.price_usd || 0);
+    if (sortVal === "area-desc") return (b.built_area_m2 || 0) - (a.built_area_m2 || 0);
+    if (sortVal === "agency-asc") return (a.seller || "").localeCompare(b.seller || "", "es");
+    return (a.price_usd || 0) - (b.price_usd || 0);
+  });
+
+  if (!filtered.length) {
+    els.tbody.innerHTML = `
+      <tr>
+        <td colspan="5" class="empty-state">
+          No hay propiedades que coincidan con el filtro actual.
+        </td>
+      </tr>
+    `;
+    return;
+  }
+
+  els.tbody.innerHTML = filtered
+    .map((p, idx) => {
+      const photos = Array.isArray(p.photos) ? p.photos : [];
+      const photoCell = photos.length
+        ? `<button class="photo-thumb-btn" type="button" data-idx="${idx}" title="Ampliar fotos">
+             <img src="${escapeHtml(photos[0])}" alt="Foto de ${escapeHtml(p.address)}" loading="lazy" />
+             ${photos.length > 1 ? `<span class="photo-badge">+${photos.length - 1}</span>` : ""}
+           </button>`
+        : `<div class="no-photo">Sin foto</div>`;
+
+      const showTitleSub =
+        p.title && p.address && p.title.toLowerCase() !== p.address.toLowerCase();
+
+      const fichaLink = p.agency_ficha_url
+        ? `<a class="seller-link" href="${escapeHtml(p.agency_ficha_url)}" target="_blank" rel="noopener noreferrer">Ficha en directorio ↗</a>`
+        : "";
+
+      return `
+        <tr>
+          <td class="col-photos">${photoCell}</td>
+          <td class="col-address">
+            <div class="address-main">${escapeHtml(p.address || p.title)}</div>
+            ${showTitleSub ? `<div class="address-sub">${escapeHtml(p.title)}</div>` : ""}
+            <div class="meta-pills">
+              <span class="meta-pill">${escapeHtml(p.property_type)}</span>
+              <span class="meta-pill">${p.bedrooms} dorm.</span>
+              <span class="meta-pill">${p.garages} coch.</span>
+              <span class="meta-pill">${p.built_area_m2} m² cub.</span>
+              <span class="meta-pill ok">Patio</span>
+              <span class="meta-pill ok">Apto crédito</span>
+            </div>
+          </td>
+          <td class="col-price">
+            <div class="price-value">${formatUSD(p.price_usd)}</div>
+          </td>
+          <td class="col-seller">
+            <div class="seller-name">${escapeHtml(p.seller || p.agency_name)}</div>
+            ${fichaLink}
+          </td>
+          <td class="col-link">
+            <a class="btn-primary" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
+              Ver propiedad ↗
+            </a>
+          </td>
+        </tr>
+      `;
+    })
+    .join("");
+
+  // Vincular botones de fotos
+  els.tbody.querySelectorAll(".photo-thumb-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const item = filtered[Number(btn.dataset.idx)];
+      openPhotoModal(item.photos, item.address || item.title);
+    });
+  });
+}
+
+async function loadProperties() {
+  try {
+    const resp = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
+    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+    const data = await resp.json();
+
+    allProperties = Array.isArray(data.properties) ? data.properties : [];
+    els.lastUpdated.textContent = formatArgentinaDate(data.updated_at);
+
+    const st = data.stats || {};
+    els.statMatches.textContent = allProperties.length.toLocaleString("es-AR");
+    els.statAgencies.textContent = `${st.agencies_responded ?? 0} / ${st.agencies_scanned ?? 0}`;
+    els.statPages.textContent = (st.property_pages_checked ?? 0).toLocaleString("es-AR");
+
+    if (allProperties.length) {
+      const avg = Math.round(
+        allProperties.reduce((acc, p) => acc + (p.price_usd || 0), 0) / allProperties.length
+      );
+      els.statAvgPrice.textContent = formatUSD(avg);
+    } else {
+      els.statAvgPrice.textContent = "—";
+    }
+
+    renderTable();
+  } catch (err) {
+    els.tbody.innerHTML = `
+      <tr>
+        <td colspan="5" class="empty-state">
+          No se pudieron cargar los datos todavía (${escapeHtml(err.message)}).
+        </td>
+      </tr>
+    `;
+  }
+}
+
+async function openCoverageModal() {
+  els.coverageModal.classList.remove("hidden");
+  els.coverageSummary.textContent = "Cargando detalle...";
+  els.coverageTbody.innerHTML = "";
+
+  try {
+    const resp = await fetch(`${STATUS_URL}?t=${Date.now()}`, { cache: "no-store" });
+    const data = await resp.json();
+    const s = data.summary || {};
+    els.coverageSummary.textContent =
+      `Directorio Mar del Plata: ${s.directory_agencies_total ?? 0} inmobiliarias · ` +
+      `${s.agencies_with_website ?? 0} con sitio propio · ` +
+      `${s.agencies_responded ?? 0} respondieron en la última corrida.`;
+
+    const rows = Array.isArray(data.agencies) ? data.agencies : [];
+    els.coverageTbody.innerHTML = rows
+      .map(
+        (r) => `
+          <tr>
+            <td>${r.website ? `<a href="${escapeHtml(r.website)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.name)}</a>` : escapeHtml(r.name)}</td>
+            <td>${escapeHtml(r.platform || "—")}</td>
+            <td>${escapeHtml(r.status)}</td>
+            <td>${r.checked ?? 0}</td>
+            <td><strong>${r.matches ?? 0}</strong></td>
+          </tr>
+        `
+      )
+      .join("");
+  } catch (err) {
+    els.coverageSummary.textContent = `No se pudo cargar el detalle de cobertura (${err.message}).`;
+  }
+}
+
+els.searchInput.addEventListener("input", renderTable);
+els.typeFilter.addEventListener("change", renderTable);
+els.sortSelect.addEventListener("change", renderTable);
+els.btnRefresh.addEventListener("click", loadProperties);
+els.btnCoverage.addEventListener("click", openCoverageModal);
+
+els.photoModalClose.addEventListener("click", () => els.photoModal.classList.add("hidden"));
+els.coverageModalClose.addEventListener("click", () => els.coverageModal.classList.add("hidden"));
+els.photoPrev.addEventListener("click", () => {
+  modalPhotoIndex = (modalPhotoIndex - 1 + modalPhotos.length) % modalPhotos.length;
+  renderModalPhoto();
+});
+els.photoNext.addEventListener("click", () => {
+  modalPhotoIndex = (modalPhotoIndex + 1) % modalPhotos.length;
+  renderModalPhoto();
+});
+
+[els.photoModal, els.coverageModal].forEach((modal) => {
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) modal.classList.add("hidden");
+  });
+});
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") {
+    els.photoModal.classList.add("hidden");
+    els.coverageModal.classList.add("hidden");
+  }
+});
+
+loadProperties();
+setInterval(loadProperties, AUTO_RELOAD_MS);

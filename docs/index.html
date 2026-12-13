@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Propiedades en Venta · Mar del Plata (Actualización Horaria)</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>Propiedades en Venta · Mar del Plata</h1>
+        <p class="subtitle">
+          Monitoreo automático cada hora a partir de las inmobiliarias de
+          <a href="https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/" target="_blank" rel="noopener noreferrer">
+            estudioinmobiliariopropiedades.com.ar
+          </a>
+        </p>
+      </div>
+      <div class="update-box">
+        <span class="live-dot" aria-hidden="true"></span>
+        <div>
+          <div class="update-label">Última actualización</div>
+          <div id="last-updated" class="update-time">Cargando...</div>
+        </div>
+        <button id="btn-refresh" class="btn-secondary" type="button" title="Recargar datos">
+          Actualizar
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="criteria-bar" aria-label="Criterios de búsqueda activos">
+      <span class="chip chip-primary">Venta</span>
+      <span class="chip">Casa · Chalet · PH · Dúplex · Tríplex</span>
+      <span class="chip">USD 70.000 – 140.000</span>
+      <span class="chip">Mar del Plata</span>
+      <span class="chip">≥ 2 dormitorios</span>
+      <span class="chip">≥ 1 cochera</span>
+      <span class="chip">≥ 70 m² cubiertos</span>
+      <span class="chip">Con patio</span>
+      <span class="chip chip-accent">Apto crédito</span>
+    </section>
+
+    <section class="stats-grid" aria-label="Resumen de recolección">
+      <div class="stat-card">
+        <div class="stat-value" id="stat-matches">—</div>
+        <div class="stat-label">Propiedades encontradas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-agencies">—</div>
+        <div class="stat-label">Inmobiliarias relevadas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-pages">—</div>
+        <div class="stat-label">Fichas analizadas</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="stat-avg-price">—</div>
+        <div class="stat-label">Precio promedio (USD)</div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="Filtros rápidos">
+      <input
+        id="search-input"
+        type="search"
+        placeholder="Buscar por dirección, barrio o inmobiliaria..."
+        aria-label="Buscar por dirección, barrio o inmobiliaria"
+      />
+      <select id="type-filter" aria-label="Filtrar por tipo de propiedad">
+        <option value="">Todos los tipos</option>
+        <option value="Casa">Casa</option>
+        <option value="Chalet">Chalet</option>
+        <option value="PH">PH</option>
+        <option value="Duplex">Dúplex</option>
+        <option value="Triplex">Tríplex</option>
+      </select>
+      <select id="sort-select" aria-label="Ordenar resultados">
+        <option value="price-asc">Menor precio primero</option>
+        <option value="price-desc">Mayor precio primero</option>
+        <option value="area-desc">Mayor superficie (m²)</option>
+        <option value="agency-asc">Inmobiliaria (A–Z)</option>
+      </select>
+      <button id="btn-coverage" class="btn-secondary" type="button">
+        Ver cobertura
+      </button>
+    </section>
+
+    <section class="table-card">
+      <div class="table-wrapper">
+        <table id="properties-table">
+          <thead>
+            <tr>
+              <th class="col-photos">Fotos</th>
+              <th class="col-address">Dirección</th>
+              <th class="col-price">Costo</th>
+              <th class="col-seller">Inmobiliaria o Dueño</th>
+              <th class="col-link">Enlace</th>
+            </tr>
+          </thead>
+          <tbody id="properties-tbody">
+            <tr>
+              <td colspan="5" class="empty-state">Cargando propiedades...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Modal Lightbox de fotos -->
+  <div id="photo-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Galería de fotos">
+    <div class="modal-content photo-modal-content">
+      <button id="photo-modal-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <h2 id="photo-modal-title"></h2>
+      <div class="photo-viewer">
+        <button id="photo-prev" class="nav-btn" type="button" aria-label="Foto anterior">‹</button>
+        <img id="photo-modal-img" src="" alt="Foto de la propiedad" />
+        <button id="photo-next" class="nav-btn" type="button" aria-label="Foto siguiente">›</button>
+      </div>
+      <div id="photo-counter" class="photo-counter"></div>
+    </div>
+  </div>
+
+  <!-- Modal de Cobertura de Inmobiliarias -->
+  <div id="coverage-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Cobertura de inmobiliarias">
+    <div class="modal-content coverage-modal-content">
+      <button id="coverage-modal-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <h2>Cobertura de inmobiliarias de Mar del Plata</h2>
+      <p id="coverage-summary" class="subtitle"></p>
+      <div class="coverage-table-wrap">
+        <table class="mini-table">
+          <thead>
+            <tr>
+              <th>Inmobiliaria</th>
+              <th>Plataforma</th>
+              <th>Estado</th>
+              <th>Fichas</th>
+              <th>Coincidencias</th>
+            </tr>
+          </thead>
+          <tbody id="coverage-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      Actualización automática cada 60 minutos mediante GitHub Actions · Los enlaces dirigen a las publicaciones originales de cada inmobiliaria.
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
