@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T20:56:57.672725+00:00",
+  "updated_at": "2026-12-13T21:50:08.204977+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -24,9 +24,9 @@
     "directory_agencies_total": 17,
     "agencies_with_website": 17,
     "agencies_scanned": 17,
-    "agencies_responded": 13,
-    "property_pages_checked": 235,
-    "matches_found": 11
+    "agencies_responded": 12,
+    "property_pages_checked": 210,
+    "matches_found": 10
   },
   "properties": [
     {
@@ -256,29 +256,6 @@
         "https://static.tokkobroker.com/pictures/7598485_62865823863095162087861266926713910121253577946786366298447017219170149820293.jpeg",
         "https://static.tokkobroker.com/pictures/7598485_80752098798806585067606182514064839447098652444287212608712091494362808314591.jpeg",
         "https://static.tokkobroker.com/pictures/7598485_21878053072983890994020975541207542403404428009350349755598235525580629983051.jpeg"
-      ],
-      "first_seen_at": "2026-12-13T20:56:57.672725+00:00"
-    },
-    {
-      "url": "https://www.alejandradalmolin.com.ar/p/8565648-PH-en-Venta-en-La-Perla-Misiones-471",
-      "title": "Alejandradalmolin.com - PH en Venta en La Perla - Misiones 471",
-      "property_type": "PH",
-      "price_usd": 136000,
-      "address": "Misiones 471",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 90,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Dal Molin",
-      "agency_name": "Inmobiliaria Dal Molin",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-dal-molin-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8565648_96612447419524003226226160523262587290617485873669301308746742938307176418503_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/11335_Inmobiliaria%20Dal%20Molin/Recurso%2041%40300x.png",
-        "https://static.tokkobroker.com/pictures/8565648_96612447419524003226226160523262587290617485873669301308746742938307176418503.jpg",
-        "https://static.tokkobroker.com/pictures/8565648_22448923054496524595704698507919000964163250054535348875684671087363370061266.jpg",
-        "https://static.tokkobroker.com/pictures/8565648_53776430479296330723656203188205646374124682019544680824060284331751435777400.jpg"
       ],
       "first_seen_at": "2026-12-13T20:56:57.672725+00:00"
     }
