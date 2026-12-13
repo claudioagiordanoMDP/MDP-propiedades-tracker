@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13T22:22:11.108223+00:00",
+  "updated_at": "2026-12-13T22:50:36.012887+00:00",
   "summary": {
     "directory_agencies_total": 100,
     "agencies_with_website": 100,
     "agencies_scanned": 100,
-    "agencies_responded": 72,
-    "property_pages_checked": 1370,
+    "agencies_responded": 73,
+    "property_pages_checked": 1395,
     "matches_found": 69
   },
   "agencies": [
@@ -597,8 +597,8 @@
       "name": "Oteiza Propiedades",
       "website": "http://www.oteizapropiedades.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 25,
       "matches": 0
     },
     {

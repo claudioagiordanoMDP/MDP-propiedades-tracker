@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:22:11.108223+00:00",
+  "updated_at": "2026-12-13T22:50:36.012887+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -24,8 +24,8 @@
     "directory_agencies_total": 100,
     "agencies_with_website": 100,
     "agencies_scanned": 100,
-    "agencies_responded": 72,
-    "property_pages_checked": 1370,
+    "agencies_responded": 73,
+    "property_pages_checked": 1395,
     "matches_found": 69
   },
   "properties": [
