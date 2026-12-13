@@ -1,14 +1,30 @@
 {
-  "updated_at": "2026-12-13T21:50:08.204977+00:00",
+  "updated_at": "2026-12-13T22:22:11.108223+00:00",
   "summary": {
-    "directory_agencies_total": 17,
-    "agencies_with_website": 17,
-    "agencies_scanned": 17,
-    "agencies_responded": 12,
-    "property_pages_checked": 210,
-    "matches_found": 10
+    "directory_agencies_total": 100,
+    "agencies_with_website": 100,
+    "agencies_scanned": 100,
+    "agencies_responded": 72,
+    "property_pages_checked": 1370,
+    "matches_found": 69
   },
   "agencies": [
+    {
+      "name": "Aiello Propiedades",
+      "website": "https://aiellopropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Alberca Propiedades",
+      "website": "https://albercapropiedades.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
     {
       "name": "Alejandro Martínez Bienes Raices",
       "website": "https://www.alefmartinez.com.ar/",
@@ -18,9 +34,33 @@
       "matches": 0
     },
     {
+      "name": "Allende Propiedades",
+      "website": "https://allendepropiedades.com.ar/",
+      "platform": "wordpress",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Alonso Chapadmalal S.A.",
+      "website": "https://www.alonsochapadmalal.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Angel D'Antonio Propiedades",
+      "website": "http://angeldantonio.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
       "name": "Aramayo Propiedades",
       "website": "https://aramayopropiedades.com.ar/",
-      "platform": "generic",
+      "platform": "sitemap",
       "status": "no_candidates",
       "checked": 0,
       "matches": 0
@@ -34,11 +74,67 @@
       "matches": 0
     },
     {
+      "name": "Auzmendia Pernice Inmobiliaria",
+      "website": "https://www.auzmendiaperniceinmobiliaria.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 1
+    },
+    {
+      "name": "Bellucci Brokers Inmobiliarios",
+      "website": "https://www.belluccipropiedades.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 19,
+      "matches": 0
+    },
+    {
+      "name": "BIANCHIVENDE",
+      "website": "https://bianchivende.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 1,
+      "matches": 0
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://cabrerapropmdq.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 14,
+      "matches": 0
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://www.cabrerapropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 3
+    },
+    {
+      "name": "Carla Guzmán Propiedades",
+      "website": "http://www.carlaguzman.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 22,
+      "matches": 2
+    },
+    {
       "name": "Cecilia Martini Inmobiliaria",
       "website": "https://www.ceciliamartini.com/",
       "platform": "tokko",
       "status": "ok",
       "checked": 14,
+      "matches": 0
+    },
+    {
+      "name": "Cecilia Rodríguez Propiedades",
+      "website": "https://crpropiedades.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -50,11 +146,83 @@
       "matches": 0
     },
     {
+      "name": "Contreras Gonzalez",
+      "website": "https://www.contrerasgonzalez.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 6
+    },
+    {
+      "name": "Costa Galli Propiedades .",
+      "website": "https://www.costagalliprop.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "D'Angelo Propiedades",
+      "website": "https://www.dangelopropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Damián Fernández Inmobiliaria",
+      "website": "https://www.damianfernandez.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 8
+    },
+    {
+      "name": "Dardo Propiedades",
+      "website": "https://www.dardopropiedades.com/",
+      "platform": "wordpress",
+      "status": "ok",
+      "checked": 25,
+      "matches": 5
+    },
+    {
       "name": "DEL VALLE estudio inmobiliario (reg 2886)",
       "website": "https://www.estudiodelvalle.com.ar/",
       "platform": "generic",
       "status": "ok",
       "checked": 1,
+      "matches": 0
+    },
+    {
+      "name": "Demaio Inmobiliaria",
+      "website": "https://www.inmobiliariademaio.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 9,
+      "matches": 0
+    },
+    {
+      "name": "Echeverría Propiedades",
+      "website": "https://echeverriaprop.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 22,
+      "matches": 3
+    },
+    {
+      "name": "Eduardo Ciriza & Asoc",
+      "website": "https://www.eduardociriza.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 22,
+      "matches": 6
+    },
+    {
+      "name": "Emmanuel Jara Propiedades",
+      "website": "http://www.jarapropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 14,
       "matches": 0
     },
     {
@@ -66,11 +234,107 @@
       "matches": 0
     },
     {
+      "name": "Escribano Propiedades",
+      "website": "https://www.escribanopropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Espatolero & Lorenzo Propiedades",
+      "website": "https://www.espatolerolorenzo.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Fassio Propiedades",
+      "website": "https://www.fassiopropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Fernanda Artuso Propiedades",
+      "website": "https://www.fernandaartuso.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 2
+    },
+    {
+      "name": "Fernando Bressi Estudio Inmobiliario",
+      "website": "https://www.fernandobressi.com/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 17,
+      "matches": 0
+    },
+    {
+      "name": "Filippini Propiedades",
+      "website": "https://filippiniprop.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Fontana Propiedades",
+      "website": "https://www.fontanapropiedades.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 19,
+      "matches": 0
+    },
+    {
+      "name": "Fortunato Propiedades",
+      "website": "https://www.fortunatopropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Gago Estudio Inmobiliario",
+      "website": "https://www.gagopropiedades.com/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 1
+    },
+    {
       "name": "GAMA Inmobiliaria",
       "website": "https://gama-inmobiliaria.com.ar/",
       "platform": "nextjs",
       "status": "ok",
       "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Ganim Estudio Inmobiliario",
+      "website": "https://ganimestudioinmobiliario.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 1,
+      "matches": 0
+    },
+    {
+      "name": "Girard Propiedades",
+      "website": "https://www.girardpropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Giromini soluciones inmobiliarias",
+      "website": "https://www.girominipropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 22,
       "matches": 0
     },
     {
@@ -82,6 +346,14 @@
       "matches": 0
     },
     {
+      "name": "Guillermo Castro Negocios Inmobiliarios",
+      "website": "http://guillermocastro.net/",
+      "platform": "wordpress",
+      "status": "ok",
+      "checked": 15,
+      "matches": 0
+    },
+    {
       "name": "Gustavo Teruel Inmobiliaria",
       "website": "https://gustavoteruel.com/",
       "platform": "wordpress",
@@ -90,11 +362,75 @@
       "matches": 0
     },
     {
+      "name": "Gómez Propiedades Mar del Plata",
+      "website": "https://www.gomezpropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Herreros Propiedades",
+      "website": "https://herrerosprop.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Indra Persic Propiedades",
+      "website": "https://www.indrapersicpropiedades.com/",
+      "platform": "wordpress",
+      "status": "ok",
+      "checked": 11,
+      "matches": 0
+    },
+    {
       "name": "Inmobiliaria Dal Molin",
       "website": "https://www.alejandradalmolin.com.ar/",
       "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 1
+    },
+    {
+      "name": "Inmobiliaria LEO",
+      "website": "https://inmobiliaria-leo.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 2
+    },
+    {
+      "name": "Inmobiliaria López Ruiz",
+      "website": "https://inmobiliarialopezruiz.com.ar/",
+      "platform": "sitemap",
       "status": "no_candidates",
       "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Inmobiliaria Marcote Propiedades.",
+      "website": "https://www.inmobiliariamarcote.com.ar/",
+      "platform": "wordpress",
+      "status": "ok",
+      "checked": 11,
+      "matches": 0
+    },
+    {
+      "name": "Inmobiliaria Prokes",
+      "website": "http://www.inmobiprokes.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 1,
+      "matches": 0
+    },
+    {
+      "name": "Inmobiliaria y administración San Jorge Propiedades",
+      "website": "http://propiedadessanjorge.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 14,
       "matches": 0
     },
     {
@@ -103,7 +439,71 @@
       "platform": "tokko",
       "status": "ok",
       "checked": 25,
-      "matches": 2
+      "matches": 1
+    },
+    {
+      "name": "Karina Diaz",
+      "website": "https://karinadiazprop.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "La Plata Propiedades",
+      "website": "https://www.laplatapropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 15,
+      "matches": 0
+    },
+    {
+      "name": "Lazzaro Propiedades",
+      "website": "https://www.lazzaropropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 2,
+      "matches": 0
+    },
+    {
+      "name": "Leila Montenegro Bienes Raices",
+      "website": "https://leilamontenegro.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 1,
+      "matches": 0
+    },
+    {
+      "name": "Leonardo J. Penna Propiedades",
+      "website": "https://pennapropiedades.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Liliana Armanelli Propiedades",
+      "website": "https://lilianaarmanellipropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Lombardo Propiedades",
+      "website": "https://www.lombardopropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Marsico Inmobiliaria",
+      "website": "https://marsicoinmobiliaria.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "Matías Sosa Broker Inmobiliario",
@@ -114,12 +514,164 @@
       "matches": 0
     },
     {
+      "name": "Mazza Propiedades",
+      "website": "https://www.mazzapropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "MC INMOBILIARIA",
+      "website": "https://mcinmobiliaria.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Mc Innes Propiedades",
+      "website": "https://mcinnesprop.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 24,
+      "matches": 0
+    },
+    {
+      "name": "MELINA ACAMPORA PROPIEDADES",
+      "website": "https://www.melinaacamporapropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 7
+    },
+    {
+      "name": "Mendez & Asociados Propiedades",
+      "website": "https://www.mendezpropiedades.com.ar/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "MFE Inmobiliaria rural",
+      "website": "https://www.mfeinmobiliariarural.com.ar/",
+      "platform": "nextjs",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "ND PROPIEDADES",
+      "website": "https://www.nataliadepaolipropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 1
+    },
+    {
+      "name": "NEP Inmobiliaria",
+      "website": "https://nepinmobiliaria.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 3,
+      "matches": 0
+    },
+    {
+      "name": "NESCA propiedades",
+      "website": "https://nescapropiedades.com/",
+      "platform": "wordpress",
+      "status": "ok",
+      "checked": 17,
+      "matches": 0
+    },
+    {
       "name": "Nizzi Propiedades",
       "website": "https://www.nizzipropiedades.com/",
       "platform": "nextjs",
       "status": "ok",
       "checked": 25,
       "matches": 4
+    },
+    {
+      "name": "Oteiza Propiedades",
+      "website": "http://www.oteizapropiedades.com/",
+      "platform": "tokko",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Palma Propiedades",
+      "website": "https://www.palmapropiedades.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 1
+    },
+    {
+      "name": "Parodi Giaquinta Propiedades Inmobiliaria",
+      "website": "http://www.parodigiaquinta.com/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 15,
+      "matches": 2
+    },
+    {
+      "name": "Paz Propiedades Mar del Plata",
+      "website": "https://www.pazpropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "pazos inmobiliaria",
+      "website": "https://www.pazosinmobiliaria.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 24,
+      "matches": 0
+    },
+    {
+      "name": "Perla Tomarchio Negocios Inmobiliarios",
+      "website": "https://www.tomarchioprop.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 4,
+      "matches": 0
+    },
+    {
+      "name": "Pernice Edgardo Alem Propiedades Inmobiliaria",
+      "website": "https://alempropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "PROPIEDADES OLIVERA",
+      "website": "https://propiedadesolivera.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 2
+    },
+    {
+      "name": "Puglisi Propiedades",
+      "website": "https://www.puglisipropiedades.com.ar/",
+      "platform": "wordpress",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Quini Propiedades",
+      "website": "https://www.quinipropiedades.com.ar/quienes-somos.html",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 6,
+      "matches": 0
     },
     {
       "name": "Re/Max Arena",
@@ -138,12 +690,124 @@
       "matches": 3
     },
     {
+      "name": "Redsur Propiedades",
+      "website": "https://redsurpropiedades.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Robles Casas & Campos",
+      "website": "https://www.roblescasasycampos.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "RUGER NEGOCIOS INMOBILIARIOS",
+      "website": "https://www.matiasrugerpropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 5
+    },
+    {
+      "name": "Sanz y Ordoqui Propiedades",
+      "website": "https://www.sanzyordoqui.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 21,
+      "matches": 0
+    },
+    {
+      "name": "Sauce Propiedades",
+      "website": "https://www.saucepropiedades.com/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "Suaznabal Propiedades",
+      "website": "https://www.suaznabalpropiedades.com/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Susana Fortetti",
+      "website": "https://susanafortettiserviciosinmobiliarios.com.ar/",
+      "platform": "sitemap",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
       "name": "Suyai Anglada Propiedades",
       "website": "https://www.suyaiangladapropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
       "checked": 25,
       "matches": 1
+    },
+    {
+      "name": "Tormes Propiedades",
+      "website": "https://www.tormespropiedades.com/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 19,
+      "matches": 0
+    },
+    {
+      "name": "TORRES INMOBILIARIA",
+      "website": "https://torresmardelplata.inmo.co/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Turdo Group Inmobiliaria",
+      "website": "https://www.turdogroup.com/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 1
+    },
+    {
+      "name": "VAN GOOL Bienes Raices",
+      "website": "http://www.vangool.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 1
+    },
+    {
+      "name": "VIANI servicios inmobiliarios",
+      "website": "https://viani.com.ar/",
+      "platform": "sitemap",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
+    },
+    {
+      "name": "Villar Propiedades",
+      "website": "https://www.villarpropiedades.com.ar/",
+      "platform": "generic",
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
+    },
+    {
+      "name": "VQL Vaquel Bazán",
+      "website": "https://www.vqlpropiedades.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 25,
+      "matches": 0
     }
   ]
 }
