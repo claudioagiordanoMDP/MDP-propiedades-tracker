@@ -1,0 +1,57 @@
+name: Actualizar Propiedades Mar del Plata (Cada Hora)
+
+on:
+  schedule:
+    # Se ejecuta automáticamente todos los días cada 1 hora en punto (UTC)
+    - cron: "0 * * * *"
+  workflow_dispatch:
+    inputs:
+      refresh_agencies:
+        description: "Re-relevar las 417 inmobiliarias desde estudioinmobiliariopropiedades.com.ar"
+        required: false
+        default: "false"
+        type: choice
+        options:
+          - "false"
+          - "true"
+
+permissions:
+  contents: write
+
+jobs:
+  update-listings:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependencias
+        run: pip install -r requirements.txt
+
+      - name: Relevar inmobiliarias (si falta catálogo o se pidió refrescar)
+        run: |
+          if [ "${{ github.event.inputs.refresh_agencies }}" = "true" ] || [ ! -f data/agencies.json ]; then
+            python -m scraper.discover_agencies
+          fi
+
+      - name: Ejecutar recolección horaria de propiedades
+        run: python -m scraper.scrape_properties
+
+      - name: Publicar cambios en GitHub Pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/agencies.json data/cache.json docs/data/properties.json docs/data/status.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios nuevos para publicar."
+          else
+            git commit -m "chore: actualización horaria de propiedades MDP"
+            git push
+          fi
