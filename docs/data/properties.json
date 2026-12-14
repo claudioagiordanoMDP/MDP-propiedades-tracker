@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T02:45:22.208387+00:00",
+  "updated_at": "2026-12-14T04:34:31.551425+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 239,
-    "property_pages_checked": 3427,
-    "matches_found": 139
+    "agencies_responded": 245,
+    "property_pages_checked": 3535,
+    "matches_found": 141
   },
   "properties": [
     {
@@ -2139,6 +2139,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "http://www.forcicpropiedades.com/p/7641093-PH-en-Venta-en-Punta-Mogotes",
+      "title": "Forcic Propiedades - PH en Venta-Alquiler-Alquiler temporario en Punta Mogotes - Punta Mogotes",
+      "property_type": "PH",
+      "price_usd": 125000,
+      "address": "Punta Mogotes",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 80,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Forcic Propiedades",
+      "agency_name": "Forcic Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/forcic-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/122353496_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/8875_Forcic%20Propiedades/GH5NiESm_2x.jpeg",
+        "https://static.tokkobroker.com/pictures/7641093_10398577005526912369857079039300496323826885136027176124414826959337489954673.jpg",
+        "https://static.tokkobroker.com/pictures/7641093_95549878031565235446564706693043637261931640999859505345248309888866267237916.jpg",
+        "https://static.tokkobroker.com/pictures/7641093_35386546731735513465652097532218495644903772042910644936688602290635676885377.jpg"
+      ],
+      "first_seen_at": "2026-12-14T04:34:31.551425+00:00"
+    },
+    {
       "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-mar-del-plata_427817_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -2841,6 +2864,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_474662_8042905_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://www.gagopropiedades.com/p/8071823-Casa-en-Venta-en-Mar-Del-Plata-Gaboto--4700",
+      "title": "Gago Estudio Inmobiliario - Casa en Venta en Mar Del Plata - Gaboto  4700",
+      "property_type": "Casa",
+      "price_usd": 135000,
+      "address": "Gaboto 4700",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 175,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Gago Estudio Inmobiliario",
+      "agency_name": "Gago Estudio Inmobiliario",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gago-estudio-inmobiliario-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349_og.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_57001649547634059835697294703219082212206554094304174865810440211624931950779.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_44136524291448060096945011756788036825118005424223204291489925197447002588638.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_51217314841876774053652681139863813442969698831297956874205462626112261290552.jpg"
+      ],
+      "first_seen_at": "2026-12-14T04:34:31.551425+00:00"
     },
     {
       "url": "https://www.nataliadepaolipropiedades.com/casa---chalet-venta-mar-del-plata_419707_propiedad-inmobiliaria.html",
