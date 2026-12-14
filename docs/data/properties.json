@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T13:28:28.214032+00:00",
+  "updated_at": "2026-12-14T15:40:47.250963+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 198,
-    "property_pages_checked": 2885,
-    "matches_found": 131
+    "agencies_responded": 233,
+    "property_pages_checked": 3255,
+    "matches_found": 134
   },
   "properties": [
     {
@@ -279,6 +279,52 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/img_460102_5945800_4.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://www.marinoperez.com.ar/casa---chalet-venta-aeroparque_428058_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Aeroparque",
+      "property_type": "Chalet",
+      "price_usd": 85000,
+      "address": "Lijo López 7464, Aeroparque",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 330,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Marino Pérez",
+      "agency_name": "Inmobiliaria Marino Pérez",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-marino-perez-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/428058_2881003_25.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/428058_2881003_25.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_428058_6622672_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_428058_3776944_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_428058_1650374_4.jpg"
+      ],
+      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
+    },
+    {
+      "url": "https://www.introcasopropiedades.com.ar/p/4318095-PH-en-Venta-en-Mar-Del-Plata",
+      "title": "Introcaso Propiedades - PH en Venta en Mar Del Plata - Mar Del Plata",
+      "property_type": "PH",
+      "price_usd": 85000,
+      "address": "Mar Del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 72,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Introcaso Propiedades",
+      "agency_name": "Introcaso Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/introcaso-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/pictures/3553800902699543951965932475097056739469631849566753191406719289414103412224.jpg",
+        "https://static.tokkobroker.com/tfw_images/8815_Introcaso%20Propiedades/introcasoprop-removebg-preview.png",
+        "https://static.tokkobroker.com/pictures/22922617523820019141943953551102413097737157989282300409332418405062311624445.jpg",
+        "https://static.tokkobroker.com/pictures/3886078633653973780693784633330941261027893375582983020461930176658307703981.jpg",
+        "https://static.tokkobroker.com/pictures/97391656548534178269105702634212304033242105119513402314226110707845932365115.jpg"
+      ],
+      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
     },
     {
       "url": "https://www.luzzipropiedades.com.ar/casa---chalet-venta-san-cayetano_371079_propiedad-inmobiliaria.html",
@@ -601,29 +647,6 @@
         "https://static.tokkobroker.com/pictures/4606846_59228626282483805745264455536823143456041568383730788180733244801749256262823.jpg"
       ],
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
-    },
-    {
-      "url": "https://www.santosinmuebles.com/p/9478965-Casa-en-Venta-en-Estrada-Antonio-Alice--al-6800",
-      "title": "Santos Inmuebles - Casa en Venta en Estrada - Antonio Alice  al 6800",
-      "property_type": "Casa",
-      "price_usd": 95000,
-      "address": "Antonio Alice al 6800",
-      "bedrooms": 7,
-      "garages": 1,
-      "built_area_m2": 236,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Santos Propiedades",
-      "agency_name": "Santos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047_og.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_46121158632663834402200679661063940812893066075045159102578244728038129669875.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_63957340444162809469903622226145351924470634324399241016461588956635995740355.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
       "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
@@ -1038,29 +1061,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.nizzipropiedades.com/chalet-4-amb-apto-credito-santa-monica-ficha-niz2761",
-      "title": "Venta USD 100.000",
-      "property_type": "Chalet",
-      "price_usd": 100000,
-      "address": "Venta USD 100.000",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 107,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Nizzi Propiedades",
-      "agency_name": "Nizzi Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nizzi-propiedades-mar-del-plata/",
-      "photos": [
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6b9c2873.jpeg",
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6b9d5e3b.jpeg",
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6ba40069.jpeg",
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6ba36b31.jpeg",
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6ba04145.jpeg"
-      ],
-      "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
-    },
-    {
       "url": "https://www.pauloarroyopropiedades.com/casa---chalet-venta-pompeya_475608_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Pompeya",
       "property_type": "Chalet",
@@ -1333,6 +1333,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477132_3729504_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "http://www.loriniabraham.com/p/14796572-PH-en-Venta-en-Don-Bosco-Moreno-al-4500",
+      "title": "Lorini Abraham Propiedades - PH en Venta en Don Bosco - Moreno al 4500",
+      "property_type": "PH",
+      "price_usd": 110000,
+      "address": "Moreno al 4500",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Lorini Abraham Propiedades",
+      "agency_name": "Lorini Abraham Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lorini-abraham-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/254044692_og.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_109520605445491889636466592911084540033897775393881290329287644670313914998446.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_54971650199193869993933163546505058476421505335769235685243353905909325046158.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_32287844288774517909489449431160544615334729878424129411130703049482537490527.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_31212920982332469534359836656915785539797583597787977426317462719050220696534.jpg"
+      ],
+      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
     },
     {
       "url": "https://www.nadiamastrangelo.com/casa---chalet-venta-villa-primera_458911_propiedad-inmobiliaria.html",
@@ -1749,6 +1772,29 @@
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
     },
     {
+      "url": "https://www.lams-propiedades.com/p/14565817-Casa-en-Venta-en-El-Gaucho-Olazar-al-800",
+      "title": "Lams Propiedades - Casa en Venta en El Gaucho - Olazar al 800",
+      "property_type": "Casa",
+      "price_usd": 120000,
+      "address": "Olazar al 800",
+      "bedrooms": 6,
+      "garages": 1,
+      "built_area_m2": 196,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "LAMS PROPIEDADES",
+      "agency_name": "LAMS PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lams-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14565817_102510733099951832020435602626165643353654629918624493292795427776400017097082_og.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_102510733099951832020435602626165643353654629918624493292795427776400017097082.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_45606641424905091147567180250401397395230779156622846259315349687682558174589.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_110809547400227122645189858194955977754605421294086054969047400773627592750105.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_70879058353928779214791718578620583974809328834040636202894352469011770285946.jpg"
+      ],
+      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
+    },
+    {
       "url": "https://www.pauloarroyopropiedades.com/casa---chalet-venta-villa-primera_455953_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Villa Primera",
       "property_type": "Chalet",
@@ -2023,6 +2069,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "https://www.lams-propiedades.com/p/14427060-Casa-en-Venta-en-Sierra-De-Los-Padres-C.-Enrique,-entre-Cecilia-y-Elena",
+      "title": "Lams Propiedades - Casa en Venta en Sierra De Los Padres - C. Enrique, entre Cecilia y Elena",
+      "property_type": "Casa",
+      "price_usd": 125000,
+      "address": "C. Enrique, entre Cecilia y Elena",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 82,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "LAMS PROPIEDADES",
+      "agency_name": "LAMS PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lams-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14427060_58148455154948105876055264381978822770460979425119455412331001728426371673237_og.jpg",
+        "https://static.tokkobroker.com/pictures/14427060_58148455154948105876055264381978822770460979425119455412331001728426371673237.jpg",
+        "https://static.tokkobroker.com/pictures/14427060_99545598200157163741560855316974728843514488510669755620952737555229299471502.jpg",
+        "https://static.tokkobroker.com/pictures/14427060_59377894116070500578234973728770564392105698286544650775423140934267078302836.jpg",
+        "https://static.tokkobroker.com/pictures/14427060_41474819965135631128973916216051688770169967086927849911041290651825163706856.jpg"
+      ],
+      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
+    },
+    {
       "url": "https://www.melinaacamporapropiedades.com/casa---chalet-venta-caisamar_455203_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Caisamar",
       "property_type": "Chalet",
@@ -2135,6 +2204,25 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_1461234_IMG_.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
+      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "property_type": "Duplex",
+      "price_usd": 125000,
+      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 110,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "TP Tornato",
+      "agency_name": "TP Tornato",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
+      "photos": [
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2025/06/IMG_0955-680x510.jpg"
+      ],
+      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
     },
     {
       "url": "https://www.dantepropiedades.com/casa---chalet-venta-los-pinares_476471_propiedad-inmobiliaria.html",
@@ -2524,6 +2612,29 @@
       "first_seen_at": "2026-12-14T13:28:28.214032+00:00"
     },
     {
+      "url": "http://www.estudiounopropiedades.com/p/11182017-Casa-en-Venta-en-Sierra-De-Los-Padres-ADOLFO-al-300",
+      "title": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "property_type": "Casa",
+      "price_usd": 130000,
+      "address": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 123,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Estudio Uno Propiedades",
+      "agency_name": "Estudio Uno Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/estudio-uno-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924_og.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_35643226878236714491757626957511302794355685688389974674540829509625844523263.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_63762797048198195746783399590769996250810761164672952124311033428834598598301.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_25969311380907956401598419469491776492342410086600004281028623595185925955643.jpg"
+      ],
+      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
+    },
+    {
       "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-caisamar_473643_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Caisamar",
       "property_type": "Chalet",
@@ -2637,29 +2748,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_467982_6634119_3.JPG"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://www.statipropiedades.com/p/7331587-Casa-en-Venta-en-Los-Pinares-Unamuno-entre-Rio-Negro-y-Falkner",
-      "title": "Stati Propiedades - Casa en Venta en Los Pinares - Unamuno entre Rio Negro y Falkner",
-      "property_type": "Casa",
-      "price_usd": 130000,
-      "address": "Unamuno entre Rio Negro y Falkner",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 170,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Stati Propiedades",
-      "agency_name": "Stati Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/stati-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9075_Stati%20Propiedades/Gemini_Generated_Image_tha7aitha7aitha7.png",
-        "https://static.tokkobroker.com/pictures/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114.jpg",
-        "https://static.tokkobroker.com/pictures/7331587_95587367602104378723059033318838987543321726419552656221782958896625402977411.jpg",
-        "https://static.tokkobroker.com/pictures/7331587_66406932327032377709300065203826540957850120269212545880734166085918468940008.jpg"
-      ],
-      "first_seen_at": "2026-12-14T13:28:28.214032+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474169_propiedad-inmobiliaria.html",
@@ -3004,29 +3092,6 @@
         "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
       ],
       "first_seen_at": "2026-12-14T02:45:22.208387+00:00"
-    },
-    {
-      "url": "https://www.santosinmuebles.com/p/7324416-Casa-en-Venta-en-Parque-Luro-Chaco-0",
-      "title": "Santos Inmuebles - Casa en Venta en Parque Luro - Chaco 0",
-      "property_type": "Casa",
-      "price_usd": 140000,
-      "address": "Chaco 0",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 200,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Santos Propiedades",
-      "agency_name": "Santos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/107631166_og.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_15198838254615925884939550349876487538592501935078667523860928678438949422251.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_95206995361657837006788178473489035434823644333746305817577333272732847646304.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_103800178749763161917337633045270497727079350090654840592008328314568956358558.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_29581128597062757815857931862305675021059760587609365488309912184050050334372.jpg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     }
   ]
 }
