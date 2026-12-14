@@ -16,11 +16,12 @@ from .config import (
     DATA_DIR,
     DIRECTORY_MDP_URL,
     DOCS_DATA_DIR,
+    EXTRA_AGENCIES_FILE,
     MAX_WORKERS,
     PROPERTIES_OUTPUT_FILE,
     STATUS_OUTPUT_FILE,
 )
-from .discover_agencies import discover_all_agencies
+from .discover_agencies import canonical_domain, discover_all_agencies, is_valid_agency_website, normalize_url
 from .extractors import collect_candidate_urls
 from .http_client import fetch_text
 from .parsers import parse_property_html
@@ -35,7 +36,12 @@ def _load_json(path, default):
     return default
 
 
+CACHE_VERSION = 2
+
+
 def _is_cache_fresh(entry: Dict[str, Any], now: datetime) -> bool:
+    if entry.get("v") != CACHE_VERSION:
+        return False
     ts = entry.get("checked_at")
     if not ts:
         return False
@@ -97,11 +103,11 @@ def _scrape_single_agency(
         html = fetch_text(url, timeout=10)
         checked += 1
         if not html:
-            cache_updates[url] = {"checked_at": now.isoformat(), "match": None}
+            cache_updates[url] = {"v": CACHE_VERSION, "checked_at": now.isoformat(), "match": None}
             continue
 
         parsed = parse_property_html(url, html, name, ficha_url)
-        cache_updates[url] = {"checked_at": now.isoformat(), "match": parsed}
+        cache_updates[url] = {"v": CACHE_VERSION, "checked_at": now.isoformat(), "match": parsed}
         if parsed:
             matches.append(parsed)
 
@@ -132,7 +138,39 @@ def run_scrape(
     else:
         agencies_data = _load_json(AGENCIES_FILE, {})
 
-    all_agencies: List[Dict[str, Any]] = agencies_data.get("agencies", [])
+    all_agencies: List[Dict[str, Any]] = list(agencies_data.get("agencies", []))
+
+    # Fusionar automáticamente cualquier inmobiliaria agregada manualmente en data/extra_agencies.json
+    extra_items = _load_json(EXTRA_AGENCIES_FILE, [])
+    if isinstance(extra_items, list):
+        known_domains = {
+            canonical_domain(a["website"])
+            for a in all_agencies
+            if a.get("website")
+        }
+        for item in extra_items:
+            if not isinstance(item, dict):
+                continue
+            raw_web = (item.get("website") or "").strip()
+            if not raw_web:
+                continue
+            web = normalize_url(raw_web)
+            if not is_valid_agency_website(web):
+                continue
+            dom = canonical_domain(web)
+            if dom and dom not in known_domains:
+                known_domains.add(dom)
+                all_agencies.append(
+                    {
+                        "name": (item.get("name") or dom).strip(),
+                        "ficha_url": item.get("ficha_url"),
+                        "website": web,
+                        "source": "extra_agencies",
+                        "platform": "generic",
+                        "has_sitemap": True,
+                    }
+                )
+
     agencies_with_web = [a for a in all_agencies if a.get("website")]
     target_agencies = agencies_with_web[:max_agencies] if max_agencies else agencies_with_web
 

@@ -12,10 +12,8 @@
       <div>
         <h1>Propiedades en Venta · Mar del Plata</h1>
         <p class="subtitle">
-          Monitoreo automático cada hora a partir de las inmobiliarias de
-          <a href="https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/" target="_blank" rel="noopener noreferrer">
-            estudioinmobiliariopropiedades.com.ar
-          </a>
+          Monitoreo automático cada hora sobre inmobiliarias de Mar del Plata con sitio web propio
+          (<a href="https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/" target="_blank" rel="noopener noreferrer">directorio MDP</a>, OpenStreetMap y catálogo ampliado)
         </p>
       </div>
       <div class="update-box">
@@ -35,13 +33,14 @@
     <section class="criteria-bar" aria-label="Criterios de búsqueda activos">
       <span class="chip chip-primary">Venta</span>
       <span class="chip">Casa · Chalet · PH · Dúplex · Tríplex</span>
-      <span class="chip">USD 70.000 – 140.000</span>
+      <span class="chip">USD 80.000 – 140.000</span>
       <span class="chip">Mar del Plata</span>
       <span class="chip">≥ 2 dormitorios</span>
       <span class="chip">≥ 1 cochera</span>
       <span class="chip">≥ 70 m² cubiertos</span>
       <span class="chip">Con patio</span>
       <span class="chip chip-accent">Apto crédito</span>
+      <span class="chip">Sin reservados ni vendidos</span>
     </section>
 
     <section class="stats-grid" aria-label="Resumen de recolección">
@@ -78,6 +77,11 @@
         <option value="Duplex">Dúplex</option>
         <option value="Triplex">Tríplex</option>
       </select>
+      <select id="seen-filter" aria-label="Filtrar por estado de visualización">
+        <option value="all">Todos los enlaces</option>
+        <option value="unseen">Solo sin ver</option>
+        <option value="seen">Solo ya vistos</option>
+      </select>
       <select id="sort-select" aria-label="Ordenar resultados">
         <option value="price-asc">Menor precio primero</option>
         <option value="price-desc">Mayor precio primero</option>
@@ -86,6 +90,9 @@
       </select>
       <button id="btn-coverage" class="btn-secondary" type="button">
         Ver cobertura
+      </button>
+      <button id="btn-add-agency" class="btn-secondary" type="button">
+        + Agregar inmobiliaria
       </button>
     </section>
 
@@ -144,6 +151,42 @@
           </thead>
           <tbody id="coverage-tbody"></tbody>
         </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal para agregar inmobiliaria manualmente -->
+  <div id="add-agency-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Agregar inmobiliaria manualmente">
+    <div class="modal-content add-agency-content">
+      <button id="add-agency-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <h2>Agregar inmobiliaria manualmente</h2>
+      <p class="subtitle">
+        Completá el nombre y el enlace del sitio web. Copiá la línea generada y pegala dentro de
+        <code>data/extra_agencies.json</code> en GitHub; la próxima actualización horaria la incluirá automáticamente.
+      </p>
+      <div class="form-row">
+        <label for="new-agency-name">Nombre de la inmobiliaria</label>
+        <input id="new-agency-name" type="text" placeholder="Ej: Inmobiliaria Costa Atlántica" />
+      </div>
+      <div class="form-row">
+        <label for="new-agency-url">Sitio web (URL)</label>
+        <input id="new-agency-url" type="url" placeholder="https://www.ejemplo.com.ar/" />
+      </div>
+      <div class="form-row">
+        <label for="new-agency-snippet">Línea lista para pegar (antes del corchete final <code>]</code>)</label>
+        <textarea id="new-agency-snippet" rows="2" readonly></textarea>
+      </div>
+      <div class="modal-actions">
+        <button id="btn-copy-snippet" class="btn-secondary" type="button">Copiar línea</button>
+        <a
+          id="btn-edit-github-extra"
+          class="btn-primary"
+          href="https://github.com/claudioagiordanoMDP/MDP-propiedades-tracker/edit/main/data/extra_agencies.json"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Abrir extra_agencies.json en GitHub ↗
+        </a>
       </div>
     </div>
   </div>

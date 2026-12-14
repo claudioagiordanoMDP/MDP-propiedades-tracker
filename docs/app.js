@@ -1,10 +1,49 @@
 const DATA_URL = "./data/properties.json";
 const STATUS_URL = "./data/status.json";
 const AUTO_RELOAD_MS = 5 * 60 * 1000; // Refresca la vista cada 5 min para tomar nuevas corridas horarias
+const SEEN_STORAGE_KEY = "mdp_seen_property_urls_v1";
 
 let allProperties = [];
 let modalPhotos = [];
 let modalPhotoIndex = 0;
+
+function loadSeenUrls() {
+  try {
+    const raw = localStorage.getItem(SEEN_STORAGE_KEY);
+    const arr = raw ? JSON.parse(raw) : [];
+    return new Set(Array.isArray(arr) ? arr : []);
+  } catch {
+    return new Set();
+  }
+}
+
+let seenUrls = loadSeenUrls();
+
+function saveSeenUrls() {
+  try {
+    localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify([...seenUrls]));
+  } catch {
+    // Ignorar si localStorage no está disponible
+  }
+}
+
+function markAsSeen(url) {
+  if (!url || seenUrls.has(url)) return;
+  seenUrls.add(url);
+  saveSeenUrls();
+  renderTable();
+}
+
+function toggleSeen(url) {
+  if (!url) return;
+  if (seenUrls.has(url)) {
+    seenUrls.delete(url);
+  } else {
+    seenUrls.add(url);
+  }
+  saveSeenUrls();
+  renderTable();
+}
 
 const els = {
   lastUpdated: document.getElementById("last-updated"),
@@ -14,10 +53,18 @@ const els = {
   statAvgPrice: document.getElementById("stat-avg-price"),
   searchInput: document.getElementById("search-input"),
   typeFilter: document.getElementById("type-filter"),
+  seenFilter: document.getElementById("seen-filter"),
   sortSelect: document.getElementById("sort-select"),
   tbody: document.getElementById("properties-tbody"),
   btnRefresh: document.getElementById("btn-refresh"),
   btnCoverage: document.getElementById("btn-coverage"),
+  btnAddAgency: document.getElementById("btn-add-agency"),
+  addAgencyModal: document.getElementById("add-agency-modal"),
+  addAgencyClose: document.getElementById("add-agency-close"),
+  newAgencyName: document.getElementById("new-agency-name"),
+  newAgencyUrl: document.getElementById("new-agency-url"),
+  newAgencySnippet: document.getElementById("new-agency-snippet"),
+  btnCopySnippet: document.getElementById("btn-copy-snippet"),
   photoModal: document.getElementById("photo-modal"),
   photoModalClose: document.getElementById("photo-modal-close"),
   photoModalTitle: document.getElementById("photo-modal-title"),
@@ -80,10 +127,14 @@ function renderModalPhoto() {
 function renderTable() {
   const q = els.searchInput.value.trim().toLowerCase();
   const typeVal = els.typeFilter.value;
+  const seenVal = els.seenFilter ? els.seenFilter.value : "all";
   const sortVal = els.sortSelect.value;
 
   let filtered = allProperties.filter((p) => {
     if (typeVal && p.property_type !== typeVal) return false;
+    const isSeen = seenUrls.has(p.url);
+    if (seenVal === "unseen" && isSeen) return false;
+    if (seenVal === "seen" && !isSeen) return false;
     if (q) {
       const hay = `${p.address || ""} ${p.title || ""} ${p.seller || ""} ${p.agency_name || ""} ${p.property_type || ""}`.toLowerCase();
       if (!hay.includes(q)) return false;
@@ -122,12 +173,13 @@ function renderTable() {
       const showTitleSub =
         p.title && p.address && p.title.toLowerCase() !== p.address.toLowerCase();
 
+      const isSeen = seenUrls.has(p.url);
       const fichaLink = p.agency_ficha_url
         ? `<a class="seller-link" href="${escapeHtml(p.agency_ficha_url)}" target="_blank" rel="noopener noreferrer">Ficha en directorio ↗</a>`
         : "";
 
       return `
-        <tr>
+        <tr class="${isSeen ? "is-seen" : ""}">
           <td class="col-photos">${photoCell}</td>
           <td class="col-address">
             <div class="address-main">${escapeHtml(p.address || p.title)}</div>
@@ -149,9 +201,14 @@ function renderTable() {
             ${fichaLink}
           </td>
           <td class="col-link">
-            <a class="btn-primary" href="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
-              Ver propiedad ↗
-            </a>
+            <div class="link-actions">
+              <a class="btn-primary property-ext-link" href="${escapeHtml(p.url)}" data-url="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
+                Ver propiedad ↗
+              </a>
+              <button class="btn-seen-toggle ${isSeen ? "seen" : ""}" type="button" data-url="${escapeHtml(p.url)}" title="Marcar o desmarcar como visto">
+                ${isSeen ? "✓ Visto" : "Marcar visto"}
+              </button>
+            </div>
           </td>
         </tr>
       `;
@@ -164,6 +221,17 @@ function renderTable() {
       const item = filtered[Number(btn.dataset.idx)];
       openPhotoModal(item.photos, item.address || item.title);
     });
+  });
+
+  // Marcar automáticamente como visto al abrir el enlace (clic izquierdo o rueda del mouse)
+  els.tbody.querySelectorAll(".property-ext-link").forEach((link) => {
+    link.addEventListener("click", () => markAsSeen(link.dataset.url));
+    link.addEventListener("auxclick", () => markAsSeen(link.dataset.url));
+  });
+
+  // Botón manual para alternar visto / no visto
+  els.tbody.querySelectorAll(".btn-seen-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => toggleSeen(btn.dataset.url));
   });
 }
 
@@ -235,11 +303,40 @@ async function openCoverageModal() {
   }
 }
 
+function updateAgencySnippet() {
+  if (!els.newAgencySnippet) return;
+  const name = (els.newAgencyName?.value || "").trim() || "Nombre Inmobiliaria";
+  let url = (els.newAgencyUrl?.value || "").trim() || "https://www.ejemplo.com.ar/";
+  if (url && !/^https?:\/\//i.test(url)) url = "https://" + url;
+  const entry = { name, website: url };
+  els.newAgencySnippet.value = `  ,${JSON.stringify(entry)}`;
+}
+
 els.searchInput.addEventListener("input", renderTable);
 els.typeFilter.addEventListener("change", renderTable);
+if (els.seenFilter) els.seenFilter.addEventListener("change", renderTable);
 els.sortSelect.addEventListener("change", renderTable);
 els.btnRefresh.addEventListener("click", loadProperties);
 els.btnCoverage.addEventListener("click", openCoverageModal);
+
+if (els.btnAddAgency && els.addAgencyModal) {
+  els.btnAddAgency.addEventListener("click", () => {
+    updateAgencySnippet();
+    els.addAgencyModal.classList.remove("hidden");
+  });
+  els.addAgencyClose.addEventListener("click", () => els.addAgencyModal.classList.add("hidden"));
+  els.newAgencyName.addEventListener("input", updateAgencySnippet);
+  els.newAgencyUrl.addEventListener("input", updateAgencySnippet);
+  els.btnCopySnippet.addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(els.newAgencySnippet.value);
+      els.btnCopySnippet.textContent = "✓ Copiado";
+      setTimeout(() => (els.btnCopySnippet.textContent = "Copiar línea"), 1800);
+    } catch {
+      els.newAgencySnippet.select();
+    }
+  });
+}
 
 els.photoModalClose.addEventListener("click", () => els.photoModal.classList.add("hidden"));
 els.coverageModalClose.addEventListener("click", () => els.coverageModal.classList.add("hidden"));
@@ -252,7 +349,7 @@ els.photoNext.addEventListener("click", () => {
   renderModalPhoto();
 });
 
-[els.photoModal, els.coverageModal].forEach((modal) => {
+[els.photoModal, els.coverageModal, els.addAgencyModal].filter(Boolean).forEach((modal) => {
   modal.addEventListener("click", (e) => {
     if (e.target === modal) modal.classList.add("hidden");
   });
@@ -262,6 +359,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     els.photoModal.classList.add("hidden");
     els.coverageModal.classList.add("hidden");
+    if (els.addAgencyModal) els.addAgencyModal.classList.add("hidden");
   }
 });
 

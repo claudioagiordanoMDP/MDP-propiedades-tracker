@@ -109,6 +109,17 @@ OTHER_CITIES_REGEX = re.compile(
     re.I,
 )
 
+# Estados no disponibles (RESERVADO / VENDIDO / SEÑADO / SUSPENDIDO)
+UNAVAILABLE_PRIMARY_REGEX = re.compile(
+    r"\b(?:reservad[oa]|vendid[oa]|senad[oa]|suspendid[oa]|no\s+disponible|operacion\s+concretada|retirad[oa]\s+de\s+la\s+venta)\b",
+    re.I,
+)
+# Frases genéricas de menú/pie de página que no indican que ESTA ficha esté vendida
+NAV_SOLD_BOILERPLATE_REGEX = re.compile(
+    r"\b(?:propiedades|casas|inmuebles|operaciones)\s+vendid[oa]s\b",
+    re.I,
+)
+
 
 def strip_accents(text: str) -> str:
     nfkd = unicodedata.normalize("NFKD", text or "")
@@ -234,6 +245,18 @@ def is_sale_operation(title: str, url: str, body_text: str) -> bool:
     return True
 
 
+def is_unavailable_status(title: str, url: str, body_text: str) -> bool:
+    """Detecta si el inmueble figura como RESERVADO, VENDIDO, SEÑADO o no disponible."""
+    primary = normalize_text(f"{title} {url.replace('-', ' ').replace('/', ' ')}")
+    if UNAVAILABLE_PRIMARY_REGEX.search(primary):
+        return True
+
+    # Revisar encabezado / primeros 900 caracteres del cuerpo, limpiando textos genéricos de menú
+    snippet = normalize_text(body_text[:900])
+    snippet = NAV_SOLD_BOILERPLATE_REGEX.sub(" ", snippet)
+    return bool(UNAVAILABLE_PRIMARY_REGEX.search(snippet))
+
+
 def is_in_mar_del_plata(title: str, address: str, body_text: str) -> bool:
     primary = normalize_text(f"{title} {address}")
     # Si el título o dirección mencionan explícitamente otra ciudad sin mencionar Mar del Plata, descartar
@@ -345,6 +368,10 @@ def parse_property_html(
     )
     body_text = " ".join(doc.body_chunks)
     full_text = f"{title} {body_text}"
+
+    # 0. Descartar inmuebles RESERVADOS o VENDIDOS
+    if CRITERIA.get("exclude_reserved_or_sold", True) and is_unavailable_status(title, url, body_text):
+        return None
 
     # 1. Operación Venta
     if not is_sale_operation(title, url, body_text):

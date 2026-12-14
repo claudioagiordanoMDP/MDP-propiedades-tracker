@@ -7,6 +7,7 @@ DATA_DIR = BASE_DIR / "data"
 DOCS_DATA_DIR = BASE_DIR / "docs" / "data"
 
 AGENCIES_FILE = DATA_DIR / "agencies.json"
+EXTRA_AGENCIES_FILE = DATA_DIR / "extra_agencies.json"
 CACHE_FILE = DATA_DIR / "cache.json"
 PROPERTIES_OUTPUT_FILE = DOCS_DATA_DIR / "properties.json"
 STATUS_OUTPUT_FILE = DOCS_DATA_DIR / "status.json"
@@ -25,7 +26,7 @@ CRITERIA = {
     "operation": "venta",
     "property_types": ["casa", "chalet", "ph", "duplex", "triplex"],
     "currency": "USD",
-    "min_price": 70000,
+    "min_price": 80000,
     "max_price": 140000,
     "city": "Mar del Plata",
     "min_bedrooms": 2,
@@ -33,6 +34,7 @@ CRITERIA = {
     "min_built_area_m2": 70,
     "requires_patio": True,
     "requires_apto_credito": True,
+    "exclude_reserved_or_sold": True,
 }
 
 # Tipos excluidos explícitamente
@@ -85,8 +87,8 @@ IGNORED_EXTERNAL_DOMAINS = {
     "schema.org",
 }
 
-# Parámetros de red y concurrencia para corridas horarias confiables
-REQUEST_TIMEOUT_SECONDS = 12
-MAX_WORKERS = 16
-MAX_CANDIDATE_URLS_PER_AGENCY = 25
+# Parámetros de red y concurrencia para corridas horarias confiables (cientos de inmobiliarias)
+REQUEST_TIMEOUT_SECONDS = 10
+MAX_WORKERS = 24
+MAX_CANDIDATE_URLS_PER_AGENCY = 18
 CACHE_TTL_HOURS = 12
