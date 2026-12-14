@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T09:23:26.775710+00:00",
+  "updated_at": "2026-12-14T11:42:27.209814+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 251,
-    "property_pages_checked": 3629,
-    "matches_found": 141
+    "agencies_responded": 224,
+    "property_pages_checked": 3364,
+    "matches_found": 138
   },
   "properties": [
     {
@@ -2276,25 +2276,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
-      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "property_type": "Duplex",
-      "price_usd": 125000,
-      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "TP Tornato",
-      "agency_name": "TP Tornato",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
-      "photos": [
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2024/12/32c5f118-de5d-4e0f-98d3-350005b52176-680x510.jpg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
       "url": "https://matiasrugerpropiedades.com/site/properties/624140/chalet-3-ambientes-apto-credito",
       "title": "Ruger Negocios Inmobiliarios Ruger Negocios Inmobiliarios",
       "property_type": "Chalet",
@@ -2337,29 +2318,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_466593_zp_1.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_466593_zp_2.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_466593_zp_3.jpg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://www.gonzalez-propiedades.com/casa---chalet-venta-los-pinares_454183_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Los Pinares",
-      "property_type": "Chalet",
-      "price_usd": 127000,
-      "address": "Rejon 6969, Los Pinares",
-      "bedrooms": 3,
-      "garages": 4,
-      "built_area_m2": 200,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "González Propiedades",
-      "agency_name": "González Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gonzalez-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_454183_8202669_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/img_454183_8202669_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_454183_1506530_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_454183_5476263_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_454183_3174969_4.jpeg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
@@ -2680,29 +2638,6 @@
         "https://static.tokkobroker.com/pictures/11182017_25969311380907956401598419469491776492342410086600004281028623595185925955643.jpg"
       ],
       "first_seen_at": "2026-12-14T02:45:22.208387+00:00"
-    },
-    {
-      "url": "https://www.gonzalez-propiedades.com/duplex-venta-villa-primera_472960_propiedad-inmobiliaria.html",
-      "title": "Dúplex en Venta en Villa Primera",
-      "property_type": "Duplex",
-      "price_usd": 130000,
-      "address": "Perú 435, Villa Primera",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 223,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "González Propiedades",
-      "agency_name": "González Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gonzalez-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_8155414_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/img_472960_8155414_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_6347647_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_9641694_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_8944535_3.jpg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
       "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-caisamar_473643_propiedad-inmobiliaria.html",
