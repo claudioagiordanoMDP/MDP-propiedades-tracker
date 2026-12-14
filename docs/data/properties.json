@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:23:20.974891+00:00",
+  "updated_at": "2026-12-14T02:45:22.208387+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 221,
-    "property_pages_checked": 3125,
-    "matches_found": 135
+    "agencies_responded": 239,
+    "property_pages_checked": 3427,
+    "matches_found": 139
   },
   "properties": [
     {
@@ -1449,6 +1449,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "http://www.loriniabraham.com/p/14796572-PH-en-Venta-en-Don-Bosco-Moreno-al-4500",
+      "title": "Lorini Abraham Propiedades - PH en Venta en Don Bosco - Moreno al 4500",
+      "property_type": "PH",
+      "price_usd": 110000,
+      "address": "Moreno al 4500",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Lorini Abraham Propiedades",
+      "agency_name": "Lorini Abraham Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lorini-abraham-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/254044692_og.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_109520605445491889636466592911084540033897775393881290329287644670313914998446.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_54971650199193869993933163546505058476421505335769235685243353905909325046158.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_32287844288774517909489449431160544615334729878424129411130703049482537490527.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_31212920982332469534359836656915785539797583597787977426317462719050220696534.jpg"
+      ],
+      "first_seen_at": "2026-12-14T02:45:22.208387+00:00"
+    },
+    {
       "url": "https://www.nadiamastrangelo.com/casa---chalet-venta-villa-primera_458911_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Villa Primera",
       "property_type": "Chalet",
@@ -2613,6 +2636,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "http://www.estudiounopropiedades.com/p/11182017-Casa-en-Venta-en-Sierra-De-Los-Padres-ADOLFO-al-300",
+      "title": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "property_type": "Casa",
+      "price_usd": 130000,
+      "address": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 123,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Estudio Uno Propiedades",
+      "agency_name": "Estudio Uno Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/estudio-uno-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924_og.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_35643226878236714491757626957511302794355685688389974674540829509625844523263.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_63762797048198195746783399590769996250810761164672952124311033428834598598301.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_25969311380907956401598419469491776492342410086600004281028623595185925955643.jpg"
+      ],
+      "first_seen_at": "2026-12-14T02:45:22.208387+00:00"
+    },
+    {
       "url": "https://www.gonzalez-propiedades.com/duplex-venta-villa-primera_472960_propiedad-inmobiliaria.html",
       "title": "Dúplex en Venta en Villa Primera",
       "property_type": "Duplex",
@@ -2816,6 +2862,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://nahuelpropiedadesmdp.com.ar/p/7554782-PH-en-Venta-en-Villa-Primera-Neuquén-al-400",
+      "title": "NAHUEL PROPIEDADES - PH en Venta en Villa Primera - Neuquén al 400",
+      "property_type": "PH",
+      "price_usd": 135000,
+      "address": "Neuquén al 400",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 210,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Nahuel propiedades",
+      "agency_name": "Nahuel propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nahuel-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/112476266_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/12888_NAHUEL%20PROPIEDADES/png_sin_fondo_gr.png",
+        "https://static.tokkobroker.com/pictures/7554782_88856036472144499611255876935870301094863241776585442783550893878387640336579.jpg",
+        "https://static.tokkobroker.com/pictures/7554782_15447448972495827058048485223507475151458413107704755828281379413262000146756.jpg",
+        "https://static.tokkobroker.com/pictures/7554782_24777202462789179692230410967423570896805184914333539331287436218706455326451.jpg"
+      ],
+      "first_seen_at": "2026-12-14T02:45:22.208387+00:00"
     },
     {
       "url": "https://www.paularodriguezramos.com.ar/casa---chalet-venta-la-perla_451499_propiedad-inmobiliaria.html",
@@ -3046,6 +3115,29 @@
         "https://static.tokkobroker.com/pictures/7649156_4087085453715556564149689379488746765043505449530988042087718442126738431884.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://www.chbpropiedades.com.ar/p/14538653-Casa-en-Venta-en-Villa-Primera-Importante-propiedad-en-Block---Marconi-esq.-Brandsen",
+      "title": "Cherú Baliña Propiedades - Casa en Venta en Villa Primera - Importante propiedad en Block - Marconi esq. Brandsen",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Importante propiedad en Block - Marconi esq. Brandsen",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 260,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cheru - Baliña Propiedades",
+      "agency_name": "Cheru - Baliña Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cheru-balina-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040_og.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_54507536790885966087026712904468745742955795415924487385428241998846154047022.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_11681155994071814812334880358749044661203105638109149744158607353076491781503.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
+      ],
+      "first_seen_at": "2026-12-14T02:45:22.208387+00:00"
     },
     {
       "url": "https://www.contrerasgonzalez.com.ar/casa---chalet-venta-mar-de-cobo_437199_propiedad-inmobiliaria.html",
