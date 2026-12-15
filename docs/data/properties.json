@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:07:40.385717+00:00",
+  "updated_at": "2026-12-15T20:06:43.424505+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 252,
-    "property_pages_checked": 3615,
-    "matches_found": 145
+    "agencies_responded": 223,
+    "property_pages_checked": 3341,
+    "matches_found": 144
   },
   "properties": [
     {
@@ -1957,29 +1957,6 @@
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
     },
     {
-      "url": "https://www.guarinoinmobiliaria.com.ar/propiedad/mar-del-plata/venta/chalets-casas/962",
-      "title": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
-      "property_type": "Chalet",
-      "price_usd": 120000,
-      "address": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 121,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Guarino Inmobiliaria",
-      "agency_name": "Guarino Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/guarino-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_681x511.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_120x120.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11635/full_120x120.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11632/full_120x120.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11509/full_120x120.jpg"
-      ],
-      "first_seen_at": "2026-12-15T18:07:40.385717+00:00"
-    },
-    {
       "url": "https://www.marinoperez.com.ar/casa---chalet-venta-alto-camet_447786_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Alto Camet",
       "property_type": "Chalet",
@@ -2366,26 +2343,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_1461234_IMG_.jpg"
       ],
       "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
-    },
-    {
-      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
-      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "property_type": "Duplex",
-      "price_usd": 125000,
-      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "TP Tornato",
-      "agency_name": "TP Tornato",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
-      "photos": [
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2023/07/31-680x510.jpg",
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-04-151500-3-630x510.jpg"
-      ],
-      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
     },
     {
       "url": "https://www.dantepropiedades.com/casa---chalet-venta-los-pinares_476471_propiedad-inmobiliaria.html",
@@ -3185,6 +3142,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/376955_2609329_Ricarde.JPG"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "http://www.bessoneinmobiliaria.com/p/14307027-PH-en-Venta-en-Pompeya-Neuquen-al-400",
+      "title": "Bessone - PH en Venta en Pompeya - Neuquen al 400",
+      "property_type": "PH",
+      "price_usd": 138900,
+      "address": "Neuquen al 400",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 97,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Bessone Inmobiliaria",
+      "agency_name": "Bessone Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/bessone-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14307027_97252903660642156413738883749198042883303697754941273690715884941514828187003_og.jpg",
+        "https://static.tokkobroker.com/pictures/14307027_97252903660642156413738883749198042883303697754941273690715884941514828187003.jpg",
+        "https://static.tokkobroker.com/pictures/14307027_30139066251257110543404907026020951859862094945107888836628261085112194419375.jpg",
+        "https://static.tokkobroker.com/pictures/14307027_67495471771450673199108407417692780053795893982996628923426152526467459008941.jpg",
+        "https://static.tokkobroker.com/pictures/14307027_48375780808530360713318854185331631039908850258048194103050527615640936501678.jpg"
+      ],
+      "first_seen_at": "2026-12-15T20:06:43.424505+00:00"
     },
     {
       "url": "https://www.ademarocaranza.com/casa---chalet-venta-san-juan_463312_propiedad-inmobiliaria.html",
