@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:00:05.277391+00:00",
+  "updated_at": "2026-12-15T00:02:48.397189+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 251,
-    "property_pages_checked": 3610,
-    "matches_found": 137
+    "agencies_responded": 277,
+    "property_pages_checked": 4002,
+    "matches_found": 141
   },
   "properties": [
     {
@@ -463,6 +463,52 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250030/medium/img_475418_6131328_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://gomezbilliotpropiedades.com.ar/ad/casa-3-ambientes-con-parque-en-chapadmalal",
+      "title": "Casa 3 ambientes con parque en Chapadmalal",
+      "property_type": "Casa",
+      "price_usd": 88000,
+      "address": "C. 783 & C. 6, Col. Chapadmalal, Provincia de Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 100,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Gomez Billiot Propiedades",
+      "agency_name": "Gomez Billiot Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gomez-billiot-propiedades-mar-del-plata/",
+      "photos": [
+        "https://gomezbilliotpropiedades.com.ar/uploads/gomezbilliotpropiedades/images/thumbs/WM-7157-1781797168zhajz-img-20260618-wa0050-editjpg.jpeg",
+        "https://gomezbilliotpropiedades.com.ar/uploads/gomezbilliotpropiedades/images/WM-7157-1781797168zhajz-img-20260618-wa0050-editjpg.jpeg",
+        "https://gomezbilliotpropiedades.com.ar/uploads/gomezbilliotpropiedades/images/WM-10204-1777475274xdd7a-20251207-152730jpg.jpeg",
+        "https://gomezbilliotpropiedades.com.ar/uploads/gomezbilliotpropiedades/images/WM-9739-1777475274kttdu-20251207-153311jpg.jpeg",
+        "https://gomezbilliotpropiedades.com.ar/uploads/gomezbilliotpropiedades/images/WM-6537-17774752744c4vc-20251207-152738jpg.jpeg"
+      ],
+      "first_seen_at": "2026-12-15T00:02:48.397189+00:00"
+    },
+    {
+      "url": "https://adrianamartellitipropiedades.ar/ad/casa-3-ambientes-con-garage-y-patio-villa-ballester",
+      "title": "CASA 3 AMBIENTES CON GARAGE Y PATIO - VILLA BALLESTER",
+      "property_type": "Casa",
+      "price_usd": 89000,
+      "address": "CASA 3 AMBIENTES CON GARAGE Y PATIO - VILLA BALLESTER",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 100,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Adriana Martelliti Estudio Inmobiliario · Interiorismo",
+      "agency_name": "Adriana Martelliti Estudio Inmobiliario · Interiorismo",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/adriana-martelliti-estudio-inmobiliario-interiorismo-mar-del-plata/",
+      "photos": [
+        "https://adrianamartellitipropiedades.ar/uploads/adrianamartellitipropiedades/images/thumbs/1790192775i47wa-fbcf689903ab744fac190450aa7a9215jpg.jpeg",
+        "https://adrianamartellitipropiedades.ar/uploads/adrianamartellitipropiedades/images/1790192775i47wa-fbcf689903ab744fac190450aa7a9215jpg.jpeg",
+        "https://adrianamartellitipropiedades.ar/uploads/adrianamartellitipropiedades/images/1790192775lnvon-074882f8a30e42c32936527c7b3d6b29jpg.jpeg",
+        "https://adrianamartellitipropiedades.ar/uploads/adrianamartellitipropiedades/images/17901927744feur-c2603f18f75b2e3ff488e1dd0597ecfejpg.jpeg",
+        "https://adrianamartellitipropiedades.ar/uploads/adrianamartellitipropiedades/images/1790192774zzs4y-980b947c560c5e75a5915dc05b9cd5cbjpg.jpeg"
+      ],
+      "first_seen_at": "2026-12-15T00:02:48.397189+00:00"
     },
     {
       "url": "https://www.melinaacamporapropiedades.com/casa---chalet-venta-el-martillo_442086_propiedad-inmobiliaria.html",
@@ -1357,6 +1403,52 @@
         "https://static.tokkobroker.com/pictures/14420504_19043268426504921402507019466914610735483554877702480588615536794143220677835.jpg"
       ],
       "first_seen_at": "2026-12-14T17:21:00.633961+00:00"
+    },
+    {
+      "url": "https://damianiglesiasinmobiliaria.com/ad/venta-chalet-4amb-playroom-cochera-2-autos",
+      "title": "VENTA CHALET 4AMB PLAYROOM COCHERA 2 AUTOS",
+      "property_type": "Chalet",
+      "price_usd": 110000,
+      "address": "VENTA CHALET 4AMB PLAYROOM COCHERA 2 AUTOS",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 137,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria DAMIAN IGLESIAS PROPIEDADES Chalets & Dptos.",
+      "agency_name": "Inmobiliaria DAMIAN IGLESIAS PROPIEDADES Chalets & Dptos.",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-damian-iglesias-propiedades-chalets-dptos-mar-del-plata/",
+      "photos": [
+        "https://damianiglesiasinmobiliaria.com/uploads/damianiglesiasinmobiliaria/images/thumbs/1795042765146pi-img-20261118-wa0160.jpg",
+        "https://damianiglesiasinmobiliaria.com/uploads/damianiglesiasinmobiliaria/images/1795042765146pi-img-20261118-wa0160.jpg",
+        "https://damianiglesiasinmobiliaria.com/uploads/damianiglesiasinmobiliaria/images/17950427555fvcg-img-20261118-wa0169.jpg",
+        "https://damianiglesiasinmobiliaria.com/uploads/damianiglesiasinmobiliaria/images/1795042755frrf2-img-20261118-wa0175.jpg",
+        "https://damianiglesiasinmobiliaria.com/uploads/damianiglesiasinmobiliaria/images/1795042755visnw-img-20261118-wa0166.jpg"
+      ],
+      "first_seen_at": "2026-12-15T00:02:48.397189+00:00"
+    },
+    {
+      "url": "https://fabianagarcia.com.ar/ad/chalet-en-venta-de-4-ambientes-con-playroom-garage-doble-y-parque-barrio-lopez-de-gomara",
+      "title": "CHALET EN VENTA DE 4 AMBIENTES CON PLAYROOM, GARAGE DOBLE Y PARQUE | BARRIO LOPEZ DE GOMARA",
+      "property_type": "Chalet",
+      "price_usd": 110000,
+      "address": "CHALET EN VENTA DE 4 AMBIENTES CON PLAYROOM, GARAGE DOBLE Y PARQUE | BARRIO LOPEZ DE GOMARA",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 137,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Fabiana García.",
+      "agency_name": "Inmobiliaria Fabiana García.",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-fabiana-garcia-mar-del-plata/",
+      "photos": [
+        "https://fabianagarcia.com.ar/uploads/fabianagarcia/images/thumbs/WM-3787-1795552912d126m-f6302e40-dc25-4db4-9c57-34ca3fe06941.jpg",
+        "https://fabianagarcia.com.ar/uploads/fabianagarcia/images/WM-3787-1795552912d126m-f6302e40-dc25-4db4-9c57-34ca3fe06941.jpg",
+        "https://fabianagarcia.com.ar/uploads/fabianagarcia/images/WM-1618-17955529118nopw-ad81dfba-79f4-4a7d-9ea5-a69bfbaa2680.jpg",
+        "https://fabianagarcia.com.ar/uploads/fabianagarcia/images/WM-5524-17955529116i4hy-728771ee-496b-4f56-8109-c595df00c8a7.jpg",
+        "https://fabianagarcia.com.ar/uploads/fabianagarcia/images/WM-7692-1795552912fgnoj-aa60d944-14a5-4537-be35-206ddbc74e38.jpg"
+      ],
+      "first_seen_at": "2026-12-15T00:02:48.397189+00:00"
     },
     {
       "url": "http://www.loriniabraham.com/p/14796572-PH-en-Venta-en-Don-Bosco-Moreno-al-4500",
