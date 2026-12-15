@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:52:24.384750+00:00",
+  "updated_at": "2026-12-15T10:27:48.123138+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 251,
-    "property_pages_checked": 3603,
-    "matches_found": 142
+    "agencies_responded": 252,
+    "property_pages_checked": 3621,
+    "matches_found": 140
   },
   "properties": [
     {
@@ -716,29 +716,6 @@
         "https://static.tokkobroker.com/pictures/4606846_59228626282483805745264455536823143456041568383730788180733244801749256262823.jpg"
       ],
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
-    },
-    {
-      "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
-      "title": "VENTA DUPLEX 3 AMB CON GARAGE/PATIO APTO CREDITO - BARRIO CONSTITUCION",
-      "property_type": "Duplex",
-      "price_usd": 95000,
-      "address": "Mar del Plata, Buenos Aires, Argentina",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 94,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Vivian Ronzoni Propiedades",
-      "agency_name": "Vivian Ronzoni Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
-      "photos": [
-        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MjAyMDI2MTAwMTA5MTM1NC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-        "https://images.wasi.co/inmuebles/b1090682020261001091354.jpeg",
-        "https://images.wasi.co/empresas/b20221102122917.png",
-        "https://ronzonipropiedades.com.ar/images/yellow man.png",
-        "https://images.wasi.co/perfiles/b20230616084735210207.png"
-      ],
-      "first_seen_at": "2026-12-14T23:00:05.277391+00:00"
     },
     {
       "url": "https://www.delduca.com.ar/casa---chalet-venta-parque-luro_470373_propiedad-inmobiliaria.html",
@@ -1935,29 +1912,6 @@
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
     },
     {
-      "url": "https://www.guarinoinmobiliaria.com.ar/propiedad/mar-del-plata/venta/chalets-casas/962",
-      "title": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
-      "property_type": "Chalet",
-      "price_usd": 120000,
-      "address": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 121,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Guarino Inmobiliaria",
-      "agency_name": "Guarino Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/guarino-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_681x511.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_120x120.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11635/full_120x120.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11632/full_120x120.jpg",
-        "https://www.guarinoinmobiliaria.com.ar/uploads/11509/full_120x120.jpg"
-      ],
-      "first_seen_at": "2026-12-15T08:52:24.384750+00:00"
-    },
-    {
       "url": "https://lochockipropiedades.com.ar/casa---chalet-venta-playa-chapadmalal_457138_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Playa Chapadmalal",
       "property_type": "Chalet",
@@ -2277,6 +2231,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_457080_4822750_3.jpg"
       ],
       "first_seen_at": "2026-12-15T02:27:48.776602+00:00"
+    },
+    {
+      "url": "https://www.silvinaveganegociosinmobiliarios.com/casa---chalet-venta-bosque-grande_477258_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Bosque Grande",
+      "property_type": "Chalet",
+      "price_usd": 125000,
+      "address": "Vertiz 8864, Bosque Grande",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 100,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Silvina Vega NEGOCIOS INMOBILIARIOS",
+      "agency_name": "Silvina Vega NEGOCIOS INMOBILIARIOS",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/silvina-vega-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_9502227.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/477258_9502227.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_7861736.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_5125269.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_9181076.jpg"
+      ],
+      "first_seen_at": "2026-12-15T10:27:48.123138+00:00"
     },
     {
       "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
@@ -3028,29 +3005,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/img_470840_5858547_3.png"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://ronzonipropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/9853318",
-      "title": "VENTA CASA(3) AMB. TOTALMENTE RECICLADA - PARQUE LURO",
-      "property_type": "Casa",
-      "price_usd": 135000,
-      "address": "Mar del Plata, Buenos Aires, Argentina",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 90,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Vivian Ronzoni Propiedades",
-      "agency_name": "Vivian Ronzoni Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
-      "photos": [
-        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MzQyMDI2MDUxMzAzMTAzMC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-        "https://images.wasi.co/inmuebles/b1090683420260513031030.jpeg",
-        "https://images.wasi.co/empresas/b20221102122917.png",
-        "https://ronzonipropiedades.com.ar/images/yellow man.png",
-        "https://images.wasi.co/perfiles/b20230616084735210207.png"
-      ],
-      "first_seen_at": "2026-12-14T23:00:05.277391+00:00"
     },
     {
       "url": "https://www.palmapropiedades.com.ar/casa---chalet-venta-parque-luro_472356_propiedad-inmobiliaria.html",
