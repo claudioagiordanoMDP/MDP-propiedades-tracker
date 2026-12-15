@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T02:27:48.776602+00:00",
+  "updated_at": "2026-12-15T04:21:00.771850+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,8 +25,8 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 231,
-    "property_pages_checked": 3252,
+    "agencies_responded": 238,
+    "property_pages_checked": 3373,
     "matches_found": 137
   },
   "properties": [
@@ -371,29 +371,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_473510_4758086_3.jpg"
       ],
       "first_seen_at": "2026-12-15T02:27:48.776602+00:00"
-    },
-    {
-      "url": "https://www.marinoperez.com.ar/casa---chalet-venta-aeroparque_428058_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Aeroparque",
-      "property_type": "Chalet",
-      "price_usd": 85000,
-      "address": "Lijo López 7464, Aeroparque",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 330,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Marino Pérez",
-      "agency_name": "Inmobiliaria Marino Pérez",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-marino-perez-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/428058_2881003_25.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/428058_2881003_25.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_428058_6622672_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_428058_3776944_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_428058_1650374_4.jpg"
-      ],
-      "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
     },
     {
       "url": "https://www.introcasopropiedades.com.ar/p/4318095-PH-en-Venta-en-Mar-Del-Plata",
@@ -2247,7 +2224,8 @@
       "agency_name": "TP Tornato",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
       "photos": [
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2025/06/IMG_0955-680x510.jpg"
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2026/01/FACHADA-DIA-1-680x510.jpg",
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2021/02/1-16.jpg"
       ],
       "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
     },
@@ -2614,6 +2592,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250132/medium/img_473828_1033618_3.jpg"
       ],
       "first_seen_at": "2026-12-15T02:27:48.776602+00:00"
+    },
+    {
+      "url": "http://www.estudiounopropiedades.com/p/11182017-Casa-en-Venta-en-Sierra-De-Los-Padres-ADOLFO-al-300",
+      "title": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "property_type": "Casa",
+      "price_usd": 130000,
+      "address": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 123,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Estudio Uno Propiedades",
+      "agency_name": "Estudio Uno Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/estudio-uno-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924_og.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_35643226878236714491757626957511302794355685688389974674540829509625844523263.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_63762797048198195746783399590769996250810761164672952124311033428834598598301.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_25969311380907956401598419469491776492342410086600004281028623595185925955643.jpg"
+      ],
+      "first_seen_at": "2026-12-15T04:21:00.771850+00:00"
     },
     {
       "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-caisamar_473643_propiedad-inmobiliaria.html",
