@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T14:39:03.156919+00:00",
+  "updated_at": "2026-12-15T16:22:11.756643+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 234,
-    "property_pages_checked": 3303,
-    "matches_found": 137
+    "agencies_responded": 229,
+    "property_pages_checked": 3212,
+    "matches_found": 142
   },
   "properties": [
     {
@@ -302,6 +302,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/406665_6999664_DSC0.JPG"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://www.homes-land.com.ar/ph-venta-san-juan_477289_propiedad-inmobiliaria.html",
+      "title": "PH en Venta en San Juan",
+      "property_type": "PH",
+      "price_usd": 85000,
+      "address": "Misiones 2444, San Juan",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 99,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Homes and Land",
+      "agency_name": "Homes and Land",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/homes-and-land-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_477289_5753398_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/img_477289_5753398_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_477289_5176833_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_477289_5238872_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250036/medium/img_477289_7439862_3.jpg"
+      ],
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
     },
     {
       "url": "https://www.inmobiliariacaiani.com.ar/casa---chalet-venta-punta-mogotes_472522_propiedad-inmobiliaria.html",
@@ -787,29 +810,6 @@
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
     },
     {
-      "url": "https://www.santosinmuebles.com/p/9478965-Casa-en-Venta-en-Estrada-Antonio-Alice--al-6800",
-      "title": "Santos Inmuebles - Casa en Venta en Estrada - Antonio Alice  al 6800",
-      "property_type": "Casa",
-      "price_usd": 95000,
-      "address": "Antonio Alice al 6800",
-      "bedrooms": 7,
-      "garages": 1,
-      "built_area_m2": 236,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Santos Propiedades",
-      "agency_name": "Santos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047_og.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_46121158632663834402200679661063940812893066075045159102578244728038129669875.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_63957340444162809469903622226145351924470634324399241016461588956635995740355.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
-      ],
-      "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
-    },
-    {
       "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
       "title": "VENTA DUPLEX 3 AMB CON GARAGE/PATIO APTO CREDITO - BARRIO CONSTITUCION",
       "property_type": "Duplex",
@@ -1222,6 +1222,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "http://www.carlaguzman.com.ar/p/5311763-Casa-en-Venta-en-Punta-Mogotes",
+      "title": "GUZMÁN PROPIEDADES - Casa en Venta-Alquiler en Punta Mogotes - Punta Mogotes",
+      "property_type": "Casa",
+      "price_usd": 105000,
+      "address": "Punta Mogotes",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 101,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Carla Guzmán Propiedades",
+      "agency_name": "Carla Guzmán Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/carla-guzman-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/67337517_og.jpg",
+        "https://static.tokkobroker.com/pictures/47569267803491010529996487580318555854824500156897759519053963429303647723412.jpg",
+        "https://static.tokkobroker.com/pictures/64743916976363897024751956991170005360775358177989238483955500435208314857155.jpg",
+        "https://static.tokkobroker.com/pictures/5959332699442337633696353442328928304260856587297440000249603343356197886741.jpg",
+        "https://static.tokkobroker.com/pictures/24442253219495439936864040923551825353570166026680532116008698554855417952745.jpg"
+      ],
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
+    },
+    {
       "url": "https://www.echeverriaprop.com/ph-venta-pompeya_402595_propiedad-inmobiliaria.html",
       "title": "PH en Venta en Pompeya",
       "property_type": "PH",
@@ -1358,6 +1381,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250174/medium/315751_2166782_2025022.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "http://www.canicoba.com.ar/p/7929328-Casa-en-Venta-en-Punta-Mogotes-Darregueyra-al-2900",
+      "title": "Canicoba Propiedades - Casa en Venta en Punta Mogotes - Darregueyra al 2900",
+      "property_type": "Casa",
+      "price_usd": 110000,
+      "address": "Darregueyra al 2900",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 150,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Canicoba Propiedades",
+      "agency_name": "Canicoba Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/canicoba-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7929328_74971921239857104420352441538077839724059645850786285375193270962024443823286_og.jpg",
+        "https://static.tokkobroker.com/w_pics/7929328_74971921239857104420352441538077839724059645850786285375193270962024443823286.jpg",
+        "https://static.tokkobroker.com/w_pics/7929328_33721238187102663987599215477111880100252933101390884661214129750089871106866.jpg",
+        "https://static.tokkobroker.com/w_pics/7929328_109536078874307709763384329076315012063179432338936547697364792847021230670850.jpg",
+        "https://static.tokkobroker.com/w_pics/7929328_31192190956096948609966198408579021124420803010645229304938952884866644160848.jpg"
+      ],
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
     },
     {
       "url": "https://www.ceronepropiedades.com/casa---chalet-venta-punta-mogotes_472082_propiedad-inmobiliaria.html",
@@ -1564,6 +1610,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/398626_7214451_IMG_.JPEG"
       ],
       "first_seen_at": "2026-12-15T02:27:48.776602+00:00"
+    },
+    {
+      "url": "http://www.carlaguzman.com.ar/p/14571301-PH-en-Venta-en-Villa-Primera",
+      "title": "GUZMÁN PROPIEDADES - PH en Venta en Villa Primera - Villa Primera",
+      "property_type": "PH",
+      "price_usd": 115000,
+      "address": "Villa Primera",
+      "bedrooms": 5,
+      "garages": 3,
+      "built_area_m2": 136,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Carla Guzmán Propiedades",
+      "agency_name": "Carla Guzmán Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/carla-guzman-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14571301_78109166743538773981173713027652950160796142478845365043783798017912960433600_og.jpg",
+        "https://static.tokkobroker.com/pictures/14571301_78109166743538773981173713027652950160796142478845365043783798017912960433600.jpg",
+        "https://static.tokkobroker.com/pictures/14571301_99436833178130377143574628501548495370764530930745781577050836063777572725497.jpg",
+        "https://static.tokkobroker.com/pictures/14571301_20465927331505507213117761015065000138509857254367224905291099318569490755594.jpg",
+        "https://static.tokkobroker.com/pictures/14571301_46521078702524126437165430099393677132053589194792927680928646692340959092887.jpg"
+      ],
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
     },
     {
       "url": "https://www.ceronepropiedades.com/casa---chalet-venta-mar-del-plata_467009_propiedad-inmobiliaria.html",
@@ -2139,27 +2208,27 @@
       "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
     },
     {
-      "url": "http://www.forcicpropiedades.com/p/7641093-PH-en-Venta-en-Punta-Mogotes",
-      "title": "Forcic Propiedades - PH en Venta-Alquiler-Alquiler temporario en Punta Mogotes - Punta Mogotes",
-      "property_type": "PH",
+      "url": "https://www.gonzalez-propiedades.com/duplex-venta-constitucion_475207_propiedad-inmobiliaria.html",
+      "title": "Dúplex en Venta en Constitución",
+      "property_type": "Duplex",
       "price_usd": 125000,
-      "address": "Punta Mogotes",
+      "address": "Aguirre 4468, Constitución",
       "bedrooms": 3,
       "garages": 1,
-      "built_area_m2": 80,
+      "built_area_m2": 140,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Forcic Propiedades",
-      "agency_name": "Forcic Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/forcic-propiedades-mar-del-plata/",
+      "seller": "González Propiedades",
+      "agency_name": "González Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gonzalez-propiedades-mar-del-plata/",
       "photos": [
-        "https://static.tokkobroker.com/sm_pics/122353496_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/8875_Forcic%20Propiedades/GH5NiESm_2x.jpeg",
-        "https://static.tokkobroker.com/pictures/7641093_10398577005526912369857079039300496323826885136027176124414826959337489954673.jpg",
-        "https://static.tokkobroker.com/pictures/7641093_95549878031565235446564706693043637261931640999859505345248309888866267237916.jpg",
-        "https://static.tokkobroker.com/pictures/7641093_35386546731735513465652097532218495644903772042910644936688602290635676885377.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_475207_5948462_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/img_475207_5948462_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_475207_8236304_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_475207_7963447_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_475207_8852894_3.jpg"
       ],
-      "first_seen_at": "2026-12-15T06:26:46.086519+00:00"
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
     },
     {
       "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-mar-del-plata_427817_propiedad-inmobiliaria.html",
@@ -2267,8 +2336,8 @@
       "agency_name": "TP Tornato",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
       "photos": [
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2026/01/FACHADA-DIA-1-680x510.jpg",
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2021/02/1-16.jpg"
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2023/07/31-680x510.jpg",
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-04-151500-3-630x510.jpg"
       ],
       "first_seen_at": "2026-12-14T15:40:47.250963+00:00"
     },
@@ -2614,6 +2683,52 @@
       "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
     },
     {
+      "url": "http://www.estudiounopropiedades.com/p/11182017-Casa-en-Venta-en-Sierra-De-Los-Padres-ADOLFO-al-300",
+      "title": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "property_type": "Casa",
+      "price_usd": 130000,
+      "address": "Estudio Uno Propiedades - Casa en Venta en Sierra De Los Padres - ADOLFO al 300",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 123,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Estudio Uno Propiedades",
+      "agency_name": "Estudio Uno Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/estudio-uno-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924_og.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_72563956073920583961091114797712534177430515889510662569950162378780213224924.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_35643226878236714491757626957511302794355685688389974674540829509625844523263.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_63762797048198195746783399590769996250810761164672952124311033428834598598301.jpg",
+        "https://static.tokkobroker.com/pictures/11182017_25969311380907956401598419469491776492342410086600004281028623595185925955643.jpg"
+      ],
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
+    },
+    {
+      "url": "https://www.gonzalez-propiedades.com/duplex-venta-villa-primera_472960_propiedad-inmobiliaria.html",
+      "title": "Dúplex en Venta en Villa Primera",
+      "property_type": "Duplex",
+      "price_usd": 130000,
+      "address": "Perú 435, Villa Primera",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 223,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "González Propiedades",
+      "agency_name": "González Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gonzalez-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_8155414_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/img_472960_8155414_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_6347647_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_9641694_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250033/medium/img_472960_8944535_3.jpg"
+      ],
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
+    },
+    {
       "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-caisamar_473643_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Caisamar",
       "property_type": "Chalet",
@@ -2818,29 +2933,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_474662_8042905_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://www.gagopropiedades.com/p/8071823-Casa-en-Venta-en-Mar-Del-Plata-Gaboto--4700",
-      "title": "Gago Estudio Inmobiliario - Casa en Venta en Mar Del Plata - Gaboto  4700",
-      "property_type": "Casa",
-      "price_usd": 135000,
-      "address": "Gaboto 4700",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 175,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Gago Estudio Inmobiliario",
-      "agency_name": "Gago Estudio Inmobiliario",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gago-estudio-inmobiliario-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349_og.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_57001649547634059835697294703219082212206554094304174865810440211624931950779.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_44136524291448060096945011756788036825118005424223204291489925197447002588638.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_51217314841876774053652681139863813442969698831297956874205462626112261290552.jpg"
-      ],
-      "first_seen_at": "2026-12-15T06:26:46.086519+00:00"
     },
     {
       "url": "https://www.nataliadepaolipropiedades.com/casa---chalet-venta-mar-del-plata_419707_propiedad-inmobiliaria.html",
@@ -3139,6 +3231,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/img_467304_2484450_3.jpg"
       ],
       "first_seen_at": "2026-12-14T13:28:28.214032+00:00"
+    },
+    {
+      "url": "https://www.chbpropiedades.com.ar/p/14538653-Casa-en-Venta-en-Villa-Primera-Importante-propiedad-en-Block---Marconi-esq.-Brandsen",
+      "title": "Cherú Baliña Propiedades - Casa en Venta en Villa Primera - Importante propiedad en Block - Marconi esq. Brandsen",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Importante propiedad en Block - Marconi esq. Brandsen",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 260,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cheru - Baliña Propiedades",
+      "agency_name": "Cheru - Baliña Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cheru-balina-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040_og.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_54507536790885966087026712904468745742955795415924487385428241998846154047022.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_11681155994071814812334880358749044661203105638109149744158607353076491781503.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
+      ],
+      "first_seen_at": "2026-12-15T16:22:11.756643+00:00"
     },
     {
       "url": "https://www.contrerasgonzalez.com.ar/casa---chalet-venta-mar-de-cobo_437199_propiedad-inmobiliaria.html",
