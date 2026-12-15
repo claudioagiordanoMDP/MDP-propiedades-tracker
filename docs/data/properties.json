@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T20:06:43.424505+00:00",
+  "updated_at": "2026-12-15T21:55:10.507944+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 223,
-    "property_pages_checked": 3341,
-    "matches_found": 144
+    "agencies_responded": 251,
+    "property_pages_checked": 3603,
+    "matches_found": 149
   },
   "properties": [
     {
@@ -190,6 +190,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_422704_1621103_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://soriapropiedades.com.ar/duplex-venta-los-pinares-mar-del-plata/10518403",
+      "title": "VENTA DE DUPLEX 3 AMBIENTES, ¡¡APTO CRÉDITO!! GORRITI 108.",
+      "property_type": "Duplex",
+      "price_usd": 82000,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 90,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "SORIA PROPIEDADES",
+      "agency_name": "SORIA PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
+      "photos": [
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX3ZlbnRhX2RlX2R1cGxleF8zX2FtYmllbnRlc19hcF8xNzkzMDQwNjA1LTIzM184NDk3LmpwZWciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6NTU1LCJoZWlnaHQiOjQxNiwiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+        "https://images.wasi.co/inmuebles/b_venta_de_duplex_3_ambientes_ap_1793040605-233_8497.jpeg",
+        "https://images.wasi.co/empresas/b20251218022953.png",
+        "https://soriapropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20260213015332275568.png"
+      ],
+      "first_seen_at": "2026-12-15T21:55:10.507944+00:00"
     },
     {
       "url": "https://www.costeyfreuler.com/casa---chalet-venta-mar-del-plata_419799_propiedad-inmobiliaria.html",
@@ -808,6 +831,29 @@
         "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
       ],
       "first_seen_at": "2026-12-15T18:07:40.385717+00:00"
+    },
+    {
+      "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
+      "title": "VENTA DUPLEX 3 AMB CON GARAGE/PATIO APTO CREDITO - BARRIO CONSTITUCION",
+      "property_type": "Duplex",
+      "price_usd": 95000,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 94,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Vivian Ronzoni Propiedades",
+      "agency_name": "Vivian Ronzoni Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
+      "photos": [
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MjAyMDI2MTAwMTA5MTM1NC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
+        "https://images.wasi.co/inmuebles/b1090682020261001091354.jpeg",
+        "https://images.wasi.co/empresas/b20221102122917.png",
+        "https://ronzonipropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20230616084735210207.png"
+      ],
+      "first_seen_at": "2026-12-15T21:55:10.507944+00:00"
     },
     {
       "url": "https://www.delduca.com.ar/casa---chalet-venta-parque-luro_470373_propiedad-inmobiliaria.html",
@@ -2345,6 +2391,26 @@
       "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
     },
     {
+      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
+      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "property_type": "Duplex",
+      "price_usd": 125000,
+      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 110,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "TP Tornato",
+      "agency_name": "TP Tornato",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
+      "photos": [
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2023/07/31-680x510.jpg",
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-04-151500-3-630x510.jpg"
+      ],
+      "first_seen_at": "2026-12-15T21:55:10.507944+00:00"
+    },
+    {
       "url": "https://www.dantepropiedades.com/casa---chalet-venta-los-pinares_476471_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Los Pinares",
       "property_type": "Chalet",
@@ -3098,6 +3164,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "https://ronzonipropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/9853318",
+      "title": "VENTA CASA(3) AMB. TOTALMENTE RECICLADA - PARQUE LURO",
+      "property_type": "Casa",
+      "price_usd": 135000,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 90,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Vivian Ronzoni Propiedades",
+      "agency_name": "Vivian Ronzoni Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
+      "photos": [
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MzQyMDI2MDUxMzAzMTAzMC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
+        "https://images.wasi.co/inmuebles/b1090683420260513031030.jpeg",
+        "https://images.wasi.co/empresas/b20221102122917.png",
+        "https://ronzonipropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20230616084735210207.png"
+      ],
+      "first_seen_at": "2026-12-15T21:55:10.507944+00:00"
+    },
+    {
       "url": "https://www.ceronepropiedades.com/casa---chalet-venta-alfar_469239_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Alfar",
       "property_type": "Chalet",
@@ -3326,6 +3415,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_437199_6883325_3.jpeg"
       ],
       "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
+    },
+    {
+      "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
+      "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Falkner al 6700",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 137,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_name": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/goncebate-loscalzo-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779_og.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_97572032917286767643555950884780811852222141462251307107944499902290708565695.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_59562620172908904741853664349784098973055634922297512402325600089207271648418.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_38526602220138885804776003484374561055401149198470456671150569624765591312827.jpg"
+      ],
+      "first_seen_at": "2026-12-15T21:55:10.507944+00:00"
     }
   ]
 }
