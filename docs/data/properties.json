@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T06:26:46.086519+00:00",
+  "updated_at": "2026-12-15T08:52:24.384750+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 248,
-    "property_pages_checked": 3539,
-    "matches_found": 141
+    "agencies_responded": 251,
+    "property_pages_checked": 3603,
+    "matches_found": 142
   },
   "properties": [
     {
@@ -1933,6 +1933,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250135/medium/428420_3195456_FICHA 752 LIBER.jpeg"
       ],
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
+    },
+    {
+      "url": "https://www.guarinoinmobiliaria.com.ar/propiedad/mar-del-plata/venta/chalets-casas/962",
+      "title": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
+      "property_type": "Chalet",
+      "price_usd": 120000,
+      "address": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 121,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Guarino Inmobiliaria",
+      "agency_name": "Guarino Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/guarino-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_681x511.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_120x120.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11635/full_120x120.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11632/full_120x120.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11509/full_120x120.jpg"
+      ],
+      "first_seen_at": "2026-12-15T08:52:24.384750+00:00"
     },
     {
       "url": "https://lochockipropiedades.com.ar/casa---chalet-venta-playa-chapadmalal_457138_propiedad-inmobiliaria.html",
