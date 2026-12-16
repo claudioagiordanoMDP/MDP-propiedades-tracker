@@ -1,17 +1,370 @@
 [
-  {"name": "Robles Casas & Campos", "website": "https://www.roblescasasycampos.com.ar/"},
-  {"name": "Sanz y Ordoqui Propiedades", "website": "https://www.sanzyordoqui.com.ar/"},
-  {"name": "Espatolero & Lorenzo Propiedades", "website": "https://www.espatolerolorenzo.com.ar/"},
-  {"name": "Bellucci Propiedades", "website": "https://www.belluccipropiedades.com/"},
-  {"name": "D'Angelo Propiedades", "website": "https://www.dangelopropiedades.com.ar/"},
-  {"name": "Fortunato Propiedades", "website": "https://www.fortunatopropiedades.com.ar/"},
-  {"name": "Lombardo Propiedades", "website": "https://www.lombardopropiedades.com.ar/"},
-  {"name": "Mazza Propiedades", "website": "https://www.mazzapropiedades.com.ar/"},
-  {"name": "Gómez Propiedades Mar del Plata", "website": "https://www.gomezpropiedades.com.ar/"},
-  {"name": "Cabrera Propiedades", "website": "https://www.cabrerapropiedades.com.ar/"},
-  {"name": "Escribano Propiedades", "website": "https://www.escribanopropiedades.com.ar/"},
-  {"name": "Fassio Propiedades", "website": "https://www.fassiopropiedades.com.ar/"},
-  {"name": "Mendez & Asociados Propiedades", "website": "https://www.mendezpropiedades.com.ar/"},
-  {"name": "Paz Propiedades Mar del Plata", "website": "https://www.pazpropiedades.com.ar/"},
-  {"name": "Villar Propiedades", "website": "https://www.villarpropiedades.com.ar/"}
+  {
+    "name": "Alías Propiedades",
+    "website": "https://www.aliaspropiedades.com.ar/"
+  },
+  {
+    "name": "Andrea Paoli Propiedades",
+    "website": "https://www.appropiedades.com.ar/"
+  },
+  {
+    "name": "Apartamentos Malabia",
+    "website": "https://www.apartamentosmalabia.com.ar/"
+  },
+  {
+    "name": "Arenal Propiedades",
+    "website": "https://www.arenalpropiedades.com/"
+  },
+  {
+    "name": "Barragan Propiedades",
+    "website": "https://www.barraganpropiedades.com.ar/"
+  },
+  {
+    "name": "Bartoli Propiedades",
+    "website": "https://www.bartolipropiedades.com/"
+  },
+  {
+    "name": "Bellucci Propiedades",
+    "website": "https://www.belluccipropiedades.com/"
+  },
+  {
+    "name": "Bocian Propiedades",
+    "website": "https://www.bocianpropiedades.com/"
+  },
+  {
+    "name": "Burga Propiedades",
+    "website": "https://www.walterburga.com.ar/"
+  },
+  {
+    "name": "Business Manager Propiedades",
+    "website": "https://www.businessmanager.com.ar/"
+  },
+  {
+    "name": "Cabrera Propiedades",
+    "website": "https://www.cabrerapropiedades.com.ar/"
+  },
+  {
+    "name": "Carrone & Morbidoni",
+    "website": "https://www.carronemorbidoni.com.ar/"
+  },
+  {
+    "name": "Casal Giardina Negocios Inmobiliarios",
+    "website": "https://www.casalgiardina.com/"
+  },
+  {
+    "name": "Casas Inmobiliaria",
+    "website": "https://www.casasinmobiliaria.com.ar/"
+  },
+  {
+    "name": "D'Angelo Propiedades",
+    "website": "https://www.dangelopropiedades.com.ar/"
+  },
+  {
+    "name": "Daniel Manzanares Propiedades",
+    "website": "https://www.manzanaresvende.com.ar/"
+  },
+  {
+    "name": "DePaoli Propiedades",
+    "website": "https://www.depaolipropiedades.com.ar/"
+  },
+  {
+    "name": "Diego Greco Inmobiliaria",
+    "website": "https://www.diegogreco.com.ar/"
+  },
+  {
+    "name": "Dinardo Propiedades",
+    "website": "https://diegodinardopropiedades.com.ar/"
+  },
+  {
+    "name": "Dorian Propiedades",
+    "website": "https://www.dorianpropiedades.com.ar/"
+  },
+  {
+    "name": "Duque Williams Propiedades",
+    "website": "https://www.duquewilliams.com/"
+  },
+  {
+    "name": "Edgardo Lopez",
+    "website": "https://www.edgardolopez.com.ar/"
+  },
+  {
+    "name": "Escribano Propiedades",
+    "website": "https://www.escribanopropiedades.com.ar/"
+  },
+  {
+    "name": "Espatolero & Lorenzo Propiedades",
+    "website": "https://www.espatolerolorenzo.com.ar/"
+  },
+  {
+    "name": "Estudio Minteguiaga",
+    "website": "https://www.estudiominteguiagaprop.com/"
+  },
+  {
+    "name": "ETCHEBEHERE",
+    "website": "https://www.etchebeherepodesta.com/"
+  },
+  {
+    "name": "Farias Inmobiliaria",
+    "website": "https://www.farias-inmobiliaria.com.ar/"
+  },
+  {
+    "name": "Fassio Propiedades",
+    "website": "https://www.fassiopropiedades.com.ar/"
+  },
+  {
+    "name": "Fortunato Propiedades",
+    "website": "https://www.fortunatopropiedades.com.ar/"
+  },
+  {
+    "name": "Fronda Inmobiliaria",
+    "website": "https://www.frondainmobiliaria.com.ar/"
+  },
+  {
+    "name": "Fulquet Propiedades",
+    "website": "https://www.fulquetpropiedades.com.ar/"
+  },
+  {
+    "name": "Germán Bliger propiedades",
+    "website": "https://www.bligerpropiedades.com.ar/"
+  },
+  {
+    "name": "Gonnet Propiedades",
+    "website": "https://www.gonnetpropiedades.com/"
+  },
+  {
+    "name": "Grether Propiedades",
+    "website": "https://www.gretherpropiedades.com.ar/"
+  },
+  {
+    "name": "Groppo Diego",
+    "website": "https://www.inmobiliariagroppo.com.ar/"
+  },
+  {
+    "name": "Gómez Propiedades Mar del Plata",
+    "website": "https://www.gomezpropiedades.com.ar/"
+  },
+  {
+    "name": "Humanez Estudio Inmobiliario",
+    "website": "https://www.humanezpropiedades.com.ar/"
+  },
+  {
+    "name": "Inmobiliaria Castillo",
+    "website": "https://www.inmobiliariacastillo.com.ar/"
+  },
+  {
+    "name": "Inmobiliaria Marcos Knaidel",
+    "website": "https://www.knaidel.com.ar/"
+  },
+  {
+    "name": "inmobiliaria Mihocevich",
+    "website": "https://www.inmobiliariamihocevich.com.ar/"
+  },
+  {
+    "name": "Inmobiliaria Navarro",
+    "website": "https://www.inmobiliarianavarro.com.ar/"
+  },
+  {
+    "name": "Inmuebles Bienestar",
+    "website": "https://www.inmueblesbienestar.com.ar/"
+  },
+  {
+    "name": "J. E. Pintos Propiedades",
+    "website": "https://www.jepintospropiedades.com.ar/"
+  },
+  {
+    "name": "Katy Acevedo",
+    "website": "https://www.katyacevedo.com.ar/"
+  },
+  {
+    "name": "Kuhn Propiedades",
+    "website": "https://www.kuhnpropiedades.com.ar/"
+  },
+  {
+    "name": "L.A. Servicios Inmobiliarios",
+    "website": "https://www.laserviciosinmobiliarios.com.ar/"
+  },
+  {
+    "name": "La Battaglia Propiedades",
+    "website": "https://www.labattagliapropiedades.com.ar/"
+  },
+  {
+    "name": "Laura Chavarri Propiedades",
+    "website": "https://www.laurachavarripropiedades.com/"
+  },
+  {
+    "name": "Laura Pereyra Propiedades",
+    "website": "https://www.laurapereyraprop.com/"
+  },
+  {
+    "name": "Layus Propiedades",
+    "website": "https://www.layuspropiedades.com.ar/"
+  },
+  {
+    "name": "Lizardo Propiedades",
+    "website": "https://www.lizardopropiedades.com.ar/"
+  },
+  {
+    "name": "Lombardo Propiedades",
+    "website": "https://www.lombardopropiedades.com.ar/"
+  },
+  {
+    "name": "Lujan Fiorentino Propiedades",
+    "website": "https://www.lujanfiorentinopropiedades.com/"
+  },
+  {
+    "name": "M y F Propiedades",
+    "website": "https://www.myfpropiedades.com/"
+  },
+  {
+    "name": "M. Dazeo Propiedades",
+    "website": "https://www.mdazeo.com.ar/"
+  },
+  {
+    "name": "Maccione Propiedades",
+    "website": "https://www.maccionepropiedades.com.ar/"
+  },
+  {
+    "name": "Maisterra Propiedades",
+    "website": "https://www.maisterrainmobiliaria.com/"
+  },
+  {
+    "name": "Mariano Gerula Propiedades",
+    "website": "https://www.marianogerulapropiedades.com/"
+  },
+  {
+    "name": "Marina Bienes Raices",
+    "website": "https://mbr.com.ar/"
+  },
+  {
+    "name": "Mario Nuñez",
+    "website": "https://www.marionunezpropiedades.com/"
+  },
+  {
+    "name": "Marta Moghames Estudio Inmobiliario",
+    "website": "https://www.moghames.com.ar/"
+  },
+  {
+    "name": "Mauro Musso Propiedades",
+    "website": "https://mauromusso.com/"
+  },
+  {
+    "name": "Mazza Propiedades",
+    "website": "https://www.mazzapropiedades.com.ar/"
+  },
+  {
+    "name": "Mendez & Asociados Propiedades",
+    "website": "https://www.mendezpropiedades.com.ar/"
+  },
+  {
+    "name": "Moreno Propiedades",
+    "website": "https://www.morenopropiedades.com.ar/"
+  },
+  {
+    "name": "Muñoz Propiedades",
+    "website": "https://www.munozpropiedades.com/"
+  },
+  {
+    "name": "Oppezzi Propiedades",
+    "website": "https://www.patriciaoppezzipropiedades.com/"
+  },
+  {
+    "name": "Ortiz Propiedades",
+    "website": "https://www.mrortizpropiedades.com.ar/"
+  },
+  {
+    "name": "Pablo Duro Negocios Inmobiliarios",
+    "website": "https://www.duropropiedades.com.ar/"
+  },
+  {
+    "name": "Pannuti Negocios Inmobiliarios",
+    "website": "https://www.pannuti.com.ar/"
+  },
+  {
+    "name": "Papaleo Propiedades",
+    "website": "https://www.papaleopropiedades.com.ar/"
+  },
+  {
+    "name": "Paz Propiedades Mar del Plata",
+    "website": "https://www.pazpropiedades.com.ar/"
+  },
+  {
+    "name": "Perticará Propiedades",
+    "website": "https://www.perticaraprop.com.ar/"
+  },
+  {
+    "name": "Reyes Estudio Inmobiliario",
+    "website": "https://www.reyesestudioinmobiliario.com/"
+  },
+  {
+    "name": "Robles Casas & Campos",
+    "website": "https://www.roblescasasycampos.com.ar/"
+  },
+  {
+    "name": "Roinich Propiedades",
+    "website": "https://www.roinichpropiedades.com/"
+  },
+  {
+    "name": "Sanz y Ordoqui Propiedades",
+    "website": "https://www.sanzyordoqui.com.ar/"
+  },
+  {
+    "name": "Sastre Benages Estudio Inmobiliario",
+    "website": "https://www.sastrebenages.com.ar/"
+  },
+  {
+    "name": "Scutella Propiedades",
+    "website": "https://www.scutellapropiedades.com.ar/"
+  },
+  {
+    "name": "Sebastián Antonio Propiedades",
+    "website": "https://www.sebastianantoniopropiedades.com/"
+  },
+  {
+    "name": "Silvina Benaben Propiedades",
+    "website": "https://www.silvinabenaben.com/"
+  },
+  {
+    "name": "Sonia Farias Inmobiliaria",
+    "website": "https://www.soniafarias.com.ar/"
+  },
+  {
+    "name": "Sosa Laspiur Inmobiliaria",
+    "website": "https://www.sosalaspiur.com.ar/"
+  },
+  {
+    "name": "Spano Propiedades · Inmobiliaria boutique en Mar del Plata",
+    "website": "https://www.spanopropiedades.com.ar/"
+  },
+  {
+    "name": "Travesino Propiedades",
+    "website": "https://www.travesino.com/"
+  },
+  {
+    "name": "Urbana Propiedades",
+    "website": "https://www.urbanapropiedades.com/"
+  },
+  {
+    "name": "Villar Propiedades",
+    "website": "https://www.villarpropiedades.com.ar/"
+  },
+  {
+    "name": "Vittino Propiedades",
+    "website": "https://www.vittinoprop.com.ar/"
+  },
+  {
+    "name": "Vitullo Propiedades",
+    "website": "https://www.vitullopropiedades.com/"
+  },
+  {
+    "name": "Walter Genga Propiedades",
+    "website": "https://www.waltergenga.com/"
+  },
+  {
+    "name": "Zabeo Propiedades",
+    "website": "https://zabeopropiedades.com/"
+  },
+  {
+    "name": "Zelaschi Propiedades",
+    "website": "https://www.zelaschipropiedades.com.ar/"
+  }
 ]
