@@ -109,6 +109,16 @@ OTHER_CITIES_REGEX = re.compile(
     re.I,
 )
 
+# Barrios de Mar del Plata excluidos explícitamente por el usuario
+EXCLUDED_NEIGHBORHOODS_REGEX = re.compile(
+    r"\b(?:playa\s+serena|chapadmalal|san\s+jacinto|sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?)\b",
+    re.I,
+)
+EXCLUDED_NEIGHBORHOODS_IN_BODY_REGEX = re.compile(
+    r"\b(?:barrio|zona|ubicad[oa]\s+en|en)\s+(?:el\s+)?(?:playa\s+serena|chapadmalal|san\s+jacinto|sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?)\b",
+    re.I,
+)
+
 # Estados no disponibles (RESERVADO / VENDIDO / SEÑADO / SUSPENDIDO)
 UNAVAILABLE_PRIMARY_REGEX = re.compile(
     r"\b(?:reservad[oa]|vendid[oa]|senad[oa]|suspendid[oa]|no\s+disponible|operacion\s+concretada|retirad[oa]\s+de\s+la\s+venta)\b",
@@ -257,6 +267,15 @@ def is_unavailable_status(title: str, url: str, body_text: str) -> bool:
     return bool(UNAVAILABLE_PRIMARY_REGEX.search(snippet))
 
 
+def is_excluded_neighborhood(title: str, address: str, url: str, body_text: str) -> bool:
+    """Descarta inmuebles ubicados en barrios excluidos por el usuario."""
+    primary = normalize_text(f"{title} {address} {url.replace('-', ' ').replace('/', ' ')}")
+    if EXCLUDED_NEIGHBORHOODS_REGEX.search(primary):
+        return True
+    snippet = normalize_text(body_text[:700])
+    return bool(EXCLUDED_NEIGHBORHOODS_IN_BODY_REGEX.search(snippet))
+
+
 def is_in_mar_del_plata(title: str, address: str, body_text: str) -> bool:
     primary = normalize_text(f"{title} {address}")
     # Si el título o dirección mencionan explícitamente otra ciudad sin mencionar Mar del Plata, descartar
@@ -389,9 +408,11 @@ def parse_property_html(
     if not (CRITERIA["min_price"] <= price_usd <= CRITERIA["max_price"]):
         return None
 
-    # 4. Ubicación en Mar del Plata
+    # 4. Ubicación en Mar del Plata y fuera de barrios excluidos
     address = extract_address(doc, title, json_ld)
     if not is_in_mar_del_plata(title, address, body_text):
+        return None
+    if is_excluded_neighborhood(title, address, url, body_text):
         return None
 
     # 5. Mínimo 2 dormitorios
