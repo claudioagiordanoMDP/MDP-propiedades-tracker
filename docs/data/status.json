@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T06:29:54.996583+00:00",
+  "updated_at": "2026-12-16T07:44:45.162129+00:00",
   "summary": {
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
     "agencies_responded": 252,
-    "property_pages_checked": 3627,
-    "matches_found": 154
+    "property_pages_checked": 3623,
+    "matches_found": 151
   },
   "agencies": [
     {
@@ -1934,8 +1934,8 @@
       "website": "https://www.baglionipropiedades.com.ar/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
-      "matches": 7
+      "checked": 14,
+      "matches": 0
     },
     {
       "name": "MFE Inmobiliaria rural",
