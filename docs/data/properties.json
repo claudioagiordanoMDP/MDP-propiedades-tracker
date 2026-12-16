@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:42:12.457580+00:00",
+  "updated_at": "2026-12-16T14:36:37.095022+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -26,8 +26,8 @@
     "agencies_with_website": 350,
     "agencies_scanned": 350,
     "agencies_responded": 251,
-    "property_pages_checked": 3621,
-    "matches_found": 150
+    "property_pages_checked": 3608,
+    "matches_found": 151
   },
   "properties": [
     {
@@ -213,29 +213,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_422704_1621103_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://soriapropiedades.com.ar/duplex-venta-los-pinares-mar-del-plata/10518403",
-      "title": "VENTA DE DUPLEX 3 AMBIENTES, ¡¡APTO CRÉDITO!! GORRITI 108.",
-      "property_type": "Duplex",
-      "price_usd": 82000,
-      "address": "Mar del Plata, Buenos Aires, Argentina",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 90,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "SORIA PROPIEDADES",
-      "agency_name": "SORIA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
-      "photos": [
-        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX3ZlbnRhX2RlX2R1cGxleF8zX2FtYmllbnRlc19hcF8xNzkzMDQwNjA1LTIzM184NDk3LmpwZWciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6NTU1LCJoZWlnaHQiOjQxNiwiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-        "https://images.wasi.co/inmuebles/b_venta_de_duplex_3_ambientes_ap_1793040605-233_8497.jpeg",
-        "https://images.wasi.co/empresas/b20251218022953.png",
-        "https://soriapropiedades.com.ar/images/yellow man.png",
-        "https://images.wasi.co/perfiles/b20260213015332275568.png"
-      ],
-      "first_seen_at": "2026-12-16T04:30:18.525534+00:00"
     },
     {
       "url": "https://www.costeyfreuler.com/casa---chalet-venta-mar-del-plata_419799_propiedad-inmobiliaria.html",
@@ -1015,6 +992,25 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_459528_9231543_3.jpeg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://soriapropiedades.com.ar/s/ventas",
+      "title": "Soria  Propiedades",
+      "property_type": "Duplex",
+      "price_usd": 98000,
+      "address": "Argentina",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 110,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "SORIA PROPIEDADES",
+      "agency_name": "SORIA PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
+      "photos": [
+        "https://images.wasi.co/empresas/b20251218022953.png"
+      ],
+      "first_seen_at": "2026-12-16T14:36:37.095022+00:00"
     },
     {
       "url": "https://inmobiliaria-leo.com.ar/chalet-venta-punta-mogotes-mar-del-plata/9044526",
@@ -2024,6 +2020,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250135/medium/428420_3195456_FICHA 752 LIBER.jpeg"
       ],
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
+    },
+    {
+      "url": "https://www.guarinoinmobiliaria.com.ar/propiedad/mar-del-plata/venta/chalets-casas/962",
+      "title": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
+      "property_type": "Chalet",
+      "price_usd": 120000,
+      "address": "Chalets / Casas en Operacion en Ciudad GUARINO INMOBILIARIA",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 121,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Guarino Inmobiliaria",
+      "agency_name": "Guarino Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/guarino-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_681x511.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11628/full_120x120.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11635/full_120x120.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11632/full_120x120.jpg",
+        "https://www.guarinoinmobiliaria.com.ar/uploads/11509/full_120x120.jpg"
+      ],
+      "first_seen_at": "2026-12-16T14:36:37.095022+00:00"
     },
     {
       "url": "https://lochockipropiedades.com.ar/casa---chalet-venta-playa-chapadmalal_457138_propiedad-inmobiliaria.html",
