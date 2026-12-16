@@ -2,47 +2,153 @@ const DATA_URL = "./data/properties.json";
 const STATUS_URL = "./data/status.json";
 const AUTO_RELOAD_MS = 5 * 60 * 1000; // Refresca la vista cada 5 min para tomar nuevas corridas horarias
 const SEEN_STORAGE_KEY = "mdp_seen_property_urls_v1";
+const SEEN_COOKIE_NAME = "mdp_seen_hashes_v1";
+const FILTER_STORAGE_KEY = "mdp_ui_filters_v1";
 
 let allProperties = [];
 let modalPhotos = [];
 let modalPhotoIndex = 0;
 
-function loadSeenUrls() {
+function normalizeSeenKey(url) {
+  if (!url) return "";
   try {
-    const raw = localStorage.getItem(SEEN_STORAGE_KEY);
-    const arr = raw ? JSON.parse(raw) : [];
-    return new Set(Array.isArray(arr) ? arr : []);
+    const u = new URL(url.trim());
+    const host = u.hostname.toLowerCase().replace(/^www\./, "");
+    const path = u.pathname.replace(/\/+$/, "").toLowerCase();
+    return `${host}${path}${u.search}`.trim();
+  } catch {
+    return String(url)
+      .trim()
+      .toLowerCase()
+      .replace(/^https?:\/\//, "")
+      .replace(/^www\./, "")
+      .replace(/\/+$/, "");
+  }
+}
+
+function hashKey(str) {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i++) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return (h >>> 0).toString(36);
+}
+
+function readSeenCookie() {
+  try {
+    const match = document.cookie
+      .split("; ")
+      .find((row) => row.startsWith(SEEN_COOKIE_NAME + "="));
+    if (!match) return new Set();
+    const raw = decodeURIComponent(match.split("=").slice(1).join("="));
+    return new Set(raw ? raw.split(",").filter(Boolean) : []);
   } catch {
     return new Set();
   }
 }
 
-let seenUrls = loadSeenUrls();
-
-function saveSeenUrls() {
+function writeSeenCookie(hashesSet) {
   try {
-    localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify([...seenUrls]));
+    // Mantener la cookie compacta (<3.5 KB, ~400 propiedades) con expiración de 1 año
+    const arr = [...hashesSet].slice(-400);
+    const val = encodeURIComponent(arr.join(","));
+    document.cookie = `${SEEN_COOKIE_NAME}=${val}; max-age=31536000; path=/; SameSite=Lax`;
   } catch {
-    // Ignorar si localStorage no está disponible
+    // Ignorar si cookies están deshabilitadas
   }
 }
 
+function loadSeenState() {
+  const keys = new Set();
+  const hashes = readSeenCookie();
+  try {
+    const raw = localStorage.getItem(SEEN_STORAGE_KEY);
+    const arr = raw ? JSON.parse(raw) : [];
+    if (Array.isArray(arr)) {
+      arr.forEach((item) => {
+        const norm = normalizeSeenKey(item);
+        if (norm) {
+          keys.add(norm);
+          hashes.add(hashKey(norm));
+        }
+      });
+    }
+  } catch {
+    // Continuar con respaldo de cookie
+  }
+  return { keys, hashes };
+}
+
+let seenState = loadSeenState();
+
+function isPropertySeen(url) {
+  const norm = normalizeSeenKey(url);
+  if (!norm) return false;
+  return seenState.keys.has(norm) || seenState.hashes.has(hashKey(norm));
+}
+
+function saveSeenState() {
+  try {
+    localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify([...seenState.keys]));
+  } catch {
+    // Ignorar si localStorage no está disponible
+  }
+  writeSeenCookie(seenState.hashes);
+}
+
 function markAsSeen(url) {
-  if (!url || seenUrls.has(url)) return;
-  seenUrls.add(url);
-  saveSeenUrls();
+  const norm = normalizeSeenKey(url);
+  if (!norm) return;
+  const h = hashKey(norm);
+  if (seenState.keys.has(norm) && seenState.hashes.has(h)) return;
+  seenState.keys.add(norm);
+  seenState.hashes.add(h);
+  saveSeenState();
   renderTable();
 }
 
 function toggleSeen(url) {
-  if (!url) return;
-  if (seenUrls.has(url)) {
-    seenUrls.delete(url);
+  const norm = normalizeSeenKey(url);
+  if (!norm) return;
+  const h = hashKey(norm);
+  if (seenState.keys.has(norm) || seenState.hashes.has(h)) {
+    seenState.keys.delete(norm);
+    seenState.hashes.delete(h);
   } else {
-    seenUrls.add(url);
+    seenState.keys.add(norm);
+    seenState.hashes.add(h);
   }
-  saveSeenUrls();
+  saveSeenState();
   renderTable();
+}
+
+function saveUiFilters() {
+  try {
+    localStorage.setItem(
+      FILTER_STORAGE_KEY,
+      JSON.stringify({
+        seen: els.seenFilter ? els.seenFilter.value : "all",
+        type: els.typeFilter ? els.typeFilter.value : "",
+        sort: els.sortSelect ? els.sortSelect.value : "price-asc",
+      })
+    );
+  } catch {
+    // Ignorar
+  }
+}
+
+function restoreUiFilters() {
+  try {
+    const raw = localStorage.getItem(FILTER_STORAGE_KEY);
+    if (!raw) return;
+    const saved = JSON.parse(raw);
+    if (saved.seen && els.seenFilter) els.seenFilter.value = saved.seen;
+    if (saved.type && els.typeFilter) els.typeFilter.value = saved.type;
+    if (saved.sort && els.sortSelect) els.sortSelect.value = saved.sort;
+  } catch {
+    // Ignorar
+  }
 }
 
 const els = {
@@ -124,7 +230,21 @@ function renderModalPhoto() {
   els.photoNext.style.visibility = modalPhotos.length > 1 ? "visible" : "hidden";
 }
 
+function updateSeenFilterCounts() {
+  if (!els.seenFilter) return;
+  const total = allProperties.length;
+  const seenCount = allProperties.filter((p) => isPropertySeen(p.url)).length;
+  const unseenCount = total - seenCount;
+  const optAll = els.seenFilter.querySelector('option[value="all"]');
+  const optUnseen = els.seenFilter.querySelector('option[value="unseen"]');
+  const optSeen = els.seenFilter.querySelector('option[value="seen"]');
+  if (optAll) optAll.textContent = `Todos los enlaces (${total})`;
+  if (optUnseen) optUnseen.textContent = `Solo sin ver (${unseenCount})`;
+  if (optSeen) optSeen.textContent = `Solo ya vistos (${seenCount})`;
+}
+
 function renderTable() {
+  updateSeenFilterCounts();
   const q = els.searchInput.value.trim().toLowerCase();
   const typeVal = els.typeFilter.value;
   const seenVal = els.seenFilter ? els.seenFilter.value : "all";
@@ -132,7 +252,7 @@ function renderTable() {
 
   let filtered = allProperties.filter((p) => {
     if (typeVal && p.property_type !== typeVal) return false;
-    const isSeen = seenUrls.has(p.url);
+    const isSeen = isPropertySeen(p.url);
     if (seenVal === "unseen" && isSeen) return false;
     if (seenVal === "seen" && !isSeen) return false;
     if (q) {
@@ -173,7 +293,7 @@ function renderTable() {
       const showTitleSub =
         p.title && p.address && p.title.toLowerCase() !== p.address.toLowerCase();
 
-      const isSeen = seenUrls.has(p.url);
+      const isSeen = isPropertySeen(p.url);
       const fichaLink = p.agency_ficha_url
         ? `<a class="seller-link" href="${escapeHtml(p.agency_ficha_url)}" target="_blank" rel="noopener noreferrer">Ficha en directorio ↗</a>`
         : "";
@@ -223,10 +343,12 @@ function renderTable() {
     });
   });
 
-  // Marcar automáticamente como visto al abrir el enlace (clic izquierdo o rueda del mouse)
+  // Marcar automáticamente como visto al abrir el enlace (clic izquierdo, rueda o menú contextual)
   els.tbody.querySelectorAll(".property-ext-link").forEach((link) => {
-    link.addEventListener("click", () => markAsSeen(link.dataset.url));
-    link.addEventListener("auxclick", () => markAsSeen(link.dataset.url));
+    const handler = () => markAsSeen(link.dataset.url);
+    link.addEventListener("click", handler);
+    link.addEventListener("auxclick", handler);
+    link.addEventListener("contextmenu", handler);
   });
 
   // Botón manual para alternar visto / no visto
@@ -236,6 +358,8 @@ function renderTable() {
 }
 
 async function loadProperties() {
+  // Re-sincronizar vistos antes de pintar (por si se marcaron en otra pestaña)
+  seenState = loadSeenState();
   try {
     const resp = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -313,11 +437,29 @@ function updateAgencySnippet() {
 }
 
 els.searchInput.addEventListener("input", renderTable);
-els.typeFilter.addEventListener("change", renderTable);
-if (els.seenFilter) els.seenFilter.addEventListener("change", renderTable);
-els.sortSelect.addEventListener("change", renderTable);
+els.typeFilter.addEventListener("change", () => {
+  saveUiFilters();
+  renderTable();
+});
+if (els.seenFilter) {
+  els.seenFilter.addEventListener("change", () => {
+    saveUiFilters();
+    renderTable();
+  });
+}
+els.sortSelect.addEventListener("change", () => {
+  saveUiFilters();
+  renderTable();
+});
 els.btnRefresh.addEventListener("click", loadProperties);
 els.btnCoverage.addEventListener("click", openCoverageModal);
+
+window.addEventListener("storage", (e) => {
+  if (e.key === SEEN_STORAGE_KEY) {
+    seenState = loadSeenState();
+    renderTable();
+  }
+});
 
 if (els.btnAddAgency && els.addAgencyModal) {
   els.btnAddAgency.addEventListener("click", () => {
@@ -363,5 +505,6 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
+restoreUiFilters();
 loadProperties();
 setInterval(loadProperties, AUTO_RELOAD_MS);
