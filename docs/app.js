@@ -4,6 +4,69 @@ const AUTO_RELOAD_MS = 5 * 60 * 1000; // Refresca la vista cada 5 min para tomar
 const SEEN_STORAGE_KEY = "mdp_seen_property_urls_v1";
 const SEEN_COOKIE_NAME = "mdp_seen_hashes_v1";
 const FILTER_STORAGE_KEY = "mdp_ui_filters_v1";
+const IDB_NAME = "mdp_propiedades_db";
+const IDB_STORE = "kv";
+
+// Espejo en cliente de los barrios excluidos (actúa de inmediato incluso antes de la próxima corrida)
+const EXCLUDED_NEIGHBORHOODS_CLIENT_RX =
+  /\b(?:playa\s+serena|chapadmalal|san\s+patricio|san\s+jacinto|sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?|(?:los\s+)?acantilados|(?:el\s+)?sosiego|mar\s+de\s+cobo|alfar|bosques?\s+(?:de\s+)?peralta\s+ramos|camet)\b/i;
+
+function stripAccentsClient(str) {
+  return String(str || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
+}
+
+function isExcludedPropertyClient(p) {
+  const blob = stripAccentsClient(
+    `${p.title || ""} ${p.address || ""} ${(p.url || "").replace(/[-/]/g, " ")}`
+  );
+  return EXCLUDED_NEIGHBORHOODS_CLIENT_RX.test(blob);
+}
+
+function openSeenDB() {
+  return new Promise((resolve) => {
+    if (!window.indexedDB) return resolve(null);
+    try {
+      const req = indexedDB.open(IDB_NAME, 1);
+      req.onupgradeneeded = () => {
+        if (!req.result.objectStoreNames.contains(IDB_STORE)) {
+          req.result.createObjectStore(IDB_STORE);
+        }
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => resolve(null);
+    } catch {
+      resolve(null);
+    }
+  });
+}
+
+async function idbGetSeen() {
+  const db = await openSeenDB();
+  if (!db) return [];
+  return new Promise((resolve) => {
+    try {
+      const tx = db.transaction(IDB_STORE, "readonly");
+      const req = tx.objectStore(IDB_STORE).get(SEEN_STORAGE_KEY);
+      req.onsuccess = () => resolve(Array.isArray(req.result) ? req.result : []);
+      req.onerror = () => resolve([]);
+    } catch {
+      resolve([]);
+    }
+  });
+}
+
+async function idbSetSeen(keysArr) {
+  const db = await openSeenDB();
+  if (!db) return;
+  try {
+    const tx = db.transaction(IDB_STORE, "readwrite");
+    tx.objectStore(IDB_STORE).put(keysArr, SEEN_STORAGE_KEY);
+  } catch {
+    // Ignorar
+  }
+}
 
 let allProperties = [];
 let modalPhotos = [];
@@ -89,12 +152,14 @@ function isPropertySeen(url) {
 }
 
 function saveSeenState() {
+  const keysArr = [...seenState.keys];
   try {
-    localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify([...seenState.keys]));
+    localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify(keysArr));
   } catch {
     // Ignorar si localStorage no está disponible
   }
   writeSeenCookie(seenState.hashes);
+  idbSetSeen(keysArr);
 }
 
 function markAsSeen(url) {
@@ -165,6 +230,9 @@ const els = {
   btnRefresh: document.getElementById("btn-refresh"),
   btnCoverage: document.getElementById("btn-coverage"),
   btnAddAgency: document.getElementById("btn-add-agency"),
+  btnExportSeen: document.getElementById("btn-export-seen"),
+  btnImportSeen: document.getElementById("btn-import-seen"),
+  importSeenFile: document.getElementById("import-seen-file"),
   addAgencyModal: document.getElementById("add-agency-modal"),
   addAgencyClose: document.getElementById("add-agency-close"),
   newAgencyName: document.getElementById("new-agency-name"),
@@ -358,14 +426,28 @@ function renderTable() {
 }
 
 async function loadProperties() {
-  // Re-sincronizar vistos antes de pintar (por si se marcaron en otra pestaña)
+  // Re-sincronizar vistos desde localStorage + cookie + IndexedDB
   seenState = loadSeenState();
+  const idbKeys = await idbGetSeen();
+  if (idbKeys.length) {
+    let merged = false;
+    idbKeys.forEach((k) => {
+      const norm = normalizeSeenKey(k);
+      if (norm && !seenState.keys.has(norm)) {
+        seenState.keys.add(norm);
+        seenState.hashes.add(hashKey(norm));
+        merged = true;
+      }
+    });
+    if (merged) saveSeenState();
+  }
   try {
     const resp = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     const data = await resp.json();
 
-    allProperties = Array.isArray(data.properties) ? data.properties : [];
+    const rawList = Array.isArray(data.properties) ? data.properties : [];
+    allProperties = rawList.filter((p) => !isExcludedPropertyClient(p));
     els.lastUpdated.textContent = formatArgentinaDate(data.updated_at);
 
     const st = data.stats || {};
@@ -453,6 +535,49 @@ els.sortSelect.addEventListener("change", () => {
 });
 els.btnRefresh.addEventListener("click", loadProperties);
 els.btnCoverage.addEventListener("click", openCoverageModal);
+
+if (els.btnExportSeen) {
+  els.btnExportSeen.addEventListener("click", () => {
+    const payload = {
+      exported_at: new Date().toISOString(),
+      seen_keys: [...seenState.keys],
+    };
+    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob);
+    a.download = "vistos-mdp.json";
+    a.click();
+    URL.revokeObjectURL(a.href);
+  });
+}
+
+if (els.btnImportSeen && els.importSeenFile) {
+  els.btnImportSeen.addEventListener("click", () => els.importSeenFile.click());
+  els.importSeenFile.addEventListener("change", async (e) => {
+    const file = e.target.files?.[0];
+    if (!file) return;
+    try {
+      const text = await file.text();
+      const parsed = JSON.parse(text);
+      const list = Array.isArray(parsed) ? parsed : parsed.seen_keys;
+      if (Array.isArray(list)) {
+        list.forEach((item) => {
+          const norm = normalizeSeenKey(item);
+          if (norm) {
+            seenState.keys.add(norm);
+            seenState.hashes.add(hashKey(norm));
+          }
+        });
+        saveSeenState();
+        renderTable();
+      }
+    } catch {
+      alert("El archivo seleccionado no es un respaldo válido de vistos.");
+    } finally {
+      els.importSeenFile.value = "";
+    }
+  });
+}
 
 window.addEventListener("storage", (e) => {
   if (e.key === SEEN_STORAGE_KEY) {
