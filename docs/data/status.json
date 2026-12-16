@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T14:36:37.095022+00:00",
+  "updated_at": "2026-12-16T15:28:29.019608+00:00",
   "summary": {
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 251,
-    "property_pages_checked": 3608,
-    "matches_found": 151
+    "agencies_responded": 228,
+    "property_pages_checked": 3220,
+    "matches_found": 146
   },
   "agencies": [
     {
@@ -39,7 +39,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 6,
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "Administración de Consorcios e Inmobiliaria Julián Santillán",
@@ -387,19 +387,19 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://cabrerapropmdq.com/",
-      "platform": "generic",
-      "status": "ok",
-      "checked": 13,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://www.cabrerapropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
       "matches": 1
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://cabrerapropmdq.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 13,
+      "matches": 0
     },
     {
       "name": "CACERES gestión inmobiliaria",
@@ -438,7 +438,7 @@
       "website": "https://pigliainmuebles.com.ar/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 17,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -533,9 +533,9 @@
       "name": "Cheru - Baliña Propiedades",
       "website": "https://www.chbpropiedades.com.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 1
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "Coggio Propiedades",
@@ -551,7 +551,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 4
+      "matches": 3
     },
     {
       "name": "Costa Galli Propiedades .",
@@ -623,7 +623,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 3
+      "matches": 2
     },
     {
       "name": "Dar Propiedades",
@@ -645,16 +645,16 @@
       "name": "De Gennaro Propiedades",
       "website": "http://www.degennaropropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
       "name": "De Pedro Propiedades Reg.3560",
       "website": "http://www.depedropropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -679,7 +679,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 3
+      "matches": 2
     },
     {
       "name": "Del Rosso Ingratta Inmobiliaria",
@@ -743,7 +743,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 0
+      "matches": 2
     },
     {
       "name": "Echarren Estudio Inmobiliario",
@@ -751,7 +751,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "Echeverría Propiedades",
@@ -781,8 +781,8 @@
       "name": "Eduardo Paniagua Negocios Inmobiliarios",
       "website": "http://paniaguapropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -797,8 +797,8 @@
       "name": "Emmanuel Jara Propiedades",
       "website": "http://www.jarapropiedades.com.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 14,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -821,8 +821,8 @@
       "name": "Espatolero y Lorenzo Desarrollos - Inmobiliaria",
       "website": "http://www.espatoleroylorenzo.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 3,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -853,9 +853,9 @@
       "name": "Estudio Uno Propiedades",
       "website": "http://www.estudiounopropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 1
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "ETCHEGORRY BIENES RAICES",
@@ -869,8 +869,8 @@
       "name": "Etcheverry Estudio Inmobiliario",
       "website": "http://www.etcheverryinmobiliaria.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 17,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -885,8 +885,8 @@
       "name": "Ezequiel José Estudio Inmobiliario Reg 3918",
       "website": "https://www.ezequieljosepropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -917,8 +917,8 @@
       "name": "Federico Gonzalez Propiedades",
       "website": "https://www.gonzalezpropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -927,14 +927,14 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 0
+      "matches": 1
     },
     {
       "name": "Fernando Bressi Estudio Inmobiliario",
       "website": "https://www.fernandobressi.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 17,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -949,9 +949,9 @@
       "name": "Ferreira Negocios Inmobiliarios",
       "website": "https://www.ferreiranegociosinmobiliarios.com.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 2
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "Filippini Propiedades",
@@ -981,8 +981,8 @@
       "name": "Fluxá Negocios Inmobiliarios",
       "website": "https://fluxanegociosinmobiliarios.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -997,9 +997,9 @@
       "name": "Forcic Propiedades",
       "website": "http://www.forcicpropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 1
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "Fortunato Propiedades",
@@ -1013,17 +1013,17 @@
       "name": "Gabriel Patiño Propiedades",
       "website": "https://www.gabrielpatiniopropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 5,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
       "name": "Gago Estudio Inmobiliario",
       "website": "https://www.gagopropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 1
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "GAMA Inmobiliaria",
@@ -1055,14 +1055,14 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 14,
-      "matches": 0
+      "matches": 2
     },
     {
       "name": "Giometti Propiedades",
       "website": "https://www.giomettipropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -1095,7 +1095,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 3
+      "matches": 2
     },
     {
       "name": "Goicoechea Propiedades",
@@ -1117,9 +1117,9 @@
       "name": "Goncebate Loscalzo Negocios Inmobiliarios",
       "website": "http://www.goncebateloscalzo.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 1
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "Gonnet Propiedades",
@@ -1175,7 +1175,7 @@
       "platform": "generic",
       "status": "ok",
       "checked": 18,
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "guccione propiedades",
@@ -1230,7 +1230,7 @@
       "website": "https://herrerosprop.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 9,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1239,7 +1239,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 4
+      "matches": 5
     },
     {
       "name": "Ibarra Pafundi Propiedades",
@@ -1311,7 +1311,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 2
+      "matches": 4
     },
     {
       "name": "Inmobiliaria Colantonio y San Martín",
@@ -1359,7 +1359,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 1
+      "matches": 2
     },
     {
       "name": "Inmobiliaria del Cabo",
@@ -1431,7 +1431,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "Inmobiliaria López Ruiz",
@@ -1503,7 +1503,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 12,
-      "matches": 1
+      "matches": 2
     },
     {
       "name": "Inmobiliaria Mitre 1120",
@@ -1694,7 +1694,7 @@
       "website": "https://latinipropiedades.com.ar/",
       "platform": "wordpress",
       "status": "ok",
-      "checked": 1,
+      "checked": 3,
       "matches": 0
     },
     {
@@ -1773,8 +1773,8 @@
       "name": "Macaya Administración y Negocios Inmobiliarios",
       "website": "https://inmobiliariamacaya.com/",
       "platform": "wordpress",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 2,
       "matches": 0
     },
     {
@@ -2127,7 +2127,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 0
+      "matches": 1
     },
     {
       "name": "Panasci Propiedades",
@@ -2238,7 +2238,7 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 14,
       "matches": 0
     },
     {
@@ -2463,7 +2463,7 @@
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "Sanz y Ordoqui Propiedades - Inmobiliaria Mar del Plata",
@@ -2503,7 +2503,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 14,
-      "matches": 2
+      "matches": 1
     },
     {
       "name": "Silvia Vila Propiedades",
@@ -2519,7 +2519,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 18,
-      "matches": 3
+      "matches": 4
     },
     {
       "name": "Solovioff Propiedades",
@@ -2527,7 +2527,7 @@
       "platform": "sitemap",
       "status": "ok",
       "checked": 8,
-      "matches": 0
+      "matches": 1
     },
     {
       "name": "SORIA PROPIEDADES",
@@ -2541,17 +2541,17 @@
       "name": "Sosa Rodríguez Estudio Inmobiliario",
       "website": "http://www.xn--estudiososarodrguez-z1b.com.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
       "name": "Stati Propiedades",
       "website": "https://www.statipropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 1
+      "status": "no_candidates",
+      "checked": 0,
+      "matches": 0
     },
     {
       "name": "Suarez Propiedades",
@@ -2621,16 +2621,16 @@
       "name": "Tomasini Bienes Raices",
       "website": "https://tomasinibienesraices.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
       "name": "Tormes Propiedades",
       "website": "https://www.tormespropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -2693,16 +2693,16 @@
       "name": "Valencia Consultores Inmobiliarios",
       "website": "http://www.valencia.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
       "name": "VAN GOOL Bienes Raices",
       "website": "http://www.vangool.com.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
