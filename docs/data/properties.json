@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:57:16.180235+00:00",
+  "updated_at": "2026-12-16T00:00:01.948045+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 223,
-    "property_pages_checked": 3347,
-    "matches_found": 148
+    "agencies_responded": 252,
+    "property_pages_checked": 3606,
+    "matches_found": 149
   },
   "properties": [
     {
@@ -2389,6 +2389,26 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_1461234_IMG_.jpg"
       ],
       "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
+    },
+    {
+      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
+      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "property_type": "Duplex",
+      "price_usd": 125000,
+      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 110,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "TP Tornato",
+      "agency_name": "TP Tornato",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
+      "photos": [
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2023/07/31-680x510.jpg",
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2026/08/Captura-de-pantalla-2026-08-04-151500-3-630x510.jpg"
+      ],
+      "first_seen_at": "2026-12-16T00:00:01.948045+00:00"
     },
     {
       "url": "https://www.dantepropiedades.com/casa---chalet-venta-los-pinares_476471_propiedad-inmobiliaria.html",
