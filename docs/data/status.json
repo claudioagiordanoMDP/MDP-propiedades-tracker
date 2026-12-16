@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-16T00:57:47.272539+00:00",
+  "updated_at": "2026-12-16T01:53:51.369402+00:00",
   "summary": {
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
     "agencies_responded": 252,
-    "property_pages_checked": 3623,
+    "property_pages_checked": 3594,
     "matches_found": 149
   },
   "agencies": [
@@ -1566,7 +1566,7 @@
       "website": "https://inmobiliariavaresse.com.ar/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 7,
       "matches": 0
     },
     {
@@ -2094,7 +2094,7 @@
       "website": "https://ordieresinmobiliaria.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 4,
       "matches": 0
     },
     {
@@ -2238,7 +2238,7 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 14,
       "matches": 0
     },
     {
