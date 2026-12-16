@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:27:48.595075+00:00",
+  "updated_at": "2026-12-16T06:29:54.996583+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -25,9 +25,9 @@
     "directory_agencies_total": 350,
     "agencies_with_website": 350,
     "agencies_scanned": 350,
-    "agencies_responded": 251,
-    "property_pages_checked": 3617,
-    "matches_found": 151
+    "agencies_responded": 252,
+    "property_pages_checked": 3627,
+    "matches_found": 154
   },
   "properties": [
     {
@@ -992,6 +992,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_455985_1324094_4.jpg"
       ],
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
+    },
+    {
+      "url": "https://www.baglionipropiedades.com.ar/casa---chalet-venta-mar-de-cobo_459664_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar de Cobo",
+      "property_type": "Chalet",
+      "price_usd": 98000,
+      "address": "santa lucia , Mar de Cobo",
+      "bedrooms": 3,
+      "garages": 3,
+      "built_area_m2": 70,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "MFB Bienes Raices",
+      "agency_name": "MFB Bienes Raices",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/mfb-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_459664_8774276_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/img_459664_8774276_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_459664_8392592_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_459664_3550807_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_459664_4553372_2.jpg"
+      ],
+      "first_seen_at": "2026-12-16T06:29:54.996583+00:00"
     },
     {
       "url": "https://www.quintieroprop.com.ar/duplex-venta-faro_459528_propiedad-inmobiliaria.html",
@@ -3002,6 +3025,51 @@
         "https://static.tokkobroker.com/pictures/7331587_66406932327032377709300065203826540957850120269212545880734166085918468940008.jpg"
       ],
       "first_seen_at": "2026-12-16T05:27:48.595075+00:00"
+    },
+    {
+      "url": "https://www.baglionipropiedades.com.ar/casa---chalet-venta-mar-del-plata_446608_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 132000,
+      "address": "bermejo , Mar del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 162,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "MFB Bienes Raices",
+      "agency_name": "MFB Bienes Raices",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/mfb-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250359/medium/446608_4279477_.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250359/446608_4279477_.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250359/medium/446608_3625576_.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250359/medium/446608_496440_.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250359/medium/446608_8905229_.png"
+      ],
+      "first_seen_at": "2026-12-16T06:29:54.996583+00:00"
+    },
+    {
+      "url": "https://www.baglionipropiedades.com.ar/casa---chalet-venta-los-andes_445142_propiedad-inmobiliaria.html",
+      "title": "Baglioni Propiedades - Inmobiliaria en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 132000,
+      "address": "bermejo | Código : 446608 U$S 132.000",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 140,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "MFB Bienes Raices",
+      "agency_name": "MFB Bienes Raices",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/mfb-bienes-raices-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250357/medium/img_471780_5149520_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250359/ficha_755348775_250359_Valdez.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250359/ficha_743360967_250359_Valdez.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250357/blog_064963f4fbbd47f8b25bb83af1123ea7_250357.jpg"
+      ],
+      "first_seen_at": "2026-12-16T06:29:54.996583+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474169_propiedad-inmobiliaria.html",
