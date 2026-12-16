@@ -109,13 +109,19 @@ OTHER_CITIES_REGEX = re.compile(
     re.I,
 )
 
-# Barrios de Mar del Plata excluidos explícitamente por el usuario
+# Barrios de Mar del Plata excluidos explícitamente por el usuario (incluye todas las variantes de Camet)
+_EXCLUDED_ZONES_PATTERN = (
+    r"playa\s+serena|chapadmalal|san\s+patricio|san\s+jacinto|"
+    r"sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?|"
+    r"(?:los\s+)?acantilados|(?:el\s+)?sosiego|mar\s+de\s+cobo|alfar|"
+    r"bosques?\s+(?:de\s+)?peralta\s+ramos|camet"
+)
 EXCLUDED_NEIGHBORHOODS_REGEX = re.compile(
-    r"\b(?:playa\s+serena|chapadmalal|san\s+jacinto|sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?)\b",
+    rf"\b(?:{_EXCLUDED_ZONES_PATTERN})\b",
     re.I,
 )
 EXCLUDED_NEIGHBORHOODS_IN_BODY_REGEX = re.compile(
-    r"\b(?:barrio|zona|ubicad[oa]\s+en|en)\s+(?:el\s+)?(?:playa\s+serena|chapadmalal|san\s+jacinto|sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?)\b",
+    rf"\b(?:barrio|zona|ubicad[oa]\s+en|en)\s+(?:el\s+|los\s+)?(?:{_EXCLUDED_ZONES_PATTERN})\b",
     re.I,
 )
 

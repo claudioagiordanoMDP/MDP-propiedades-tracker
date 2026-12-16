@@ -36,7 +36,7 @@ def _load_json(path, default):
     return default
 
 
-CACHE_VERSION = 3
+CACHE_VERSION = 4
 
 
 def _is_cache_fresh(entry: Dict[str, Any], now: datetime) -> bool:
