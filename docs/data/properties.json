@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:32:37.604963+00:00",
+  "updated_at": "2026-12-17T10:28:46.669468+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 318,
-    "property_pages_checked": 4385,
-    "matches_found": 184
+    "agencies_responded": 275,
+    "property_pages_checked": 3860,
+    "matches_found": 178
   },
   "properties": [
     {
@@ -962,29 +962,6 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
-      "url": "http://www.parodigiaquinta.com/p/6756546-Casa-en-Venta-en-Bosque-Alegre-Los-Eucaliptos--8657",
-      "title": "Parodi Giaquinta Propiedades - Casa en Venta en Bosque Alegre - Los Eucaliptos  8657",
-      "property_type": "Casa",
-      "price_usd": 90000,
-      "address": "Los Eucaliptos 8657",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 167,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_name": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/parodi-giaquinta-propiedades-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/94468159_og.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_47868813961764414609800181762845625310874835389450679844419951093696071644793.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_28961615194627915673823342568049359042840616258367560443433957634776626689075.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_84663861455180992588580811204006626128995279158111226107327510993021366542342.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_110607036885427043425767835645751772065628436328882164357844554186478391854662.jpg"
-      ],
-      "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
-    },
-    {
       "url": "https://www.bocianpropiedades.com/ph-venta-mar-del-plata_431890_propiedad-inmobiliaria.html",
       "title": "PH en Venta en Mar del Plata",
       "property_type": "PH",
@@ -1189,52 +1166,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_464710_6848178_4.jpeg"
       ],
       "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
-    },
-    {
-      "url": "http://www.parodigiaquinta.com/p/4606846-Casa-en-Venta-en-Bosque-Alegre-Magallanes-8964",
-      "title": "Parodi Giaquinta Propiedades - Casa en Venta en Bosque Alegre - Magallanes 8964",
-      "property_type": "Casa",
-      "price_usd": 95000,
-      "address": "Magallanes 8964",
-      "bedrooms": 6,
-      "garages": 2,
-      "built_area_m2": 190,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_name": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/parodi-giaquinta-propiedades-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/4606846_36282016949712485745191290789296917019037666707474538988977481614504672160594_og.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_36282016949712485745191290789296917019037666707474538988977481614504672160594.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_62987454180165085987833473481755951819059109705687307261308760201007444596663.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_69466359315632476191072904804123227110918887559899984551716867577897163743326.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_59228626282483805745264455536823143456041568383730788180733244801749256262823.jpg"
-      ],
-      "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
-    },
-    {
-      "url": "https://www.santosinmuebles.com/p/9478965-Casa-en-Venta-en-Estrada-Antonio-Alice--al-6800",
-      "title": "Santos Inmuebles - Casa en Venta en Estrada - Antonio Alice  al 6800",
-      "property_type": "Casa",
-      "price_usd": 95000,
-      "address": "Antonio Alice al 6800",
-      "bedrooms": 7,
-      "garages": 1,
-      "built_area_m2": 236,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Santos Propiedades",
-      "agency_name": "Santos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047_og.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_46121158632663834402200679661063940812893066075045159102578244728038129669875.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_63957340444162809469903622226145351924470634324399241016461588956635995740355.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
-      ],
-      "first_seen_at": "2026-12-17T09:32:37.604963+00:00"
     },
     {
       "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
@@ -2268,29 +2199,6 @@
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
     {
-      "url": "http://www.loriniabraham.com/p/14796572-PH-en-Venta-en-Don-Bosco-Moreno-al-4500",
-      "title": "Lorini Abraham Propiedades - PH en Venta en Don Bosco - Moreno al 4500",
-      "property_type": "PH",
-      "price_usd": 110000,
-      "address": "Moreno al 4500",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 85,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Lorini Abraham Propiedades",
-      "agency_name": "Lorini Abraham Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lorini-abraham-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/254044692_og.jpg",
-        "https://static.tokkobroker.com/pictures/14796572_109520605445491889636466592911084540033897775393881290329287644670313914998446.jpg",
-        "https://static.tokkobroker.com/pictures/14796572_54971650199193869993933163546505058476421505335769235685243353905909325046158.jpg",
-        "https://static.tokkobroker.com/pictures/14796572_32287844288774517909489449431160544615334729878424129411130703049482537490527.jpg",
-        "https://static.tokkobroker.com/pictures/14796572_31212920982332469534359836656915785539797583597787977426317462719050220696534.jpg"
-      ],
-      "first_seen_at": "2026-12-16T21:26:13.931425+00:00"
-    },
-    {
       "url": "https://www.moghames.com.ar/casa---chalet-venta-la-gloria-de-la-peregrina_406590_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en La Gloria de la Peregrina",
       "property_type": "Chalet",
@@ -2953,6 +2861,29 @@
       "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
     },
     {
+      "url": "http://www.forcicpropiedades.com/p/7641093-PH-en-Venta-en-Punta-Mogotes",
+      "title": "Forcic Propiedades - PH en Venta-Alquiler-Alquiler temporario en Punta Mogotes - Punta Mogotes",
+      "property_type": "PH",
+      "price_usd": 125000,
+      "address": "Punta Mogotes",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 80,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Forcic Propiedades",
+      "agency_name": "Forcic Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/forcic-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/122353496_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/8875_Forcic%20Propiedades/GH5NiESm_2x.jpeg",
+        "https://static.tokkobroker.com/pictures/7641093_10398577005526912369857079039300496323826885136027176124414826959337489954673.jpg",
+        "https://static.tokkobroker.com/pictures/7641093_95549878031565235446564706693043637261931640999859505345248309888866267237916.jpg",
+        "https://static.tokkobroker.com/pictures/7641093_35386546731735513465652097532218495644903772042910644936688602290635676885377.jpg"
+      ],
+      "first_seen_at": "2026-12-17T10:28:46.669468+00:00"
+    },
+    {
       "url": "https://www.gonzalez-propiedades.com/duplex-venta-constitucion_475207_propiedad-inmobiliaria.html",
       "title": "Dúplex en Venta en Constitución",
       "property_type": "Duplex",
@@ -3086,26 +3017,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_2189826_IMG_.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_4732856_IMG_70.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_1461234_IMG_.jpg"
-      ],
-      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
-    },
-    {
-      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
-      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "property_type": "Duplex",
-      "price_usd": 125000,
-      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "TP Tornato",
-      "agency_name": "TP Tornato",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
-      "photos": [
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2026/10/ebcbbdf2-4413-4862-918b-0aad6e844eaa-675x510.jpg",
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2021/02/6-19-608x510.jpg"
       ],
       "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
@@ -3635,29 +3546,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.statipropiedades.com/p/7331587-Casa-en-Venta-en-Los-Pinares-Unamuno-entre-Rio-Negro-y-Falkner",
-      "title": "Stati Propiedades - Casa en Venta en Los Pinares - Unamuno entre Rio Negro y Falkner",
-      "property_type": "Casa",
-      "price_usd": 130000,
-      "address": "Unamuno entre Rio Negro y Falkner",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 170,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Stati Propiedades",
-      "agency_name": "Stati Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/stati-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9075_Stati%20Propiedades/Gemini_Generated_Image_tha7aitha7aitha7.png",
-        "https://static.tokkobroker.com/pictures/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114.jpg",
-        "https://static.tokkobroker.com/pictures/7331587_95587367602104378723059033318838987543321726419552656221782958896625402977411.jpg",
-        "https://static.tokkobroker.com/pictures/7331587_66406932327032377709300065203826540957850120269212545880734166085918468940008.jpg"
-      ],
-      "first_seen_at": "2026-12-17T09:32:37.604963+00:00"
-    },
-    {
       "url": "https://www.inmobiliariamihocevich.com.ar/casa---chalet-venta-mar-del-plata_459048_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -3768,6 +3656,29 @@
       "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
+      "url": "https://www.gagopropiedades.com/p/8071823-Casa-en-Venta-en-Mar-Del-Plata-Gaboto--4700",
+      "title": "Gago Estudio Inmobiliario - Casa en Venta en Mar Del Plata - Gaboto  4700",
+      "property_type": "Casa",
+      "price_usd": 135000,
+      "address": "Gaboto 4700",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 175,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Gago Estudio Inmobiliario",
+      "agency_name": "Gago Estudio Inmobiliario",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gago-estudio-inmobiliario-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349_og.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_57001649547634059835697294703219082212206554094304174865810440211624931950779.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_44136524291448060096945011756788036825118005424223204291489925197447002588638.jpg",
+        "https://static.tokkobroker.com/pictures/8071823_51217314841876774053652681139863813442969698831297956874205462626112261290552.jpg"
+      ],
+      "first_seen_at": "2026-12-17T10:28:46.669468+00:00"
+    },
+    {
       "url": "https://www.nataliadepaolipropiedades.com/casa---chalet-venta-mar-del-plata_419707_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -3788,29 +3699,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://nahuelpropiedadesmdp.com.ar/p/7554782-PH-en-Venta-en-Villa-Primera-Neuquén-al-400",
-      "title": "NAHUEL PROPIEDADES - PH en Venta en Villa Primera - Neuquén al 400",
-      "property_type": "PH",
-      "price_usd": 135000,
-      "address": "Neuquén al 400",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 210,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Nahuel propiedades",
-      "agency_name": "Nahuel propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nahuel-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/112476266_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/12888_NAHUEL%20PROPIEDADES/png_sin_fondo_gr.png",
-        "https://static.tokkobroker.com/pictures/7554782_88856036472144499611255876935870301094863241776585442783550893878387640336579.jpg",
-        "https://static.tokkobroker.com/pictures/7554782_15447448972495827058048485223507475151458413107704755828281379413262000146756.jpg",
-        "https://static.tokkobroker.com/pictures/7554782_24777202462789179692230410967423570896805184914333539331287436218706455326451.jpg"
-      ],
-      "first_seen_at": "2026-12-16T22:22:24.467039+00:00"
     },
     {
       "url": "https://www.paularodriguezramos.com.ar/casa---chalet-venta-la-perla_451499_propiedad-inmobiliaria.html",
@@ -4219,29 +4107,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
-    },
-    {
-      "url": "https://www.santosinmuebles.com/p/7324416-Casa-en-Venta-en-Parque-Luro-Chaco-0",
-      "title": "Santos Inmuebles - Casa en Venta en Parque Luro - Chaco 0",
-      "property_type": "Casa",
-      "price_usd": 140000,
-      "address": "Chaco 0",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 200,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Santos Propiedades",
-      "agency_name": "Santos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/107631166_og.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_15198838254615925884939550349876487538592501935078667523860928678438949422251.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_95206995361657837006788178473489035434823644333746305817577333272732847646304.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_103800178749763161917337633045270497727079350090654840592008328314568956358558.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_29581128597062757815857931862305675021059760587609365488309912184050050334372.jpg"
-      ],
-      "first_seen_at": "2026-12-17T09:32:37.604963+00:00"
     }
   ]
 }
