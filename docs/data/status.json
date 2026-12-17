@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T04:30:10.609127+00:00",
+  "updated_at": "2026-12-17T05:29:56.893701+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 329,
-    "property_pages_checked": 4583,
+    "property_pages_checked": 4581,
     "matches_found": 195
   },
   "agencies": [
@@ -2006,7 +2006,7 @@
       "website": "https://latinipropiedades.com.ar/",
       "platform": "wordpress",
       "status": "ok",
-      "checked": 3,
+      "checked": 1,
       "matches": 0
     },
     {
