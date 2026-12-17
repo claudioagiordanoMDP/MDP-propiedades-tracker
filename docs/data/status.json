@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T13:45:00.101754+00:00",
+  "updated_at": "2026-12-17T14:34:42.613055+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 328,
-    "property_pages_checked": 4578,
+    "agencies_responded": 329,
+    "property_pages_checked": 4593,
     "matches_found": 189
   },
   "agencies": [
@@ -1982,7 +1982,7 @@
       "website": "https://www.laplatapropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 14,
+      "checked": 13,
       "matches": 0
     },
     {
@@ -2006,7 +2006,7 @@
       "website": "https://latinipropiedades.com.ar/",
       "platform": "wordpress",
       "status": "ok",
-      "checked": 3,
+      "checked": 1,
       "matches": 0
     },
     {
@@ -2485,8 +2485,8 @@
       "name": "Nizzi Propiedades",
       "website": "https://www.nizzipropiedades.com/",
       "platform": "nextjs",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
