@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-17T16:27:18.501225+00:00",
+  "updated_at": "2026-12-17T17:22:41.103199+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 331,
-    "property_pages_checked": 4614,
-    "matches_found": 187
+    "agencies_responded": 330,
+    "property_pages_checked": 4616,
+    "matches_found": 189
   },
   "agencies": [
     {
@@ -205,8 +205,8 @@
       "name": "Apartamentos Malabia",
       "website": "https://www.apartamentosmalabia.com.ar/",
       "platform": "generic",
-      "status": "ok",
-      "checked": 1,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -1334,7 +1334,7 @@
       "website": "https://www.gonnetpropiedades.com/",
       "platform": "generic",
       "status": "ok",
-      "checked": 16,
+      "checked": 17,
       "matches": 0
     },
     {
@@ -2550,7 +2550,7 @@
       "website": "https://www.mardelplata.com/inmobiliarias/",
       "platform": "wordpress",
       "status": "ok",
-      "checked": 5,
+      "checked": 4,
       "matches": 0
     },
     {
@@ -3022,7 +3022,7 @@
       "website": "https://selectopropiedades.com/application/public/index.php/es",
       "platform": "generic",
       "status": "ok",
-      "checked": 2,
+      "checked": 3,
       "matches": 0
     },
     {
@@ -3374,8 +3374,8 @@
       "website": "https://ronzonipropiedades.com.ar/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 16,
-      "matches": 0
+      "checked": 18,
+      "matches": 2
     },
     {
       "name": "Viviana Nancy Humanez Propiedades",
