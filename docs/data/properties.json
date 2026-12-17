@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:46:01.888393+00:00",
+  "updated_at": "2026-12-17T08:36:44.226654+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,33 +41,10 @@
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 310,
-    "property_pages_checked": 4400,
-    "matches_found": 194
+    "property_pages_checked": 4239,
+    "matches_found": 184
   },
   "properties": [
-    {
-      "url": "https://www.cabrerapropiedades.com.ar/p/4329673-Casa-en-Venta-en-Remedios-De-Escalada-29-de-septiembre-3000",
-      "title": "Cabrera Propiedades - Casa en Venta en Remedios De Escalada - 29 de septiembre 3000",
-      "property_type": "Casa",
-      "price_usd": 80000,
-      "address": "29 de septiembre 3000",
-      "bedrooms": 3,
-      "garages": 2,
-      "built_area_m2": 83,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Cabrera Propiedades",
-      "agency_name": "Cabrera Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/91156418_og.jpg",
-        "https://static.tokkobroker.com/pictures/4329673_41781990643719758114463460044836589000190883176372915790618094244293901055956.jpg",
-        "https://static.tokkobroker.com/pictures/82132570868300460337146043906550520010257999587694000550884377559925570543221.jpg",
-        "https://static.tokkobroker.com/pictures/4329673_81006077187564220640894339703835040516723652160797792783362406736584889487996.jpg",
-        "https://static.tokkobroker.com/pictures/52559913481740735080977366958165815805361115369822284373229349123179951037924.jpg"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
     {
       "url": "https://www.etchebeherepodesta.com/inmueble-en-block-venta-mar-del-plata_455658_propiedad-inmobiliaria.html",
       "title": "Inmueble en block en Venta en Mar del Plata",
@@ -90,29 +67,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250310/medium/img_455658_1203384_4.jpeg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
-    },
-    {
-      "url": "https://www.echeverriaprop.com/casa---chalet-venta-dorrego_444550_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Dorrego",
-      "property_type": "Chalet",
-      "price_usd": 80000,
-      "address": "José María Calaza 1991, Dorrego",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 432,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Echeverría Propiedades",
-      "agency_name": "Echeverría Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/echeverria-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/444550_5888825_W1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/444550_5888825_W1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/444550_904553_W1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/444550_795869_W1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/444550_2638249_W1.jpg"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
     {
       "url": "https://www.eduardociriza.com/duplex-venta-villa-primera_460966_propiedad-inmobiliaria.html",
@@ -161,12 +115,58 @@
       "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
     },
     {
+      "url": "https://www.inmobiliariacaiani.com.ar/duplex-venta-punta-mogotes_472008_propiedad-inmobiliaria.html",
+      "title": "Dúplex en Venta en Punta Mogotes",
+      "property_type": "Duplex",
+      "price_usd": 80000,
+      "address": "William Morris 1200, Punta Mogotes",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 70,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Caiani",
+      "agency_name": "Inmobiliaria Caiani",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-caiani-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_472008_4307189_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/img_472008_4307189_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_472008_813154_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_472008_7110174_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_472008_5100277_3.jpeg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
+      "url": "https://lochockipropiedades.com.ar/casa---chalet-venta-lourdes_454377_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Lourdes",
+      "property_type": "Chalet",
+      "price_usd": 80000,
+      "address": "irala 4420, Lourdes",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 120,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Lochocki Ordieres",
+      "agency_name": "Inmobiliaria Lochocki Ordieres",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-lochocki-ordieres-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250351/medium/img_454377_4960156_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250351/img_454377_4960156_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250351/medium/img_454377_8964244_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250351/medium/img_454377_9455395_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250351/medium/img_454377_5474471_4.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
       "url": "https://www.pauloarroyopropiedades.com/casa---chalet-venta-colina-alegre_451953_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Colina Alegre",
       "property_type": "Chalet",
       "price_usd": 80000,
       "address": "C. Picaflor 630, Colina Alegre",
-      "bedrooms": 2,
+      "bedrooms": 4,
       "garages": 5,
       "built_area_m2": 120,
       "has_patio": true,
@@ -228,29 +228,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/424855_763937_unnam.jpg"
       ],
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
-    {
-      "url": "https://www.soniafarias.com.ar/casa---chalet-venta-mar-del-plata_454688_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
-      "property_type": "Chalet",
-      "price_usd": 80000,
-      "address": "Primero de Mayo 2186, Mar del Plata",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 85,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Sonia Farias Inmobiliaria",
-      "agency_name": "Sonia Farias Inmobiliaria",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250284/medium/img_454688_3886392_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250284/img_454688_3886392_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250284/medium/img_454688_5904279_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250284/medium/img_454688_3788838_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250284/medium/img_454688_3972503_4.jpeg"
-      ],
-      "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
     },
     {
       "url": "https://www.mdazeo.com.ar/casa---chalet-venta-pompeya_473603_propiedad-inmobiliaria.html",
@@ -350,7 +327,7 @@
       "property_type": "Chalet",
       "price_usd": 84900,
       "address": "San Lorenzo 4200, San Juan",
-      "bedrooms": 3,
+      "bedrooms": 5,
       "garages": 1,
       "built_area_m2": 100,
       "has_patio": true,
@@ -420,7 +397,7 @@
       "price_usd": 85000,
       "address": "Lasalle 1900, Mar del Plata",
       "bedrooms": 2,
-      "garages": 1,
+      "garages": 7,
       "built_area_m2": 111,
       "has_patio": true,
       "apto_credito": true,
@@ -428,9 +405,9 @@
       "agency_name": "Bartolini propiedades",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/bartolini-propiedades-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250281/medium/446489_4149366_2560b9c6-fa07-49fb.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250281/medium/419835_4740073_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjExMTEwOTE0MjEwNDU0NTk5ODAyNi5.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250281/medium/423146_5001251_e82711ad-1adf-49a7.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250281/medium/img_462899_3655632_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250281/medium/img_472240_436636_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250294/medium/413576_8272301_b113684e-9377-4902-afac-50d6449.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
@@ -443,41 +420,40 @@
       "address": "C. 3, Mechongué",
       "bedrooms": 2,
       "garages": 4,
-      "built_area_m2": 100,
+      "built_area_m2": 782,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Cerone Estudio Inmobiliario",
       "agency_name": "Cerone Estudio Inmobiliario",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cerone-estudio-inmobiliario-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/img_453567_5024070_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/img_463941_934183_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/img_460338_4985849_4.jpeg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/396210_5715367_p-198963-03051.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/img_460102_5945800_4.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.gioemontaninoinmobiliaria.com.ar/casa---chalet-venta-mar-del-plata_442581_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "url": "https://www.gioemontaninoinmobiliaria.com.ar/casa---chalet-venta-puerto_461402_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Puerto",
       "property_type": "Chalet",
       "price_usd": 85000,
-      "address": "Mar del Plata",
+      "address": "Gaboto 4281, Puerto",
       "bedrooms": 4,
       "garages": 1,
-      "built_area_m2": 365,
+      "built_area_m2": 330,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Gioe - Montañino Inmobiliaria",
       "agency_name": "Gioe - Montañino Inmobiliaria",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gioe-montanino-inmobiliaria-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/442581_7846772_IMG-20241.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/442581_7846772_IMG-20241.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/442581_2320967_IMG-20241.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/442581_9968505_IMG-20241.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/442581_2970030_IMG-20241.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_461402_6929307_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/img_461402_6929307_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_461402_2643929_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_461402_6722347_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_461402_7453478_4.jpg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://inmobiliariagroppo.com.ar/casa---chalet-venta-mar-del-plata_391441_propiedad-inmobiliaria.html",
@@ -510,7 +486,7 @@
       "address": "Misiones 2444, San Juan",
       "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 85,
+      "built_area_m2": 99,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Homes and Land",
@@ -547,6 +523,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250152/medium/img_466963_965223_3.jpg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
+    },
+    {
+      "url": "https://www.introcasopropiedades.com.ar/p/4318095-PH-en-Venta-en-Mar-Del-Plata",
+      "title": "Introcaso Propiedades - PH en Venta en Mar Del Plata - Mar Del Plata",
+      "property_type": "PH",
+      "price_usd": 85000,
+      "address": "Mar Del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 72,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Introcaso Propiedades",
+      "agency_name": "Introcaso Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/introcaso-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/pictures/3553800902699543951965932475097056739469631849566753191406719289414103412224.jpg",
+        "https://static.tokkobroker.com/tfw_images/8815_Introcaso%20Propiedades/introcasoprop-removebg-preview.png",
+        "https://static.tokkobroker.com/pictures/22922617523820019141943953551102413097737157989282300409332418405062311624445.jpg",
+        "https://static.tokkobroker.com/pictures/3886078633653973780693784633330941261027893375582983020461930176658307703981.jpg",
+        "https://static.tokkobroker.com/pictures/97391656548534178269105702634212304033242105119513402314226110707845932365115.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.katyacevedo.com.ar/casa---chalet-venta-cerrito_451862_propiedad-inmobiliaria.html",
@@ -623,7 +622,7 @@
       "property_type": "Chalet",
       "price_usd": 85000,
       "address": "9 de julio 8400, Mar del Plata",
-      "bedrooms": 3,
+      "bedrooms": 2,
       "garages": 2,
       "built_area_m2": 220,
       "has_patio": true,
@@ -662,29 +661,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250057/medium/img_460270_7096380_4.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://www.salerno-propiedades.com.ar/ph-venta-san-carlos_405926_propiedad-inmobiliaria.html",
-      "title": "PH en Venta en San Carlos",
-      "property_type": "PH",
-      "price_usd": 85000,
-      "address": "General Lavalle 4985, San Carlos",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 70,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Nuncio Salerno Propiedades",
-      "agency_name": "Nuncio Salerno Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nuncio-salerno-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250057/medium/img_405926_4149321_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250057/img_405926_4149321_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250057/medium/img_405926_911517_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250057/medium/img_405926_183853_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250057/medium/img_405926_7015789_3.jpg"
-      ],
-      "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
     },
     {
       "url": "https://www.vigo.com.ar/propiedades/chalet-jardin-de-peralta-ramos-20",
@@ -738,7 +714,7 @@
       "property_type": "Chalet",
       "price_usd": 87000,
       "address": "25 de mayo 6361, 9 de Julio",
-      "bedrooms": 2,
+      "bedrooms": 5,
       "garages": 2,
       "built_area_m2": 159,
       "has_patio": true,
@@ -761,9 +737,9 @@
       "property_type": "Chalet",
       "price_usd": 89000,
       "address": "RAUCH 2900, Mar del Plata",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 1,
-      "built_area_m2": 342,
+      "built_area_m2": 85,
       "has_patio": true,
       "apto_credito": true,
       "seller": "M y F Propiedades",
@@ -775,29 +751,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/399912_640879_IMG-20220.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/399912_5380333_IMG-20220.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250164/medium/399912_3057993_IMG-20220.jpg"
-      ],
-      "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
-    },
-    {
-      "url": "https://www.melinaacamporapropiedades.com/casa---chalet-venta-el-martillo_442086_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en El Martillo",
-      "property_type": "Chalet",
-      "price_usd": 89000,
-      "address": "Sicilia 7050, El Martillo",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 140,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "MELINA ACAMPORA PROPIEDADES",
-      "agency_name": "MELINA ACAMPORA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/442086_7161718_2024110.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/442086_7161718_2024110.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/442086_7510382_2024110.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/442086_6812271_2024110.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/442086_782006_2024110.jpg"
       ],
       "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
     },
@@ -830,9 +783,9 @@
       "property_type": "Chalet",
       "price_usd": 90000,
       "address": "Castelli y Juncal, Los Andes",
-      "bedrooms": 3,
+      "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 120,
+      "built_area_m2": 105,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Acampora y Asociados Propiedades",
@@ -853,7 +806,7 @@
       "property_type": "Chalet",
       "price_usd": 90000,
       "address": "VERTIZ 5855, Mar del Plata",
-      "bedrooms": 2,
+      "bedrooms": 5,
       "garages": 2,
       "built_area_m2": 190,
       "has_patio": true,
@@ -917,28 +870,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.manzanaresvende.com.ar/casa---chalet-venta-mar-del-plata_453040_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
-      "property_type": "Chalet",
-      "price_usd": 90000,
-      "address": "Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 200,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Daniel Manzanares Propiedades",
-      "agency_name": "Daniel Manzanares Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Imgs/NoPhoto.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250276/medium/401856_6753542_2022030.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250276/medium/401849_8236141_2022011.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
-    {
       "url": "https://diegodinardopropiedades.com.ar/casa---chalet-venta-mar-del-plata_461679_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -958,52 +889,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_461679_2551706_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_461679_2410002_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_461679_7600452_4.jpg"
-      ],
-      "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
-    },
-    {
-      "url": "https://www.echeverriaprop.com/casa---chalet-venta-las-lilas_455335_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Las Lilas",
-      "property_type": "Chalet",
-      "price_usd": 90000,
-      "address": "David Ortega 2247, Las Lilas",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 80,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Echeverría Propiedades",
-      "agency_name": "Echeverría Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/echeverria-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/img_455335_4512718_4.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/img_455335_4512718_4.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/img_455335_8732840_4.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/img_455335_5624931_4.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250134/medium/img_455335_2702575_4.JPG"
-      ],
-      "first_seen_at": "2026-12-15T14:39:03.156919+00:00"
-    },
-    {
-      "url": "https://inmobiliariagroppo.com.ar/casa---chalet-venta-zacagnini_399112_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Zacagnini",
-      "property_type": "Chalet",
-      "price_usd": 90000,
-      "address": "Pedro Ferré 5000, Zacagnini",
-      "bedrooms": 3,
-      "garages": 2,
-      "built_area_m2": 150,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Groppo Diego",
-      "agency_name": "Groppo Diego",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/399112_1067594_0.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/399112_1067594_0.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/399112_4906032_0.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/399112_6749195_0.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250106/medium/399112_1384022_0.jpeg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
@@ -1060,8 +945,8 @@
       "price_usd": 90000,
       "address": "Aguirre 7000, Mar del Plata",
       "bedrooms": 4,
-      "garages": 7,
-      "built_area_m2": 410,
+      "garages": 1,
+      "built_area_m2": 342,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Kuhn Propiedades",
@@ -1098,6 +983,28 @@
         "https://static.tokkobroker.com/pictures/6756546_110607036885427043425767835645751772065628436328882164357844554186478391854662.jpg"
       ],
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
+    },
+    {
+      "url": "https://www.bocianpropiedades.com/ph-venta-mar-del-plata_431890_propiedad-inmobiliaria.html",
+      "title": "PH en Venta en Mar del Plata",
+      "property_type": "PH",
+      "price_usd": 92000,
+      "address": "Rivadavia 4708, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 76,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Bocian Propiedades",
+      "agency_name": "Bocian Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250252/medium/img_469053_7197490_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250252/medium/img_476698_4225715_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250252/medium/img_470299_7487548_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.eduardociriza.com/casa---chalet-venta-estadio_440923_propiedad-inmobiliaria.html",
@@ -1152,7 +1059,7 @@
       "price_usd": 94900,
       "address": "Agua Blanca 3209, Mar del Plata",
       "bedrooms": 2,
-      "garages": 1,
+      "garages": 3,
       "built_area_m2": 115,
       "has_patio": true,
       "apto_credito": true,
@@ -1220,7 +1127,7 @@
       "property_type": "Chalet",
       "price_usd": 95000,
       "address": "Napoles 2100, Punta Mogotes",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 1,
       "built_area_m2": 120,
       "has_patio": true,
@@ -1284,6 +1191,29 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
+      "url": "https://www.morenopropiedades.com.ar/casa---chalet-venta-9-de-julio_464710_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en 9 de Julio",
+      "property_type": "Chalet",
+      "price_usd": 95000,
+      "address": "Remedios de Escalada 1361, 9 de Julio",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 193,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Moreno Propiedades",
+      "agency_name": "Moreno Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_464710_9371597_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/img_464710_9371597_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_464710_9338577_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_464710_6455304_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_464710_6848178_4.jpeg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
       "url": "http://www.parodigiaquinta.com/p/4606846-Casa-en-Venta-en-Bosque-Alegre-Magallanes-8964",
       "title": "Parodi Giaquinta Propiedades - Casa en Venta en Bosque Alegre - Magallanes 8964",
       "property_type": "Casa",
@@ -1305,29 +1235,6 @@
         "https://static.tokkobroker.com/pictures/4606846_59228626282483805745264455536823143456041568383730788180733244801749256262823.jpg"
       ],
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
-    },
-    {
-      "url": "https://www.santosinmuebles.com/p/9478965-Casa-en-Venta-en-Estrada-Antonio-Alice--al-6800",
-      "title": "Santos Inmuebles - Casa en Venta en Estrada - Antonio Alice  al 6800",
-      "property_type": "Casa",
-      "price_usd": 95000,
-      "address": "Antonio Alice al 6800",
-      "bedrooms": 7,
-      "garages": 1,
-      "built_area_m2": 236,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Santos Propiedades",
-      "agency_name": "Santos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047_og.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_46121158632663834402200679661063940812893066075045159102578244728038129669875.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_63957340444162809469903622226145351924470634324399241016461588956635995740355.jpg",
-        "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
-      ],
-      "first_seen_at": "2026-12-16T21:26:13.931425+00:00"
     },
     {
       "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
@@ -1353,12 +1260,35 @@
       "first_seen_at": "2026-12-15T21:55:10.507944+00:00"
     },
     {
+      "url": "https://www.delduca.com.ar/casa---chalet-venta-parque-luro_470373_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Parque Luro",
+      "property_type": "Chalet",
+      "price_usd": 96000,
+      "address": "Padre Cardiel 5231, Parque Luro",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 140,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Marin Del Duca Inmobiliaria",
+      "agency_name": "Marin Del Duca Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/marin-del-duca-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250077/medium/img_470373_4766301_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250077/img_470373_4766301_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250077/medium/img_470373_741167_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250077/medium/img_470373_9584140_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250077/medium/img_470373_7883464_3.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
       "url": "https://www.barraganpropiedades.com.ar/casa---chalet-venta-florencio-sanchez_476603_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Florencio Sánchez",
       "property_type": "Chalet",
       "price_usd": 97000,
       "address": "Lebensohn 5800, Florencio Sánchez",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 4,
       "built_area_m2": 181,
       "has_patio": true,
@@ -1437,11 +1367,34 @@
       "agency_ficha_url": null,
       "photos": [
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/img_469602_6598003_3.jfif",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/img_472002_1328133_1.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/448590_5960006_chap.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/img_460995_7133132_4.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/img_476746_3063818_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250198/medium/img_472726_9967768_3.jpg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
+    },
+    {
+      "url": "https://www.carloslucasprop.com.ar/casa---chalet-venta-termas-del-huinco_471592_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Termas del Huinco",
+      "property_type": "Chalet",
+      "price_usd": 98000,
+      "address": "GENOVA 3719, Termas del Huinco",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 95,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Carlos Lucas",
+      "agency_name": "Inmobiliaria Carlos Lucas",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-carlos-lucas-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_471592_7898961_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/img_471592_7898961_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_471592_4123089_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_471592_6472337_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_471592_1267881_3.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.marinoperez.com.ar/casa---chalet-venta-mar-del-plata_440329_propiedad-inmobiliaria.html",
@@ -1465,29 +1418,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_440329_5255322_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
-      "url": "https://www.lizardopropiedades.com.ar/casa---chalet-venta-jara_462004_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Jara",
-      "property_type": "Chalet",
-      "price_usd": 98000,
-      "address": "GARAY 5000, Jara",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 170,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Lizardo Propiedades",
-      "agency_name": "Lizardo Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/medium/img_462004_517765_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/img_462004_517765_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/medium/img_462004_2963062_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/medium/img_462004_3901153_4.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250355/medium/img_462004_7606779_4.jpeg"
-      ],
-      "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
       "url": "https://www.melinaacamporapropiedades.com/casa---chalet-venta-colinas-de-peralta-ramos_455985_propiedad-inmobiliaria.html",
@@ -1651,29 +1581,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.patriciaoppezzipropiedades.com/casa---chalet-venta-mar-del-plata_457333_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
-      "property_type": "Chalet",
-      "price_usd": 99000,
-      "address": "25 DE MAYO 8200, Mar del Plata",
-      "bedrooms": 5,
-      "garages": 3,
-      "built_area_m2": 338,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Oppezzi Propiedades",
-      "agency_name": "Oppezzi Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250185/medium/img_457333_5939829_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250185/img_457333_5939829_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250185/medium/img_457333_9776932_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250185/medium/img_457333_1277605_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250185/medium/img_457333_2322263_3.jpeg"
-      ],
-      "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
-    },
-    {
       "url": "https://www.reyesestudioinmobiliario.com/casa---chalet-venta-mar-del-plata_459825_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -1718,6 +1625,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_465662_zp_3.jpg"
       ],
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+    },
+    {
+      "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474126_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 100000,
+      "address": "calle 487, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 80,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474126_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474126_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474126_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474126_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474126_zp_3.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.carronemorbidoni.com.ar/ph-venta-mar-del-plata_442569_propiedad-inmobiliaria.html",
@@ -1771,7 +1701,7 @@
       "property_type": "Chalet",
       "price_usd": 100000,
       "address": "Ruta 11 KM 483, Mar del Plata",
-      "bedrooms": 3,
+      "bedrooms": 4,
       "garages": 1,
       "built_area_m2": 100,
       "has_patio": true,
@@ -1781,8 +1711,8 @@
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-crespo-mar-del-plata/",
       "photos": [
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/433419_5591165_posteo instagram departamento en r.png",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_476031_4408504_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250327/medium/img_466203_5080901_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_476089_8690482_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
@@ -1863,7 +1793,7 @@
       "price_usd": 100000,
       "address": "Nápoles 6300, Mar del Plata",
       "bedrooms": 2,
-      "garages": 1,
+      "garages": 3,
       "built_area_m2": 140,
       "has_patio": true,
       "apto_credito": true,
@@ -1873,57 +1803,34 @@
       "photos": [
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/img_430917_4145013_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/img_430917_4145013_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/img_477322_4065140_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/img_473260_843974_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/img_476592_5140683_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/img_458419_3438546_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/img_460537_3443638_4.jpeg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
-      "url": "https://www.depaolipropiedades.com.ar/casa---chalet-venta-peralta-ramos-oeste_474803_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Peralta Ramos Oeste",
+      "url": "https://www.delrossopropiedades.com.ar/casa---chalet-venta-san-cayetano_445132_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en San Cayetano",
       "property_type": "Chalet",
-      "price_usd": 103000,
-      "address": "Irala 6150, Peralta Ramos Oeste",
+      "price_usd": 102000,
+      "address": "C. 261 7279, San Cayetano",
       "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 128,
+      "garages": 1,
+      "built_area_m2": 420,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "DePaoli Propiedades",
-      "agency_name": "DePaoli Propiedades",
-      "agency_ficha_url": null,
+      "seller": "Del Rosso & Asociados",
+      "agency_name": "Del Rosso & Asociados",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-rosso-asociados-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_9571017_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/img_474803_9571017_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_3131210_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_1867439_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_3182210_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/445132_9343835_IMG-20241.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/445132_2757163_IMG-20241.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/445132_8962151_IMG-20241.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/445132_8580467_IMG-20241.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/445132_8471001_IMG-20241.jpg"
       ],
-      "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
-    },
-    {
-      "url": "https://www.contrerasgonzalez.com.ar/casa---chalet-venta-castagnino_447249_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Castagñino",
-      "property_type": "Chalet",
-      "price_usd": 105000,
-      "address": "La Laura 3428, Castagñino",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 107,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Contreras Gonzalez",
-      "agency_name": "Contreras Gonzalez",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/contreras-gonzalez-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_447249_2355516_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_447249_6544183_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_447249_7241511_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/ficha_f8a412f6fdad4d748bf7c04c2d4f7ced_250340_Knollinger.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_466955_7080146_3.jpeg"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.echeverriaprop.com/ph-venta-pompeya_402595_propiedad-inmobiliaria.html",
@@ -1972,6 +1879,29 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
+      "url": "https://www.carloslucasprop.com.ar/casa---chalet-venta-mar-del-plata_455369_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 105000,
+      "address": "ARANA Y GOIRI  2645, Mar del Plata",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 140,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Carlos Lucas",
+      "agency_name": "Inmobiliaria Carlos Lucas",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-carlos-lucas-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_455369_6035362_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/img_455369_6035362_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_455369_4192982_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_455369_8775228_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_455369_9241097_4.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
       "url": "https://www.katyacevedo.com.ar/casa---chalet-venta-punta-mogotes_455282_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Punta Mogotes",
       "property_type": "Chalet",
@@ -2000,9 +1930,9 @@
       "property_type": "Chalet",
       "price_usd": 105000,
       "address": "David Ortega 2300, San Cayetano",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 185,
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 270,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Lizardo Propiedades",
@@ -2041,29 +1971,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://silvinabenaben.com/casa---chalet-venta-mar-del-plata_455288_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
-      "property_type": "Chalet",
-      "price_usd": 105000,
-      "address": "San Salvador  6100, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 2,
-      "built_area_m2": 240,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Silvina Benaben Propiedades",
-      "agency_name": "Silvina Benaben Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/img_455288_254870_4.jfif",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/img_455288_4378280_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/img_455288_8740888_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/img_471867_7452210_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/448519_9264569_.jpeg"
-      ],
-      "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
-    },
-    {
       "url": "https://www.reyesestudioinmobiliario.com/casa---chalet-venta-mar-del-plata_455860_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -2083,29 +1990,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_455860_1553720_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_455860_6783361_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_455860_9427147_4.jpg"
-      ],
-      "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
-    },
-    {
-      "url": "https://www.moghames.com.ar/casa---chalet-venta-barrio-colinas-verdes_441163_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Barrio Colinas Verdes",
-      "property_type": "Chalet",
-      "price_usd": 108000,
-      "address": "El Cerrito , Barrio Colinas Verdes",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 159,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Marta Moghames Estudio Inmobiliario",
-      "agency_name": "Marta Moghames Estudio Inmobiliario",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/441163_8382384_Plantilla c.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/441163_8382384_Plantilla c.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/441163_1420923_Plantilla c.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/441163_2849502_Plantilla con.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/441163_1226237_Plantilla con.png"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
@@ -2133,7 +2017,7 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.fulquetpropiedades.com.ar/casa---chalet-venta-la-armonia_473159_propiedad-inmobiliaria.html",
+      "url": "https://www.fulquetpropiedades.com.ar/casa---chalet-venta-la-armonia_476657_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en La Armonía",
       "property_type": "Chalet",
       "price_usd": 109900,
@@ -2147,13 +2031,13 @@
       "agency_name": "Fulquet Propiedades",
       "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_473159_387618_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/img_473159_387618_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_473159_4107058_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_473159_2206993_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_473159_2928070_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_476657_9786565_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/img_476657_9786565_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_476657_5495972_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_476657_5576713_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_476657_6280964_3.jpg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.nadiamastrangelo.com/casa---chalet-venta-villa-primera_315751_propiedad-inmobiliaria.html",
@@ -2184,7 +2068,7 @@
       "property_type": "Chalet",
       "price_usd": 110000,
       "address": "BOLIVAR 3859, Mar del Plata",
-      "bedrooms": 3,
+      "bedrooms": 2,
       "garages": 2,
       "built_area_m2": 149,
       "has_patio": true,
@@ -2195,8 +2079,8 @@
       "photos": [
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250054/medium/433823_5198111_IMG-20240.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250054/433823_5198111_IMG-20240.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250054/medium/441721_5775676_IMG-20241.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250054/medium/396101_2159689_.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250054/medium/img_469082_3723847_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250054/medium/439391_9905293_.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250054/medium/396579_9905655_.jpg"
       ],
       "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
@@ -2253,18 +2137,18 @@
       "property_type": "Chalet",
       "price_usd": 110000,
       "address": "C. Teru Teru 250, Colina Alegre",
-      "bedrooms": 3,
+      "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 620,
+      "built_area_m2": 262,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Del Rosso & Asociados",
       "agency_name": "Del Rosso & Asociados",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-rosso-asociados-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_468269_4500092_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/396678_9646897_0.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_447655_4086282_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_477428_2056647_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_463393_7349497_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_457260_4153400_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
@@ -2293,27 +2177,49 @@
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
     {
-      "url": "https://www.ferreiranegociosinmobiliarios.com.ar/p/14420504-Casa-en-Venta-en-Lopez-de-Gomara-Cardiel-al-7600",
-      "title": "Ferreira negocios inmobiliarios - Casa en Venta en Lopez de Gomara - Cardiel al 7600",
-      "property_type": "Casa",
+      "url": "https://echarrenestudioinmobiliario.com/casa---chalet-venta-lopez-de-gomara_477132_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Lopez de Gomara",
+      "property_type": "Chalet",
       "price_usd": 110000,
-      "address": "Cardiel al 7600",
-      "bedrooms": 4,
-      "garages": 1,
+      "address": "Padre Cardiel 7600 , Lopez de Gomara",
+      "bedrooms": 2,
+      "garages": 2,
       "built_area_m2": 137,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Ferreira Negocios Inmobiliarios",
-      "agency_name": "Ferreira Negocios Inmobiliarios",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/ferreira-negocios-inmobiliarios-mar-del-plata/",
+      "seller": "Echarren Estudio Inmobiliario",
+      "agency_name": "Echarren Estudio Inmobiliario",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/echarren-estudio-inmobiliario-mar-del-plata/",
       "photos": [
-        "https://static.tokkobroker.com/sm_pics/14420504_5923009038502149190103797023255251497897808339588822494366451829248428865739_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/10857_Ferreira%20negocios%20inmobiliarios/Captura111.PNG",
-        "https://static.tokkobroker.com/pictures/14420504_5923009038502149190103797023255251497897808339588822494366451829248428865739.jpg",
-        "https://static.tokkobroker.com/pictures/14420504_51147246824244814727655545900636957765482128029248378235457961919065800935890.jpg",
-        "https://static.tokkobroker.com/pictures/14420504_19043268426504921402507019466914610735483554877702480588615536794143220677835.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477132_6899697_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/img_477132_6899697_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477132_8801937_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477132_6133799_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_477132_3729504_3.jpg"
       ],
-      "first_seen_at": "2026-12-16T22:22:24.467039+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
+      "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-mar-del-plata_431682_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 110000,
+      "address": "remolcador guarani 1100, Mar del Plata",
+      "bedrooms": 3,
+      "garages": 2,
+      "built_area_m2": 433,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Ibarra Pafundi Propiedades",
+      "agency_name": "Ibarra Pafundi Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/ibarra-pafundi-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250053/medium/img_456862_5485261_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250053/medium/img_460767_9939549_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250053/medium/img_469084_6959090_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.inmobiliariacastillo.com.ar/casa---chalet-venta-villa-primera_466345_propiedad-inmobiliaria.html",
@@ -2332,9 +2238,9 @@
       "photos": [
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_466345_4981292_3.jfif",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/ficha_59d37167778145959adc58d91a1350b0_250374_Castillo.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_462647_1017104_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_466372_5808175_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_474564_7908882_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_467509_3956306_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_467612_4096244_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_474562_6910397_3.jpg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
@@ -2358,29 +2264,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_452625_4863825_4.jpeg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_452625_1178282_4.jpeg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250130/medium/img_452625_7753764_4.jpeg"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
-    {
-      "url": "https://www.kuhnpropiedades.com.ar/casa---chalet-venta-colinas-de-peralta-ramos_470421_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Colinas de Peralta Ramos",
-      "property_type": "Chalet",
-      "price_usd": 110000,
-      "address": "Calabria 2662, Colinas de Peralta Ramos",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 217,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Kuhn Propiedades",
-      "agency_name": "Kuhn Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250184/medium/img_470421_7553380_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250184/img_470421_7553380_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250184/medium/img_470421_507794_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250184/medium/img_470421_5872967_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250184/medium/img_470421_5382600_3.jpg"
       ],
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
@@ -2477,27 +2360,27 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.gmcpropiedades.com/casa---chalet-venta-mar-del-plata_464258_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "url": "https://www.melinaacamporapropiedades.com/casa---chalet-venta-el-gaucho_462776_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en El Gaucho",
       "property_type": "Chalet",
-      "price_usd": 114500,
-      "address": "Avda. P. Luro 8383, Mar del Plata",
+      "price_usd": 112000,
+      "address": "Hernandarias 9366, El Gaucho",
       "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 160,
+      "garages": 3,
+      "built_area_m2": 174,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "GMC Propiedades",
-      "agency_name": "GMC Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gmc-propiedades-mar-del-plata/",
+      "seller": "MELINA ACAMPORA PROPIEDADES",
+      "agency_name": "MELINA ACAMPORA PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464258_7028439_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/img_464258_7028439_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464258_9264476_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464258_4901868_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464258_8741089_4.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_462776_621673_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/img_462776_621673_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_462776_5888570_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_462776_5779886_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_462776_6752332_4.jpg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.ceronepropiedades.com/casa---chalet-venta-mar-del-plata_467009_propiedad-inmobiliaria.html",
@@ -2505,7 +2388,7 @@
       "property_type": "Chalet",
       "price_usd": 115000,
       "address": "armenia 600, Mar del Plata",
-      "bedrooms": 3,
+      "bedrooms": 2,
       "garages": 5,
       "built_area_m2": 130,
       "has_patio": true,
@@ -2529,7 +2412,7 @@
       "price_usd": 115000,
       "address": "Lopez y Planes 1062, Constitución",
       "bedrooms": 2,
-      "garages": 1,
+      "garages": 3,
       "built_area_m2": 130,
       "has_patio": true,
       "apto_credito": true,
@@ -2544,29 +2427,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_470810_854451_3.jpeg"
       ],
       "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
-    },
-    {
-      "url": "https://www.gioemontaninoinmobiliaria.com.ar/casa---chalet-venta-punta-mogotes_477143_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Punta Mogotes",
-      "property_type": "Chalet",
-      "price_usd": 115000,
-      "address": "Punta Mogotes",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 365,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Gioe - Montañino Inmobiliaria",
-      "agency_name": "Gioe - Montañino Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gioe-montanino-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_477143_1277635_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/img_477143_1277635_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_477143_8736110_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_477143_2837655_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250146/medium/img_477143_7068148_3.jpg"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
     {
       "url": "https://www.inmueblesbienestar.com.ar/casa---chalet-venta-don-bosco_474561_propiedad-inmobiliaria.html",
@@ -2661,29 +2521,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.turdogroup.com/venta/venta-ph-de-4-ambientes-en-triplex-con-patio-y-entrada-para-dos-autos-o-villa-primera-mar-del-plata-13349245",
-      "title": "VENTA PH DE 4 AMBIENTES EN TRÍPLEX CON PATIO Y ENTRADA PARA DOS AUTOS | VILLA PRIMERA, MAR DEL PLATA",
-      "property_type": "Triplex",
-      "price_usd": 119900,
-      "address": "Corrientes 2070, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 2,
-      "built_area_m2": 111,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Turdo Group Inmobiliaria",
-      "agency_name": "Turdo Group Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/turdo-group-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/pictures/13349245_46325563996796100003807276653692229730111787701239646685588677731243526703779.jpg",
-        "https://www.turdogroup.com/_next/image?url=https%3A%2F%2Fstatic.tokkobroker.com%2Fpictures%2F13349245_46325563996796100003807276653692229730111787701239646685588677731243526703779.jpg&w=2048&q=75",
-        "https://www.turdogroup.com/_next/image?url=https%3A%2F%2Fstatic.tokkobroker.com%2Fpictures%2F13349245_97935703743577622349401397422727390121943684581101995336629347345537671989251.jpg&w=2048&q=75",
-        "https://www.turdogroup.com/_next/image?url=https%3A%2F%2Fstatic.tokkobroker.com%2Fpictures%2F13349245_3046328286743437885611725170900821596727451054748490217027505438954636465104.jpg&w=2048&q=75",
-        "https://www.turdogroup.com/_next/image?url=https%3A%2F%2Fstatic.tokkobroker.com%2Fpictures%2F13349245_68052000661897023404164236430130985022504264595436651849026038112877391654436.jpg&w=2048&q=75"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
-    {
       "url": "https://www.acamporayasoc.com/casa---chalet-venta-colinas-de-peralta-ramos_462151_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Colinas de Peralta Ramos",
       "property_type": "Chalet",
@@ -2735,8 +2572,8 @@
       "property_type": "Chalet",
       "price_usd": 120000,
       "address": "Mosconi 3409, El Jard¡n",
-      "bedrooms": 3,
-      "garages": 4,
+      "bedrooms": 5,
+      "garages": 3,
       "built_area_m2": 243,
       "has_patio": true,
       "apto_credito": true,
@@ -2753,35 +2590,12 @@
       "first_seen_at": "2026-12-15T02:27:48.776602+00:00"
     },
     {
-      "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474293_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
-      "property_type": "Chalet",
-      "price_usd": 120000,
-      "address": "Av Del Olvidó, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 120,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474293_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474293_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474293_zp_1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474293_zp_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474293_zp_3.jpg"
-      ],
-      "first_seen_at": "2026-12-16T15:28:29.019608+00:00"
-    },
-    {
       "url": "https://www.barraganpropiedades.com.ar/casa---chalet-venta-juramento_459669_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Juramento",
       "property_type": "Chalet",
       "price_usd": 120000,
       "address": "Guiraldes 3658, Juramento",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 2,
       "built_area_m2": 216,
       "has_patio": true,
@@ -2822,26 +2636,47 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
-      "url": "https://www.manzanaresvende.com.ar/casa---chalet-venta-mar-del-plata_465167_propiedad-inmobiliaria.html",
+      "url": "https://www.carronemorbidoni.com.ar/casa---chalet-venta-mar-del-plata_448108_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
       "price_usd": 120000,
-      "address": "Mar del Plata",
-      "bedrooms": 3,
+      "address": "Acha 2640, Mar del Plata",
+      "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 200,
+      "built_area_m2": 150,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Daniel Manzanares Propiedades",
-      "agency_name": "Daniel Manzanares Propiedades",
+      "seller": "Dueño directo",
+      "agency_name": "Carrone & Morbidoni",
       "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Imgs/NoPhoto.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250276/medium/401844_8352456_2015111.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250276/medium/402057_3820981_2017122.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/medium/img_463328_1668722_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250343/medium/img_468139_7970504_3.jpeg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
+      "url": "https://www.damianfernandez.com.ar/casa---chalet-venta-el-martillo_462431_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en El Martillo",
+      "property_type": "Chalet",
+      "price_usd": 120000,
+      "address": "Puan 6800, El Martillo",
+      "bedrooms": 2,
+      "garages": 3,
+      "built_area_m2": 205,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Damián Fernández Inmobiliaria",
+      "agency_name": "Damián Fernández Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/damian-fernandez-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250267/medium/img_462431_5590155_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250267/img_462431_5590155_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250267/medium/img_462431_9317369_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250267/medium/img_462431_6856225_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250267/medium/img_462431_3447134_4.jpeg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.dardopropiedades.com/propiedad/184077_ph-en-venta-de-4-ambientes-con-garage-patio-y-terraza-en-barrio-sarmiento/",
@@ -2941,9 +2776,9 @@
       "property_type": "Chalet",
       "price_usd": 120000,
       "address": "CNS, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 405,
+      "bedrooms": 5,
+      "garages": 2,
+      "built_area_m2": 630,
       "has_patio": true,
       "apto_credito": true,
       "seller": "M y F Propiedades",
@@ -2982,26 +2817,27 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://silvinabenaben.com/casa---chalet-venta-plaza-mitre_453828_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Plaza Mitre",
+      "url": "https://www.reyesestudioinmobiliario.com/casa---chalet-venta-mar-del-plata_420497_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
       "price_usd": 120000,
-      "address": "Falucho 2600, Plaza Mitre",
-      "bedrooms": 3,
+      "address": "Jujuy 2788, Mar del Plata",
+      "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 260,
+      "built_area_m2": 140,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Silvina Benaben Propiedades",
-      "agency_name": "Silvina Benaben Propiedades",
+      "seller": "Reyes Estudio Inmobiliario",
+      "agency_name": "Reyes Estudio Inmobiliario",
       "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/img_453828_2534670_4.jfif",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/img_471867_7452210_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250290/medium/403765_9029871__MG_.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/420497_8770918_IMG-20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/420497_8770918_IMG-20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/420497_6542413_IMG-20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/420497_2771350_IMG-20230.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/420497_5872484_IMG-20230.jpg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.vigo.com.ar/propiedades/casa-4-ambientes-colinas-de-peralta-ramos",
@@ -3027,27 +2863,25 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.gmcpropiedades.com/casa---chalet-venta-mar-del-plata_463967_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "url": "https://www.acamporayasoc.com/casa---chalet-venta-caisamar_450282_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Caisamar",
       "property_type": "Chalet",
-      "price_usd": 122500,
-      "address": "Godoy Cruz 4880, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 3,
-      "built_area_m2": 122,
+      "price_usd": 125000,
+      "address": "Daireaux y Cataluña, Caisamar",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 676,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "GMC Propiedades",
-      "agency_name": "GMC Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gmc-propiedades-mar-del-plata/",
+      "seller": "Acampora y Asociados Propiedades",
+      "agency_name": "Acampora y Asociados Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/acampora-y-asociados-propiedades-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463967_9420289_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/img_463967_9420289_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463967_6365483_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463967_6081293_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463967_2080105_4.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/398626_5099071_IMG_.JPEG",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/450859_4492388_2025051.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/img_468963_6548761_3.jpeg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.contrerasgonzalez.com.ar/casa---chalet-venta-caisamar_455001_propiedad-inmobiliaria.html",
@@ -3149,7 +2983,7 @@
       "address": "Aguirre 4468, Constitución",
       "bedrooms": 3,
       "garages": 1,
-      "built_area_m2": 150,
+      "built_area_m2": 140,
       "has_patio": true,
       "apto_credito": true,
       "seller": "González Propiedades",
@@ -3211,29 +3045,6 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
-      "url": "https://www.melinaacamporapropiedades.com/casa---chalet-venta-caisamar_455203_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Caisamar",
-      "property_type": "Chalet",
-      "price_usd": 125000,
-      "address": "DAIREAUX Y CATALUÑA , Caisamar",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 120,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "MELINA ACAMPORA PROPIEDADES",
-      "agency_name": "MELINA ACAMPORA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/melina-acampora-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_455203_2369943_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/img_455203_2369943_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_455203_9513023_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_455203_4982466_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/img_455203_980496_2.jpg"
-      ],
-      "first_seen_at": "2026-12-16T03:27:27.391527+00:00"
-    },
-    {
       "url": "https://www.marionunezpropiedades.com/casa---chalet-venta-mar-del-plata_450082_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -3279,29 +3090,7 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.sastrebenages.com.ar/casa---chalet-venta-cerrito_435604_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Cerrito",
-      "property_type": "Chalet",
-      "price_usd": 125000,
-      "address": "Jose Marti 1935, Cerrito",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 160,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Sastre Benages Estudio Inmobiliario",
-      "agency_name": "Sastre Benages Estudio Inmobiliario",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250254/medium/399386_9642953_2022082.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250254/medium/447650_3513866_2025040.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250254/medium/422942_6083335_.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
-      ],
-      "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
-    },
-    {
-      "url": "https://www.silvinaveganegociosinmobiliarios.com/casa---chalet-venta-bosque-grande_477258_propiedad-inmobiliaria.html",
+      "url": "https://www.silvinaveganegociosinmobiliarios.com/casa---chalet-venta-bosque-grande_445656_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Bosque Grande",
       "property_type": "Chalet",
       "price_usd": 125000,
@@ -3315,13 +3104,32 @@
       "agency_name": "Silvina Vega NEGOCIOS INMOBILIARIOS",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/silvina-vega-negocios-inmobiliarios-mar-del-plata/",
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_9502227.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/477258_9502227.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_7861736.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_5125269.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_9181076.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_9507629_IMG_.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/445656_9507629_IMG_.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_2189826_IMG_.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_4732856_IMG_70.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/445656_1461234_IMG_.jpg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
+      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
+      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "property_type": "Duplex",
+      "price_usd": 125000,
+      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 110,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "TP Tornato",
+      "agency_name": "TP Tornato",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
+      "photos": [
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2025/01/rumenco-joven-4-450x510.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.homes-land.com.ar/casa---chalet-venta-mar-del-plata_466593_propiedad-inmobiliaria.html",
@@ -3368,29 +3176,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_476471_5238166_3.jpg"
       ],
       "first_seen_at": "2026-12-16T15:28:29.019608+00:00"
-    },
-    {
-      "url": "https://www.moghames.com.ar/casa---chalet-venta-barrio-colinas-verdes_444053_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Barrio Colinas Verdes",
-      "property_type": "Chalet",
-      "price_usd": 127000,
-      "address": "RN226, Barrio Colinas Verdes",
-      "bedrooms": 5,
-      "garages": 2,
-      "built_area_m2": 120,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Marta Moghames Estudio Inmobiliario",
-      "agency_name": "Marta Moghames Estudio Inmobiliario",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/444053_7656814_Diseño sin título.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/444053_7656814_Diseño sin título.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/444053_1605503_Untitled des.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/444053_3143429_Diseño sin título.png",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/444053_5464987_Diseño sin títu.png"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
     {
       "url": "https://www.suyaiangladapropiedades.com.ar/p/7111410-Casa-en-Venta-en-Los-Pinares-REJON--6969",
@@ -3458,6 +3243,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "https://www.marinoperez.com.ar/casa---chalet-venta-zacagnini_444183_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Zacagnini",
+      "property_type": "Chalet",
+      "price_usd": 128000,
+      "address": "Mansilla 5363, Zacagnini",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 603,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Marino Pérez",
+      "agency_name": "Inmobiliaria Marino Pérez",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-marino-perez-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_444183_8627327_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_444183_6805210_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_444183_2836259_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_444183_9803832_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250248/medium/img_444183_4613383_4.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
       "url": "https://www.gmcpropiedades.com/casa---chalet-venta-mar-del-plata_463950_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -3477,29 +3285,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463950_6614567_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463950_2601406_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463950_6712843_4.jpg"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
-    {
-      "url": "http://www.bonomoprop.com.ar/p/8416766-PH-en-Venta-en-Villa-Primera-Ayacucho--al-5000",
-      "title": "Bonomo Propiedades - PH en Venta en Villa Primera - Ayacucho  al 5000",
-      "property_type": "PH",
-      "price_usd": 129000,
-      "address": "Ayacucho al 5000",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 75,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Bonomo Propiedades",
-      "agency_name": "Bonomo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/bonomo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/128939377_og.jpg",
-        "https://static.tokkobroker.com/pictures/8416766_58431693063739687560558532653620222978533993891507319916184403503949519614968.jpg",
-        "https://static.tokkobroker.com/pictures/8416766_41798912160647551841614715467636938357114501489980388790189256881567269516060.jpg",
-        "https://static.tokkobroker.com/pictures/8416766_115105927368220396401412695513724758285254472760177288568875443445599573683421.jpg",
-        "https://static.tokkobroker.com/pictures/8416766_20560345813031510862820674063085151622690194883066279536118046362231673025031.jpg"
       ],
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
@@ -3693,7 +3478,7 @@
       "property_type": "Chalet",
       "price_usd": 130000,
       "address": "OLAZABAL Y MORENO, Mar del Plata",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 1,
       "built_area_m2": 140,
       "has_patio": true,
@@ -3721,7 +3506,7 @@
       "built_area_m2": 157,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Dueño directo",
+      "seller": "Carrone & Morbidoni",
       "agency_name": "Carrone & Morbidoni",
       "agency_ficha_url": null,
       "photos": [
@@ -3734,27 +3519,27 @@
       "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
     },
     {
-      "url": "https://www.delrossopropiedades.com.ar/casa---chalet-venta-chauvin_471370_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Chauvín",
-      "property_type": "Chalet",
+      "url": "https://diegodinardopropiedades.com.ar/duplex-venta-chauvin_471460_propiedad-inmobiliaria.html",
+      "title": "Dúplex en Venta en Chauvín",
+      "property_type": "Duplex",
       "price_usd": 130000,
-      "address": "SANTA FE 4400, Chauvín",
+      "address": "Santa Fe 4400, Chauvín",
       "bedrooms": 2,
       "garages": 1,
       "built_area_m2": 80,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Del Rosso & Asociados",
-      "agency_name": "Del Rosso & Asociados",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-rosso-asociados-mar-del-plata/",
+      "seller": "Dinardo Propiedades",
+      "agency_name": "Dinardo Propiedades",
+      "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_471370_4181017_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/img_471370_4181017_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_471370_8384219_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_471370_1718177_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_471370_936749_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_471460_4259816_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/img_471460_4259816_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_471460_87757_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_471460_8792849_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250091/medium/img_471460_1516056_3.jpg"
       ],
-      "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.gonzalez-propiedades.com/duplex-venta-villa-primera_472960_propiedad-inmobiliaria.html",
@@ -3826,29 +3611,6 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
-      "url": "https://www.loscalzopropiedades.com.ar/casa---chalet-venta-pompeya_209692_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Pompeya",
-      "property_type": "Chalet",
-      "price_usd": 130000,
-      "address": "GUIDO Y 11 SEPTIEMBRE, Pompeya",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Loscalzo Propiedades",
-      "agency_name": "Loscalzo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/loscalzo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250047/medium/209692_8395501_c8597cad-35f5-4bb6.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250047/209692_8395501_c8597cad-35f5-4bb6.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250047/medium/16530_721853964.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250047/medium/16530_834250639.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250047/medium/16530_1530744053.jpg"
-      ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
-    {
       "url": "https://www.claudiamendiondo.com.ar/p/10823855-PH-en-Venta-en-don-bosco-gascon-al-4700",
       "title": "Claudia Mendiondo Propiedades :: Complejo de  3 unidades de  PH en BLOCK y 2 cocheras - Zona Don Bosco",
       "property_type": "PH",
@@ -3895,27 +3657,26 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.statipropiedades.com/p/7331587-Casa-en-Venta-en-Los-Pinares-Unamuno-entre-Rio-Negro-y-Falkner",
-      "title": "Stati Propiedades - Casa en Venta en Los Pinares - Unamuno entre Rio Negro y Falkner",
-      "property_type": "Casa",
+      "url": "https://www.inmobiliariamihocevich.com.ar/casa---chalet-venta-mar-del-plata_459048_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
       "price_usd": 130000,
-      "address": "Unamuno entre Rio Negro y Falkner",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 170,
+      "address": "Mar del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 550,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Stati Propiedades",
-      "agency_name": "Stati Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/stati-propiedades-mar-del-plata/",
+      "seller": "inmobiliaria Mihocevich",
+      "agency_name": "inmobiliaria Mihocevich",
+      "agency_ficha_url": null,
       "photos": [
-        "https://static.tokkobroker.com/sm_pics/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9075_Stati%20Propiedades/Gemini_Generated_Image_tha7aitha7aitha7.png",
-        "https://static.tokkobroker.com/pictures/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114.jpg",
-        "https://static.tokkobroker.com/pictures/7331587_95587367602104378723059033318838987543321726419552656221782958896625402977411.jpg",
-        "https://static.tokkobroker.com/pictures/7331587_66406932327032377709300065203826540957850120269212545880734166085918468940008.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Imgs/NoPhoto.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/446429_8397420_00.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/img_459134_1784622_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/img_470086_85496_3.jpeg"
       ],
-      "first_seen_at": "2026-12-16T21:26:13.931425+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.inmobiliariamihocevich.com.ar/casa---chalet-venta-berazategui_446429_propiedad-inmobiliaria.html",
@@ -3966,7 +3727,7 @@
       "price_usd": 135000,
       "address": "Pasteur 2043, Mar del Plata",
       "bedrooms": 2,
-      "garages": 3,
+      "garages": 2,
       "built_area_m2": 200,
       "has_patio": true,
       "apto_credito": true,
@@ -3981,6 +3742,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_3.jpg"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://www.gmcpropiedades.com/casa---chalet-venta-mar-del-plata_464128_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 135000,
+      "address": "El Cano 6130, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 131,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "GMC Propiedades",
+      "agency_name": "GMC Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gmc-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464128_9459062_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/img_464128_9459062_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464128_4255856_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464128_5696289_4.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_464128_3569718_4.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.gagopropiedades.com/p/8071823-Casa-en-Venta-en-Mar-Del-Plata-Gaboto--4700",
@@ -4020,8 +3804,9 @@
       "agency_name": "ND PROPIEDADES",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nd-propiedades-mar-del-plata/",
       "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250287/medium/img_469840_7482882_3.jpeg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250287/medium/img_473472_5009520_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250287/medium/436653_2111499_.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250287/medium/450217_3031625_1910981.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
@@ -4194,7 +3979,7 @@
       "price_usd": 138000,
       "address": "Monseñor D Andrea 3102, Punta Mogotes",
       "bedrooms": 3,
-      "garages": 2,
+      "garages": 1,
       "built_area_m2": 156,
       "has_patio": true,
       "apto_credito": true,
@@ -4211,27 +3996,25 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://www.waltergenga.com/casa---chalet-venta-chauvin_471648_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Chauvín",
+      "url": "https://www.depaolipropiedades.com.ar/casa---chalet-venta-mar-del-plata_393935_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
       "price_usd": 138999,
-      "address": "Santa Fe 4404, Chauvín",
+      "address": "Dolores 2451, Mar del Plata",
       "bedrooms": 2,
       "garages": 1,
-      "built_area_m2": 85,
+      "built_area_m2": 128,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Walter Genga Propiedades",
-      "agency_name": "Walter Genga Propiedades",
+      "seller": "DePaoli Propiedades",
+      "agency_name": "DePaoli Propiedades",
       "agency_ficha_url": null,
       "photos": [
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250364/medium/img_471648_5364790_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250364/img_471648_5364790_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250364/medium/img_471648_6725687_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250364/medium/img_471648_5638238_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250364/medium/img_471648_2203302_3.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_460942_3307813_4.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_9571017_3.jpg"
       ],
-      "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.ademarocaranza.com/casa---chalet-venta-san-juan_463312_propiedad-inmobiliaria.html",
@@ -4278,27 +4061,27 @@
       "first_seen_at": "2026-12-16T19:33:13.331823+00:00"
     },
     {
-      "url": "https://www.dangeloygimenez.com.ar/casa---chalet-venta-constitucion_456812_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Constitución",
+      "url": "https://www.farias-inmobiliaria.com.ar/casa---chalet-venta-chauvin_476085_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Chauvín",
       "property_type": "Chalet",
       "price_usd": 139000,
-      "address": "Lasalle 923, Constitución",
+      "address": "Santa Fe 4400, Chauvín",
       "bedrooms": 3,
-      "garages": 2,
-      "built_area_m2": 122,
+      "garages": 1,
+      "built_area_m2": 85,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "D´Angelo Y Gimenez",
-      "agency_name": "D´Angelo Y Gimenez",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/d-angelo-y-gimenez-mar-del-plata/",
+      "seller": "Farias Inmobiliaria",
+      "agency_name": "Farias Inmobiliaria",
+      "agency_ficha_url": null,
       "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250132/medium/img_456812_3331788_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250132/img_456812_3331788_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250132/medium/img_456812_190679_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250132/medium/img_456812_5414149_4.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250132/medium/img_456812_4946945_4.jpg"
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476085_4958765_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/img_476085_4958765_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476085_2512395_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476085_1161708_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476085_4863377_3.jpg"
       ],
-      "first_seen_at": "2026-12-16T15:28:29.019608+00:00"
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
     },
     {
       "url": "https://www.homes-land.com.ar/ph-venta-san-carlos_475560_propiedad-inmobiliaria.html",
@@ -4347,6 +4130,29 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
+      "url": "https://www.reyesestudioinmobiliario.com/ph-venta-chauvin_475770_propiedad-inmobiliaria.html",
+      "title": "PH en Venta en Chauvín",
+      "property_type": "PH",
+      "price_usd": 139900,
+      "address": "Santa Fe 4404, Chauvín",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Reyes Estudio Inmobiliario",
+      "agency_name": "Reyes Estudio Inmobiliario",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475770_7172295_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/img_475770_7172295_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475770_8326422_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475770_9590078_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250253/medium/img_475770_186295_3.jpg"
+      ],
+      "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
       "url": "https://www.ceronepropiedades.com/casa---chalet-venta-mar-del-plata_467304_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -4393,29 +4199,6 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
-      "url": "https://www.inmobiliariacaiani.com.ar/casa---chalet-venta-pompeya_471244_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Pompeya",
-      "property_type": "Chalet",
-      "price_usd": 140000,
-      "address": "Chacabuco 4099, Pompeya",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 140,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Caiani",
-      "agency_name": "Inmobiliaria Caiani",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-caiani-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_471244_1623136_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/img_471244_1623136_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_471244_3770073_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_471244_8787985_3.jpeg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250296/medium/img_471244_6057035_3.jpeg"
-      ],
-      "first_seen_at": "2026-12-16T03:27:27.391527+00:00"
-    },
-    {
       "url": "https://www.inmobiliariacastillo.com.ar/casa---chalet-venta-chauvin_472966_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Chauvín",
       "property_type": "Chalet",
@@ -4458,29 +4241,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
-    },
-    {
-      "url": "https://www.santosinmuebles.com/p/7324416-Casa-en-Venta-en-Parque-Luro-Chaco-0",
-      "title": "Santos Inmuebles - Casa en Venta en Parque Luro - Chaco 0",
-      "property_type": "Casa",
-      "price_usd": 140000,
-      "address": "Chaco 0",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 200,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Santos Propiedades",
-      "agency_name": "Santos Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/107631166_og.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_15198838254615925884939550349876487538592501935078667523860928678438949422251.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_95206995361657837006788178473489035434823644333746305817577333272732847646304.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_103800178749763161917337633045270497727079350090654840592008328314568956358558.jpg",
-        "https://static.tokkobroker.com/pictures/7324416_29581128597062757815857931862305675021059760587609365488309912184050050334372.jpg"
-      ],
-      "first_seen_at": "2026-12-16T21:26:13.931425+00:00"
     }
   ]
 }
