@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-17T14:34:42.613055+00:00",
+  "updated_at": "2026-12-17T15:27:36.498996+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 329,
-    "property_pages_checked": 4593,
+    "agencies_responded": 330,
+    "property_pages_checked": 4607,
     "matches_found": 189
   },
   "agencies": [
@@ -2006,7 +2006,7 @@
       "website": "https://latinipropiedades.com.ar/",
       "platform": "wordpress",
       "status": "ok",
-      "checked": 1,
+      "checked": 3,
       "matches": 0
     },
     {
@@ -2061,8 +2061,8 @@
       "name": "Liliana Armanelli Propiedades",
       "website": "https://lilianaarmanellipropiedades.com/",
       "platform": "sitemap",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2230,7 +2230,7 @@
       "website": "https://marsalapropiedades.net/",
       "platform": "nextjs",
       "status": "ok",
-      "checked": 5,
+      "checked": 6,
       "matches": 0
     },
     {
@@ -2718,7 +2718,7 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 18,
+      "checked": 10,
       "matches": 0
     },
     {
@@ -2790,7 +2790,7 @@
       "website": "https://www.quinipropiedades.com.ar/quienes-somos.html",
       "platform": "generic",
       "status": "ok",
-      "checked": 6,
+      "checked": 7,
       "matches": 0
     },
     {
