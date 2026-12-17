@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:29:56.893701+00:00",
+  "updated_at": "2026-12-17T06:31:38.058577+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 329,
-    "property_pages_checked": 4581,
-    "matches_found": 195
+    "agencies_responded": 299,
+    "property_pages_checked": 4304,
+    "matches_found": 194
   },
   "properties": [
     {
@@ -3322,25 +3322,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250272/medium/477258_9181076.jpg"
       ],
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
-    },
-    {
-      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
-      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "property_type": "Duplex",
-      "price_usd": 125000,
-      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "TP Tornato",
-      "agency_name": "TP Tornato",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
-      "photos": [
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2025/01/rumenco-joven-4-450x510.jpg"
-      ],
-      "first_seen_at": "2026-12-16T21:26:13.931425+00:00"
     },
     {
       "url": "https://www.homes-land.com.ar/casa---chalet-venta-mar-del-plata_466593_propiedad-inmobiliaria.html",
