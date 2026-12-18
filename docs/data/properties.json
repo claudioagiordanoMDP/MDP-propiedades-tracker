@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:31:00.575648+00:00",
+  "updated_at": "2026-12-18T20:22:03.543656+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,8 +41,8 @@
     "agencies_with_website": 427,
     "agencies_scanned": 427,
     "agencies_responded": 326,
-    "property_pages_checked": 4590,
-    "matches_found": 190
+    "property_pages_checked": 4599,
+    "matches_found": 189
   },
   "properties": [
     {
@@ -4093,29 +4093,6 @@
       "first_seen_at": "2026-12-16T18:23:04.350877+00:00"
     },
     {
-      "url": "https://www.quintieroprop.com.ar/casa---chalet-venta-punta-mogotes_376955_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Punta Mogotes",
-      "property_type": "Chalet",
-      "price_usd": 138000,
-      "address": "Monseñor D Andrea 3102, Punta Mogotes",
-      "bedrooms": 3,
-      "garages": 2,
-      "built_area_m2": 156,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Quintiero Propiedades",
-      "agency_name": "Quintiero Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/quintiero-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/376955_2020684_ricard.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/376955_2020684_ricard.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/376955_7222325_ricard.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/376955_6208569_ricard.JPG",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/376955_2609329_Ricarde.JPG"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
       "url": "https://www.dangeloygimenez.com.ar/casa---chalet-venta-constitucion_456812_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Constitución",
       "property_type": "Chalet",
@@ -4160,29 +4137,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476085_4863377_3.jpg"
       ],
       "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
-    },
-    {
-      "url": "https://www.fulquetpropiedades.com.ar/casa---chalet-venta-pinos-de-anchorena_469067_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Pinos de Anchorena",
-      "property_type": "Chalet",
-      "price_usd": 139000,
-      "address": "Chaco 3191, Pinos de Anchorena",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 200,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Fulquet Propiedades",
-      "agency_name": "Fulquet Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_8137660_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/img_469067_8137660_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_7420440_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_6122494_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_3582002_3.jpg"
-      ],
-      "first_seen_at": "2026-12-18T07:49:31.176354+00:00"
     },
     {
       "url": "https://www.homes-land.com.ar/ph-venta-san-carlos_475560_propiedad-inmobiliaria.html",
@@ -4344,6 +4298,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250374/medium/img_472966_3929687_3.jpg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
+    },
+    {
+      "url": "https://www.quintieroprop.com.ar/duplex-venta-punta-mogotes_477592_propiedad-inmobiliaria.html",
+      "title": "Dúplex en Venta en Punta Mogotes",
+      "property_type": "Duplex",
+      "price_usd": 140000,
+      "address": "Crocce 3045, Punta Mogotes",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 120,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Quintiero Propiedades",
+      "agency_name": "Quintiero Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/quintiero-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_477592_7183668_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/img_477592_7183668_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_477592_6120653_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_477592_2499863_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250051/medium/img_477592_102127_3.jpg"
+      ],
+      "first_seen_at": "2026-12-18T20:22:03.543656+00:00"
     },
     {
       "url": "https://www.roinichpropiedades.com/inmueble-en-block-venta-mar-del-plata_431516_propiedad-inmobiliaria.html",
