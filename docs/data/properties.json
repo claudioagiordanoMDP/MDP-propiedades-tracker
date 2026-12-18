@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:25:00.915192+00:00",
+  "updated_at": "2026-12-18T13:40:22.250917+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,8 +40,8 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 327,
-    "property_pages_checked": 4594,
+    "agencies_responded": 299,
+    "property_pages_checked": 4309,
     "matches_found": 189
   },
   "properties": [
@@ -3250,25 +3250,6 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
-      "url": "https://tornatopropiedades.com.ar/buscar-propiedades/",
-      "title": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "property_type": "Duplex",
-      "price_usd": 125000,
-      "address": "Buscar Propiedades - Tornato Propiedades - Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "TP Tornato",
-      "agency_name": "TP Tornato",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
-      "photos": [
-        "https://tornatopropiedades.com.ar/wp-content/uploads/2021/04/IMG_9991.jpg"
-      ],
-      "first_seen_at": "2026-12-18T08:35:21.155413+00:00"
-    },
-    {
       "url": "https://www.homes-land.com.ar/casa---chalet-venta-mar-del-plata_466593_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -4294,6 +4275,29 @@
         "https://static.tokkobroker.com/pictures/6965934_98484655000529532329842811345996699968956926498325906967129530296227236783466.jpg"
       ],
       "first_seen_at": "2026-12-18T11:24:31.621033+00:00"
+    },
+    {
+      "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
+      "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Falkner al 6700",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 137,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_name": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/goncebate-loscalzo-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779_og.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_97572032917286767643555950884780811852222141462251307107944499902290708565695.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_59562620172908904741853664349784098973055634922297512402325600089207271648418.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_38526602220138885804776003484374561055401149198470456671150569624765591312827.jpg"
+      ],
+      "first_seen_at": "2026-12-18T13:40:22.250917+00:00"
     },
     {
       "url": "https://www.inmobiliariacastillo.com.ar/casa---chalet-venta-chauvin_472966_propiedad-inmobiliaria.html",
