@@ -46,7 +46,7 @@
     <section class="stats-grid" aria-label="Resumen de recolección">
       <div class="stat-card">
         <div class="stat-value" id="stat-matches">—</div>
-        <div class="stat-label">Propiedades encontradas</div>
+        <div class="stat-label">Propiedades nuevas</div>
       </div>
       <div class="stat-card">
         <div class="stat-value" id="stat-agencies">—</div>
@@ -61,6 +61,18 @@
         <div class="stat-label">Precio promedio (USD)</div>
       </div>
     </section>
+
+    <nav class="tabs-bar" role="tablist" aria-label="Estado de propiedades">
+      <button id="tab-new" class="tab-btn active" type="button" role="tab" aria-selected="true">
+        Nuevas <span id="count-new" class="tab-badge">0</span>
+      </button>
+      <button id="tab-seen" class="tab-btn" type="button" role="tab" aria-selected="false">
+        Vistas <span id="count-seen" class="tab-badge">0</span>
+      </button>
+      <button id="tab-all" class="tab-btn" type="button" role="tab" aria-selected="false">
+        Todas <span id="count-all" class="tab-badge">0</span>
+      </button>
+    </nav>
 
     <section class="toolbar" aria-label="Filtros rápidos">
       <input
@@ -78,9 +90,9 @@
         <option value="Triplex">Tríplex</option>
       </select>
       <select id="seen-filter" aria-label="Filtrar por estado de visualización">
-        <option value="all">Todos los enlaces</option>
         <option value="unseen">Solo sin ver</option>
         <option value="seen">Solo ya vistos</option>
+        <option value="all">Todos los enlaces</option>
       </select>
       <select id="sort-select" aria-label="Ordenar resultados">
         <option value="price-asc">Menor precio primero</option>
@@ -125,7 +137,6 @@
     </section>
   </main>
 
-  <!-- Modal Lightbox de fotos -->
   <div id="photo-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Galería de fotos">
     <div class="modal-content photo-modal-content">
       <button id="photo-modal-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
@@ -139,7 +150,6 @@
     </div>
   </div>
 
-  <!-- Modal de Cobertura de Inmobiliarias -->
   <div id="coverage-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Cobertura de inmobiliarias">
     <div class="modal-content coverage-modal-content">
       <button id="coverage-modal-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
@@ -162,7 +172,6 @@
     </div>
   </div>
 
-  <!-- Modal para agregar inmobiliaria manualmente -->
   <div id="add-agency-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Agregar inmobiliaria manualmente">
     <div class="modal-content add-agency-content">
       <button id="add-agency-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
