@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:18:10.803696+00:00",
+  "updated_at": "2026-12-18T23:15:53.083070+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 262,
-    "property_pages_checked": 3730,
-    "matches_found": 186
+    "agencies_responded": 308,
+    "property_pages_checked": 4274,
+    "matches_found": 188
   },
   "properties": [
     {
@@ -343,6 +343,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_458253_1324018_4.jpg"
       ],
       "first_seen_at": "2026-12-18T22:18:10.803696+00:00"
+    },
+    {
+      "url": "https://soriapropiedades.com.ar/duplex-venta-los-pinares-mar-del-plata/10518403",
+      "title": "VENTA DE DUPLEX 3 AMBIENTES, ¡¡APTO CRÉDITO!! GORRITI 108.",
+      "property_type": "Duplex",
+      "price_usd": 82000,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 90,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "SORIA PROPIEDADES",
+      "agency_name": "SORIA PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
+      "photos": [
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX3ZlbnRhX2RlX2R1cGxleF8zX2FtYmllbnRlc19hcF8xNzkzMDQwNjA1LTIzM184NDk3LmpwZWciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6NTU1LCJoZWlnaHQiOjQxNiwiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
+        "https://images.wasi.co/inmuebles/b_venta_de_duplex_3_ambientes_ap_1793040605-233_8497.jpeg",
+        "https://images.wasi.co/empresas/b20251218022953.png",
+        "https://soriapropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20260213015332275568.png"
+      ],
+      "first_seen_at": "2026-12-18T23:15:53.083070+00:00"
     },
     {
       "url": "https://www.costeyfreuler.com/casa---chalet-venta-mar-del-plata_419799_propiedad-inmobiliaria.html",
@@ -2449,6 +2472,29 @@
       "first_seen_at": "2026-12-18T22:18:10.803696+00:00"
     },
     {
+      "url": "http://www.loriniabraham.com/p/14796572-PH-en-Venta-en-Don-Bosco-Moreno-al-4500",
+      "title": "Lorini Abraham Propiedades - PH en Venta en Don Bosco - Moreno al 4500",
+      "property_type": "PH",
+      "price_usd": 110000,
+      "address": "Moreno al 4500",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 85,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Lorini Abraham Propiedades",
+      "agency_name": "Lorini Abraham Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lorini-abraham-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/254044692_og.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_109520605445491889636466592911084540033897775393881290329287644670313914998446.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_54971650199193869993933163546505058476421505335769235685243353905909325046158.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_32287844288774517909489449431160544615334729878424129411130703049482537490527.jpg",
+        "https://static.tokkobroker.com/pictures/14796572_31212920982332469534359836656915785539797583597787977426317462719050220696534.jpg"
+      ],
+      "first_seen_at": "2026-12-18T23:15:53.083070+00:00"
+    },
+    {
       "url": "https://www.moghames.com.ar/casa---chalet-venta-la-gloria-de-la-peregrina_406590_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en La Gloria de la Peregrina",
       "property_type": "Chalet",
@@ -2886,6 +2932,29 @@
       "first_seen_at": "2026-12-13T20:26:20.232802+00:00"
     },
     {
+      "url": "https://www.lams-propiedades.com/p/14565817-Casa-en-Venta-en-El-Gaucho-Olazar-al-800",
+      "title": "Lams Propiedades - Casa en Venta en El Gaucho - Olazar al 800",
+      "property_type": "Casa",
+      "price_usd": 120000,
+      "address": "Olazar al 800",
+      "bedrooms": 6,
+      "garages": 1,
+      "built_area_m2": 196,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "LAMS PROPIEDADES",
+      "agency_name": "LAMS PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/lams-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14565817_102510733099951832020435602626165643353654629918624493292795427776400017097082_og.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_102510733099951832020435602626165643353654629918624493292795427776400017097082.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_45606641424905091147567180250401397395230779156622846259315349687682558174589.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_110809547400227122645189858194955977754605421294086054969047400773627592750105.jpg",
+        "https://static.tokkobroker.com/pictures/14565817_70879058353928779214791718578620583974809328834040636202894352469011770285946.jpg"
+      ],
+      "first_seen_at": "2026-12-18T23:15:53.083070+00:00"
+    },
+    {
       "url": "https://www.myfpropiedades.com/casa---chalet-venta-mar-del-plata_319849_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -3022,25 +3091,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463967_2080105_4.jpg"
       ],
       "first_seen_at": "2026-12-17T21:24:46.950514+00:00"
-    },
-    {
-      "url": "https://soriapropiedades.com.ar/s/ventas",
-      "title": "Soria  Propiedades",
-      "property_type": "Duplex",
-      "price_usd": 124900,
-      "address": "Argentina",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "SORIA PROPIEDADES",
-      "agency_name": "SORIA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
-      "photos": [
-        "https://images.wasi.co/empresas/b20251218022953.png"
-      ],
-      "first_seen_at": "2026-12-18T22:18:10.803696+00:00"
     },
     {
       "url": "https://www.acamporayasoc.com/casa---chalet-venta-caisamar_450282_propiedad-inmobiliaria.html",
