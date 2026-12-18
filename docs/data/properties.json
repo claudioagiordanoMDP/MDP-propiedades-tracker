@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:23:25.368160+00:00",
+  "updated_at": "2026-12-18T19:31:00.575648+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 298,
-    "property_pages_checked": 4300,
-    "matches_found": 189
+    "agencies_responded": 326,
+    "property_pages_checked": 4590,
+    "matches_found": 190
   },
   "properties": [
     {
@@ -3065,6 +3065,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250097/medium/img_461621_8353603_3.jpg"
       ],
       "first_seen_at": "2026-12-17T08:36:44.226654+00:00"
+    },
+    {
+      "url": "http://www.barrerapropiedades.com/p/7847558-Casa-en-Venta-en-Punta-Mogotes-Crocce-al-2400",
+      "title": "Barrera Propiedades - Casa en Venta en Punta Mogotes - Crocce al 2400",
+      "property_type": "Casa",
+      "price_usd": 125000,
+      "address": "Barrera Propiedades - Casa en Venta en Punta Mogotes - Crocce al 2400",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 100,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Barrera Inmobiliaria",
+      "agency_name": "Barrera Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barrera-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/118990651_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/11060_Barrera%20Propiedades/web_web_web.jpg",
+        "https://static.tokkobroker.com/pictures/7847558_81014924292840550332925787483641778140767711906756344339174803743714487977093.jpg",
+        "https://static.tokkobroker.com/pictures/7847558_19294049563499584933472685202855478538941258150016930810299126053845869851467.jpg",
+        "https://static.tokkobroker.com/pictures/7847558_9775099807687105334158487179356568669980852098170965379072428219381555644816.jpg"
+      ],
+      "first_seen_at": "2026-12-18T19:31:00.575648+00:00"
     },
     {
       "url": "https://www.bartolinipropiedades.com/casa---chalet-venta-la-perla_472871_propiedad-inmobiliaria.html",
