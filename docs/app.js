@@ -1,13 +1,13 @@
 const DATA_URL = "./data/properties.json";
 const STATUS_URL = "./data/status.json";
-const AUTO_RELOAD_MS = 5 * 60 * 1000; // Refresca la vista cada 5 min para tomar nuevas corridas horarias
+const SERVER_SEEN_URL = "./data/seen_properties.json";
+const AUTO_RELOAD_MS = 5 * 60 * 1000;
 const SEEN_STORAGE_KEY = "mdp_seen_property_urls_v1";
 const SEEN_COOKIE_NAME = "mdp_seen_hashes_v1";
 const FILTER_STORAGE_KEY = "mdp_ui_filters_v1";
 const IDB_NAME = "mdp_propiedades_db";
 const IDB_STORE = "kv";
 
-// Espejo en cliente de los barrios excluidos (actúa de inmediato incluso antes de la próxima corrida)
 const EXCLUDED_NEIGHBORHOODS_CLIENT_RX =
   /\b(?:playa\s+serena|chapadmalal|san\s+patricio|san\s+jacinto|sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?|(?:los\s+)?acantilados|(?:el\s+)?sosiego|mar\s+de\s+cobo|alfar|bosques?\s+(?:de\s+)?peralta\s+ramos|camet)\b/i;
 
@@ -72,15 +72,26 @@ let allProperties = [];
 let modalPhotos = [];
 let modalPhotoIndex = 0;
 
+function safeDecode(val) {
+  try {
+    return decodeURIComponent(val);
+  } catch {
+    return val;
+  }
+}
+
 function normalizeSeenKey(url) {
   if (!url) return "";
   try {
-    const u = new URL(url.trim());
+    const raw = String(url).trim();
+    const withProto = /^https?:\/\//i.test(raw) ? raw : `https://${raw}`;
+    const u = new URL(withProto);
     const host = u.hostname.toLowerCase().replace(/^www\./, "");
-    const path = u.pathname.replace(/\/+$/, "").toLowerCase();
-    return `${host}${path}${u.search}`.trim();
+    const path = safeDecode(u.pathname).replace(/\/+$/, "").toLowerCase();
+    const search = safeDecode(u.search).toLowerCase();
+    return `${host}${path}${search}`.trim();
   } catch {
-    return String(url)
+    return safeDecode(String(url))
       .trim()
       .toLowerCase()
       .replace(/^https?:\/\//, "")
@@ -113,12 +124,11 @@ function readSeenCookie() {
 
 function writeSeenCookie(hashesSet) {
   try {
-    // Mantener la cookie compacta (<3.5 KB, ~400 propiedades) con expiración de 1 año
     const arr = [...hashesSet].slice(-400);
     const val = encodeURIComponent(arr.join(","));
     document.cookie = `${SEEN_COOKIE_NAME}=${val}; max-age=31536000; path=/; SameSite=Lax`;
   } catch {
-    // Ignorar si cookies están deshabilitadas
+    // Ignorar
   }
 }
 
@@ -138,12 +148,35 @@ function loadSeenState() {
       });
     }
   } catch {
-    // Continuar con respaldo de cookie
+    // Continuar con cookie
   }
   return { keys, hashes };
 }
 
 let seenState = loadSeenState();
+
+async function mergeServerSeenKeys() {
+  try {
+    const resp = await fetch(`${SERVER_SEEN_URL}?t=${Date.now()}`, { cache: "no-store" });
+    if (!resp.ok) return;
+    const data = await resp.json();
+    const list = Array.isArray(data) ? data : data.seen_keys;
+    if (!Array.isArray(list)) return;
+
+    let added = false;
+    list.forEach((item) => {
+      const norm = normalizeSeenKey(item);
+      if (norm && !seenState.keys.has(norm)) {
+        seenState.keys.add(norm);
+        seenState.hashes.add(hashKey(norm));
+        added = true;
+      }
+    });
+    if (added) saveSeenState();
+  } catch {
+    // Ignorar si aún no existe
+  }
+}
 
 function isPropertySeen(url) {
   const norm = normalizeSeenKey(url);
@@ -156,7 +189,7 @@ function saveSeenState() {
   try {
     localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify(keysArr));
   } catch {
-    // Ignorar si localStorage no está disponible
+    // Ignorar
   }
   writeSeenCookie(seenState.hashes);
   idbSetSeen(keysArr);
@@ -193,7 +226,7 @@ function saveUiFilters() {
     localStorage.setItem(
       FILTER_STORAGE_KEY,
       JSON.stringify({
-        seen: els.seenFilter ? els.seenFilter.value : "all",
+        seen: els.seenFilter ? els.seenFilter.value : "unseen",
         type: els.typeFilter ? els.typeFilter.value : "",
         sort: els.sortSelect ? els.sortSelect.value : "price-asc",
       })
@@ -204,11 +237,11 @@ function saveUiFilters() {
 }
 
 function restoreUiFilters() {
+  if (els.seenFilter) els.seenFilter.value = "unseen";
   try {
     const raw = localStorage.getItem(FILTER_STORAGE_KEY);
     if (!raw) return;
     const saved = JSON.parse(raw);
-    if (saved.seen && els.seenFilter) els.seenFilter.value = saved.seen;
     if (saved.type && els.typeFilter) els.typeFilter.value = saved.type;
     if (saved.sort && els.sortSelect) els.sortSelect.value = saved.sort;
   } catch {
@@ -226,6 +259,12 @@ const els = {
   typeFilter: document.getElementById("type-filter"),
   seenFilter: document.getElementById("seen-filter"),
   sortSelect: document.getElementById("sort-select"),
+  tabNew: document.getElementById("tab-new"),
+  tabSeen: document.getElementById("tab-seen"),
+  tabAll: document.getElementById("tab-all"),
+  countNew: document.getElementById("count-new"),
+  countSeen: document.getElementById("count-seen"),
+  countAll: document.getElementById("count-all"),
   tbody: document.getElementById("properties-tbody"),
   btnRefresh: document.getElementById("btn-refresh"),
   btnCoverage: document.getElementById("btn-coverage"),
@@ -252,6 +291,23 @@ const els = {
   coverageTbody: document.getElementById("coverage-tbody"),
 };
 
+function syncTabsWithSeenFilter() {
+  const mode = els.seenFilter ? els.seenFilter.value : "unseen";
+  const map = { unseen: els.tabNew, seen: els.tabSeen, all: els.tabAll };
+  [els.tabNew, els.tabSeen, els.tabAll].filter(Boolean).forEach((btn) => {
+    const active = btn === map[mode];
+    btn.classList.toggle("active", active);
+    btn.setAttribute("aria-selected", String(active));
+  });
+}
+
+function setSeenMode(mode) {
+  if (els.seenFilter) els.seenFilter.value = mode;
+  syncTabsWithSeenFilter();
+  saveUiFilters();
+  renderTable();
+}
+
 function formatUSD(amount) {
   if (!amount && amount !== 0) return "Consultar";
   return "USD " + Number(amount).toLocaleString("es-AR");
@@ -261,14 +317,16 @@ function formatArgentinaDate(isoStr) {
   if (!isoStr) return "Sin datos";
   try {
     const dt = new Date(isoStr);
-    return new Intl.DateTimeFormat("es-AR", {
-      timeZone: "America/Argentina/Buenos_Aires",
-      day: "2-digit",
-      month: "2-digit",
-      year: "numeric",
-      hour: "2-digit",
-      minute: "2-digit",
-    }).format(dt) + " hs";
+    return (
+      new Intl.DateTimeFormat("es-AR", {
+        timeZone: "America/Argentina/Buenos_Aires",
+        day: "2-digit",
+        month: "2-digit",
+        year: "numeric",
+        hour: "2-digit",
+        minute: "2-digit",
+      }).format(dt) + " hs"
+    );
   } catch {
     return isoStr;
   }
@@ -299,49 +357,59 @@ function renderModalPhoto() {
 }
 
 function updateSeenFilterCounts() {
-  if (!els.seenFilter) return;
   const total = allProperties.length;
   const seenCount = allProperties.filter((p) => isPropertySeen(p.url)).length;
   const unseenCount = total - seenCount;
+
+  if (els.countNew) els.countNew.textContent = unseenCount;
+  if (els.countSeen) els.countSeen.textContent = seenCount;
+  if (els.countAll) els.countAll.textContent = total;
+
+  if (!els.seenFilter) return;
   const optAll = els.seenFilter.querySelector('option[value="all"]');
   const optUnseen = els.seenFilter.querySelector('option[value="unseen"]');
   const optSeen = els.seenFilter.querySelector('option[value="seen"]');
   if (optAll) optAll.textContent = `Todos los enlaces (${total})`;
   if (optUnseen) optUnseen.textContent = `Solo sin ver (${unseenCount})`;
   if (optSeen) optSeen.textContent = `Solo ya vistos (${seenCount})`;
+  syncTabsWithSeenFilter();
 }
 
 function renderTable() {
   updateSeenFilterCounts();
   const q = els.searchInput.value.trim().toLowerCase();
   const typeVal = els.typeFilter.value;
-  const seenVal = els.seenFilter ? els.seenFilter.value : "all";
+  const seenVal = els.seenFilter ? els.seenFilter.value : "unseen";
   const sortVal = els.sortSelect.value;
 
-  let filtered = allProperties.filter((p) => {
-    if (typeVal && p.property_type !== typeVal) return false;
-    const isSeen = isPropertySeen(p.url);
-    if (seenVal === "unseen" && isSeen) return false;
-    if (seenVal === "seen" && !isSeen) return false;
-    if (q) {
-      const hay = `${p.address || ""} ${p.title || ""} ${p.seller || ""} ${p.agency_name || ""} ${p.property_type || ""}`.toLowerCase();
-      if (!hay.includes(q)) return false;
-    }
-    return true;
-  });
-
-  filtered.sort((a, b) => {
-    if (sortVal === "price-desc") return (b.price_usd || 0) - (a.price_usd || 0);
-    if (sortVal === "area-desc") return (b.built_area_m2 || 0) - (a.built_area_m2 || 0);
-    if (sortVal === "agency-asc") return (a.seller || "").localeCompare(b.seller || "", "es");
-    return (a.price_usd || 0) - (b.price_usd || 0);
-  });
+  const filtered = allProperties
+    .filter((p) => {
+      if (typeVal && p.property_type !== typeVal) return false;
+      const isSeen = isPropertySeen(p.url);
+      if (seenVal === "unseen" && isSeen) return false;
+      if (seenVal === "seen" && !isSeen) return false;
+      if (q) {
+        const hay = `${p.address || ""} ${p.title || ""} ${p.seller || ""} ${p.agency_name || ""} ${p.property_type || ""}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    })
+    .sort((a, b) => {
+      if (sortVal === "price-desc") return (b.price_usd || 0) - (a.price_usd || 0);
+      if (sortVal === "area-desc") return (b.built_area_m2 || 0) - (a.built_area_m2 || 0);
+      if (sortVal === "agency-asc") return (a.seller || "").localeCompare(b.seller || "", "es");
+      return (a.price_usd || 0) - (b.price_usd || 0);
+    });
 
   if (!filtered.length) {
     els.tbody.innerHTML = `
       <tr>
         <td colspan="5" class="empty-state">
-          No hay propiedades que coincidan con el filtro actual.
+          ${
+            seenVal === "unseen"
+              ? "No hay propiedades nuevas sin ver por ahora. Revisá la pestaña Vistas."
+              : "No hay propiedades que coincidan con el filtro actual."
+          }
         </td>
       </tr>
     `;
@@ -360,7 +428,6 @@ function renderTable() {
 
       const showTitleSub =
         p.title && p.address && p.title.toLowerCase() !== p.address.toLowerCase();
-
       const isSeen = isPropertySeen(p.url);
       const fichaLink = p.agency_ficha_url
         ? `<a class="seller-link" href="${escapeHtml(p.agency_ficha_url)}" target="_blank" rel="noopener noreferrer">Ficha en directorio ↗</a>`
@@ -403,7 +470,6 @@ function renderTable() {
     })
     .join("");
 
-  // Vincular botones de fotos
   els.tbody.querySelectorAll(".photo-thumb-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       const item = filtered[Number(btn.dataset.idx)];
@@ -411,7 +477,6 @@ function renderTable() {
     });
   });
 
-  // Marcar automáticamente como visto al abrir el enlace (clic izquierdo, rueda o menú contextual)
   els.tbody.querySelectorAll(".property-ext-link").forEach((link) => {
     const handler = () => markAsSeen(link.dataset.url);
     link.addEventListener("click", handler);
@@ -419,14 +484,12 @@ function renderTable() {
     link.addEventListener("contextmenu", handler);
   });
 
-  // Botón manual para alternar visto / no visto
   els.tbody.querySelectorAll(".btn-seen-toggle").forEach((btn) => {
     btn.addEventListener("click", () => toggleSeen(btn.dataset.url));
   });
 }
 
 async function loadProperties() {
-  // Re-sincronizar vistos desde localStorage + cookie + IndexedDB
   seenState = loadSeenState();
   const idbKeys = await idbGetSeen();
   if (idbKeys.length) {
@@ -441,6 +504,9 @@ async function loadProperties() {
     });
     if (merged) saveSeenState();
   }
+
+  await mergeServerSeenKeys();
+
   try {
     const resp = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
@@ -451,7 +517,8 @@ async function loadProperties() {
     els.lastUpdated.textContent = formatArgentinaDate(data.updated_at);
 
     const st = data.stats || {};
-    els.statMatches.textContent = allProperties.length.toLocaleString("es-AR");
+    const unseenTotal = allProperties.filter((p) => !isPropertySeen(p.url)).length;
+    els.statMatches.textContent = unseenTotal.toLocaleString("es-AR");
     els.statAgencies.textContent = `${st.agencies_responded ?? 0} / ${st.agencies_scanned ?? 0}`;
     els.statPages.textContent = (st.property_pages_checked ?? 0).toLocaleString("es-AR");
 
@@ -514,8 +581,7 @@ function updateAgencySnippet() {
   const name = (els.newAgencyName?.value || "").trim() || "Nombre Inmobiliaria";
   let url = (els.newAgencyUrl?.value || "").trim() || "https://www.ejemplo.com.ar/";
   if (url && !/^https?:\/\//i.test(url)) url = "https://" + url;
-  const entry = { name, website: url };
-  els.newAgencySnippet.value = `  ,${JSON.stringify(entry)}`;
+  els.newAgencySnippet.value = `  ,${JSON.stringify({ name, website: url })}`;
 }
 
 els.searchInput.addEventListener("input", renderTable);
@@ -525,10 +591,14 @@ els.typeFilter.addEventListener("change", () => {
 });
 if (els.seenFilter) {
   els.seenFilter.addEventListener("change", () => {
+    syncTabsWithSeenFilter();
     saveUiFilters();
     renderTable();
   });
 }
+if (els.tabNew) els.tabNew.addEventListener("click", () => setSeenMode("unseen"));
+if (els.tabSeen) els.tabSeen.addEventListener("click", () => setSeenMode("seen"));
+if (els.tabAll) els.tabAll.addEventListener("click", () => setSeenMode("all"));
 els.sortSelect.addEventListener("change", () => {
   saveUiFilters();
   renderTable();
