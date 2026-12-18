@@ -1,12 +1,12 @@
 const DATA_URL = "./data/properties.json";
 const STATUS_URL = "./data/status.json";
-const SERVER_SEEN_URL = "./data/seen_properties.json";
+const GH_OWNER = "claudioagiordanoMDP";
+const GH_REPO = "MDP-propiedades-tracker";
+const GH_BRANCH = "main";
+const GH_SEEN_PATH = "docs/data/seen_properties.json";
+const GH_API_URL = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/${GH_SEEN_PATH}`;
+const GH_TOKEN_STORAGE_KEY = "mdp_gh_pat_v1";
 const AUTO_RELOAD_MS = 5 * 60 * 1000;
-const SEEN_STORAGE_KEY = "mdp_seen_property_urls_v1";
-const SEEN_COOKIE_NAME = "mdp_seen_hashes_v1";
-const FILTER_STORAGE_KEY = "mdp_ui_filters_v1";
-const IDB_NAME = "mdp_propiedades_db";
-const IDB_STORE = "kv";
 
 const EXCLUDED_NEIGHBORHOODS_CLIENT_RX =
   /\b(?:playa\s+serena|chapadmalal|san\s+patricio|san\s+jacinto|sierras?\s+de\s+los\s+padres|la\s+florida|faro(?:\s+norte)?|(?:los\s+)?acantilados|(?:el\s+)?sosiego|mar\s+de\s+cobo|alfar|bosques?\s+(?:de\s+)?peralta\s+ramos|camet)\b/i;
@@ -24,53 +24,35 @@ function isExcludedPropertyClient(p) {
   return EXCLUDED_NEIGHBORHOODS_CLIENT_RX.test(blob);
 }
 
-function openSeenDB() {
-  return new Promise((resolve) => {
-    if (!window.indexedDB) return resolve(null);
-    try {
-      const req = indexedDB.open(IDB_NAME, 1);
-      req.onupgradeneeded = () => {
-        if (!req.result.objectStoreNames.contains(IDB_STORE)) {
-          req.result.createObjectStore(IDB_STORE);
-        }
-      };
-      req.onsuccess = () => resolve(req.result);
-      req.onerror = () => resolve(null);
-    } catch {
-      resolve(null);
-    }
-  });
-}
-
-async function idbGetSeen() {
-  const db = await openSeenDB();
-  if (!db) return [];
-  return new Promise((resolve) => {
-    try {
-      const tx = db.transaction(IDB_STORE, "readonly");
-      const req = tx.objectStore(IDB_STORE).get(SEEN_STORAGE_KEY);
-      req.onsuccess = () => resolve(Array.isArray(req.result) ? req.result : []);
-      req.onerror = () => resolve([]);
-    } catch {
-      resolve([]);
-    }
-  });
-}
-
-async function idbSetSeen(keysArr) {
-  const db = await openSeenDB();
-  if (!db) return;
-  try {
-    const tx = db.transaction(IDB_STORE, "readwrite");
-    tx.objectStore(IDB_STORE).put(keysArr, SEEN_STORAGE_KEY);
-  } catch {
-    // Ignorar
-  }
-}
-
 let allProperties = [];
 let modalPhotos = [];
 let modalPhotoIndex = 0;
+
+let seenKeys = new Set();
+let shortlistKeys = new Set();
+let currentFileSha = null;
+let saveQueue = Promise.resolve();
+
+function getGhToken() {
+  try {
+    return (localStorage.getItem(GH_TOKEN_STORAGE_KEY) || "").trim();
+  } catch {
+    return "";
+  }
+}
+
+function setGhToken(token) {
+  try {
+    if (token) {
+      localStorage.setItem(GH_TOKEN_STORAGE_KEY, token.trim());
+    } else {
+      localStorage.removeItem(GH_TOKEN_STORAGE_KEY);
+    }
+  } catch {
+    // Ignorar
+  }
+  updateGhAuthBadge();
+}
 
 function safeDecode(val) {
   try {
@@ -100,153 +82,177 @@ function normalizeSeenKey(url) {
   }
 }
 
-function hashKey(str) {
-  let h = 2166136261;
-  for (let i = 0; i < str.length; i++) {
-    h ^= str.charCodeAt(i);
-    h = Math.imul(h, 16777619);
-  }
-  return (h >>> 0).toString(36);
+function utf8ToBase64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
 }
 
-function readSeenCookie() {
-  try {
-    const match = document.cookie
-      .split("; ")
-      .find((row) => row.startsWith(SEEN_COOKIE_NAME + "="));
-    if (!match) return new Set();
-    const raw = decodeURIComponent(match.split("=").slice(1).join("="));
-    return new Set(raw ? raw.split(",").filter(Boolean) : []);
-  } catch {
-    return new Set();
-  }
+function base64ToUtf8(b64) {
+  const bin = atob(b64.replace(/\s+/g, ""));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
 }
 
-function writeSeenCookie(hashesSet) {
-  try {
-    const arr = [...hashesSet].slice(-400);
-    const val = encodeURIComponent(arr.join(","));
-    document.cookie = `${SEEN_COOKIE_NAME}=${val}; max-age=31536000; path=/; SameSite=Lax`;
-  } catch {
-    // Ignorar
-  }
+function setSyncStatus(msg, isError = false) {
+  if (!els.ghSyncStatus) return;
+  els.ghSyncStatus.textContent = msg;
+  els.ghSyncStatus.classList.toggle("error", isError);
 }
 
-function loadSeenState() {
-  const keys = new Set();
-  const hashes = readSeenCookie();
-  try {
-    const raw = localStorage.getItem(SEEN_STORAGE_KEY);
-    const arr = raw ? JSON.parse(raw) : [];
-    if (Array.isArray(arr)) {
-      arr.forEach((item) => {
-        const norm = normalizeSeenKey(item);
-        if (norm) {
-          keys.add(norm);
-          hashes.add(hashKey(norm));
+function updateGhAuthBadge() {
+  if (!els.btnGhAuth) return;
+  const hasToken = Boolean(getGhToken());
+  els.btnGhAuth.textContent = hasToken ? "🟢 GitHub conectado" : "🔑 Conectar GitHub";
+  els.btnGhAuth.classList.toggle("connected", hasToken);
+}
+
+async function fetchSeenFromGitHub() {
+  const token = getGhToken();
+  const headers = { Accept: "application/vnd.github+json" };
+  if (token) headers.Authorization = `Bearer ${token}`;
+
+  // Leemos directo desde la API de GitHub para evitar caché de GitHub Pages y obtener el SHA real
+  const resp = await fetch(`${GH_API_URL}?ref=${GH_BRANCH}&t=${Date.now()}`, {
+    headers,
+    cache: "no-store",
+  });
+
+  if (resp.status === 404) {
+    currentFileSha = null;
+    seenKeys = new Set();
+    shortlistKeys = new Set();
+    return;
+  }
+  if (!resp.ok) throw new Error(`GitHub API HTTP ${resp.status}`);
+
+  const meta = await resp.json();
+  currentFileSha = meta.sha || null;
+  const decoded = base64ToUtf8(meta.content || "");
+  const data = JSON.parse(decoded);
+
+  const list = Array.isArray(data) ? data : data.seen_keys;
+  const shortList = Array.isArray(data?.shortlist_keys) ? data.shortlist_keys : [];
+
+  seenKeys = new Set((list || []).map(normalizeSeenKey).filter(Boolean));
+  shortlistKeys = new Set(shortList.map(normalizeSeenKey).filter(Boolean));
+}
+
+function persistToGitHub() {
+  const token = getGhToken();
+  if (!token) {
+    setSyncStatus("Conectá tu token de GitHub para guardar cambios.", true);
+    if (els.ghAuthModal) els.ghAuthModal.classList.remove("hidden");
+    return Promise.resolve();
+  }
+
+  saveQueue = saveQueue
+    .then(async () => {
+      setSyncStatus("Guardando en GitHub...");
+      const payloadObj = {
+        exported_at: new Date().toISOString(),
+        seen_keys: [...seenKeys],
+        shortlist_keys: [...shortlistKeys],
+      };
+      const contentB64 = utf8ToBase64(JSON.stringify(payloadObj, null, 2) + "\n");
+
+      const putFile = async (sha) => {
+        const body = {
+          message: "chore: actualizar vistas y posibles opciones desde web",
+          content: contentB64,
+          branch: GH_BRANCH,
+        };
+        if (sha) body.sha = sha;
+
+        return fetch(GH_API_URL, {
+          method: "PUT",
+          headers: {
+            Accept: "application/vnd.github+json",
+            Authorization: `Bearer ${token}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(body),
+        });
+      };
+
+      let resp = await putFile(currentFileSha);
+
+      // Si otro proceso (ej. cron horario) cambió el archivo, refrescamos SHA y reintentamos
+      if (resp.status === 409 || resp.status === 422) {
+        const latestResp = await fetch(`${GH_API_URL}?ref=${GH_BRANCH}&t=${Date.now()}`, {
+          headers: {
+            Accept: "application/vnd.github+json",
+            Authorization: `Bearer ${token}`,
+          },
+          cache: "no-store",
+        });
+        if (latestResp.ok) {
+          const latestMeta = await latestResp.json();
+          currentFileSha = latestMeta.sha || null;
+          resp = await putFile(currentFileSha);
         }
-      });
-    }
-  } catch {
-    // Continuar con cookie
-  }
-  return { keys, hashes };
-}
-
-let seenState = loadSeenState();
-
-async function mergeServerSeenKeys() {
-  try {
-    const resp = await fetch(`${SERVER_SEEN_URL}?t=${Date.now()}`, { cache: "no-store" });
-    if (!resp.ok) return;
-    const data = await resp.json();
-    const list = Array.isArray(data) ? data : data.seen_keys;
-    if (!Array.isArray(list)) return;
-
-    let added = false;
-    list.forEach((item) => {
-      const norm = normalizeSeenKey(item);
-      if (norm && !seenState.keys.has(norm)) {
-        seenState.keys.add(norm);
-        seenState.hashes.add(hashKey(norm));
-        added = true;
       }
+
+      if (!resp.ok) {
+        const errData = await resp.json().catch(() => ({}));
+        throw new Error(errData.message || `HTTP ${resp.status}`);
+      }
+
+      const result = await resp.json();
+      currentFileSha = result?.content?.sha || currentFileSha;
+      setSyncStatus("✓ Guardado en GitHub");
+      setTimeout(() => setSyncStatus(""), 3000);
+    })
+    .catch((err) => {
+      setSyncStatus(`Error al guardar en GitHub: ${err.message}`, true);
     });
-    if (added) saveSeenState();
-  } catch {
-    // Ignorar si aún no existe
-  }
+
+  return saveQueue;
 }
 
 function isPropertySeen(url) {
   const norm = normalizeSeenKey(url);
-  if (!norm) return false;
-  return seenState.keys.has(norm) || seenState.hashes.has(hashKey(norm));
+  return norm ? seenKeys.has(norm) : false;
 }
 
-function saveSeenState() {
-  const keysArr = [...seenState.keys];
-  try {
-    localStorage.setItem(SEEN_STORAGE_KEY, JSON.stringify(keysArr));
-  } catch {
-    // Ignorar
-  }
-  writeSeenCookie(seenState.hashes);
-  idbSetSeen(keysArr);
+function isPropertyShortlisted(url) {
+  const norm = normalizeSeenKey(url);
+  return norm ? shortlistKeys.has(norm) : false;
 }
 
 function markAsSeen(url) {
   const norm = normalizeSeenKey(url);
-  if (!norm) return;
-  const h = hashKey(norm);
-  if (seenState.keys.has(norm) && seenState.hashes.has(h)) return;
-  seenState.keys.add(norm);
-  seenState.hashes.add(h);
-  saveSeenState();
+  if (!norm || seenKeys.has(norm)) return;
+  seenKeys.add(norm);
   renderTable();
+  persistToGitHub();
 }
 
 function toggleSeen(url) {
   const norm = normalizeSeenKey(url);
   if (!norm) return;
-  const h = hashKey(norm);
-  if (seenState.keys.has(norm) || seenState.hashes.has(h)) {
-    seenState.keys.delete(norm);
-    seenState.hashes.delete(h);
+  if (seenKeys.has(norm)) {
+    seenKeys.delete(norm);
   } else {
-    seenState.keys.add(norm);
-    seenState.hashes.add(h);
+    seenKeys.add(norm);
   }
-  saveSeenState();
   renderTable();
+  persistToGitHub();
 }
 
-function saveUiFilters() {
-  try {
-    localStorage.setItem(
-      FILTER_STORAGE_KEY,
-      JSON.stringify({
-        seen: els.seenFilter ? els.seenFilter.value : "unseen",
-        type: els.typeFilter ? els.typeFilter.value : "",
-        sort: els.sortSelect ? els.sortSelect.value : "price-asc",
-      })
-    );
-  } catch {
-    // Ignorar
+function toggleShortlist(url) {
+  const norm = normalizeSeenKey(url);
+  if (!norm) return;
+  if (shortlistKeys.has(norm)) {
+    shortlistKeys.delete(norm);
+  } else {
+    shortlistKeys.add(norm);
+    seenKeys.add(norm);
   }
-}
-
-function restoreUiFilters() {
-  if (els.seenFilter) els.seenFilter.value = "unseen";
-  try {
-    const raw = localStorage.getItem(FILTER_STORAGE_KEY);
-    if (!raw) return;
-    const saved = JSON.parse(raw);
-    if (saved.type && els.typeFilter) els.typeFilter.value = saved.type;
-    if (saved.sort && els.sortSelect) els.sortSelect.value = saved.sort;
-  } catch {
-    // Ignorar
-  }
+  renderTable();
+  persistToGitHub();
 }
 
 const els = {
@@ -261,17 +267,23 @@ const els = {
   sortSelect: document.getElementById("sort-select"),
   tabNew: document.getElementById("tab-new"),
   tabSeen: document.getElementById("tab-seen"),
+  tabShortlist: document.getElementById("tab-shortlist"),
   tabAll: document.getElementById("tab-all"),
   countNew: document.getElementById("count-new"),
   countSeen: document.getElementById("count-seen"),
+  countShortlist: document.getElementById("count-shortlist"),
   countAll: document.getElementById("count-all"),
+  ghSyncStatus: document.getElementById("gh-sync-status"),
   tbody: document.getElementById("properties-tbody"),
   btnRefresh: document.getElementById("btn-refresh"),
+  btnGhAuth: document.getElementById("btn-gh-auth"),
+  ghAuthModal: document.getElementById("gh-auth-modal"),
+  ghAuthClose: document.getElementById("gh-auth-close"),
+  ghTokenInput: document.getElementById("gh-token-input"),
+  btnGhSave: document.getElementById("btn-gh-save"),
+  btnGhClear: document.getElementById("btn-gh-clear"),
   btnCoverage: document.getElementById("btn-coverage"),
   btnAddAgency: document.getElementById("btn-add-agency"),
-  btnExportSeen: document.getElementById("btn-export-seen"),
-  btnImportSeen: document.getElementById("btn-import-seen"),
-  importSeenFile: document.getElementById("import-seen-file"),
   addAgencyModal: document.getElementById("add-agency-modal"),
   addAgencyClose: document.getElementById("add-agency-close"),
   newAgencyName: document.getElementById("new-agency-name"),
@@ -293,8 +305,13 @@ const els = {
 
 function syncTabsWithSeenFilter() {
   const mode = els.seenFilter ? els.seenFilter.value : "unseen";
-  const map = { unseen: els.tabNew, seen: els.tabSeen, all: els.tabAll };
-  [els.tabNew, els.tabSeen, els.tabAll].filter(Boolean).forEach((btn) => {
+  const map = {
+    unseen: els.tabNew,
+    seen: els.tabSeen,
+    shortlist: els.tabShortlist,
+    all: els.tabAll,
+  };
+  [els.tabNew, els.tabSeen, els.tabShortlist, els.tabAll].filter(Boolean).forEach((btn) => {
     const active = btn === map[mode];
     btn.classList.toggle("active", active);
     btn.setAttribute("aria-selected", String(active));
@@ -304,7 +321,6 @@ function syncTabsWithSeenFilter() {
 function setSeenMode(mode) {
   if (els.seenFilter) els.seenFilter.value = mode;
   syncTabsWithSeenFilter();
-  saveUiFilters();
   renderTable();
 }
 
@@ -360,18 +376,23 @@ function updateSeenFilterCounts() {
   const total = allProperties.length;
   const seenCount = allProperties.filter((p) => isPropertySeen(p.url)).length;
   const unseenCount = total - seenCount;
+  const shortlistCount = allProperties.filter((p) => isPropertyShortlisted(p.url)).length;
 
   if (els.countNew) els.countNew.textContent = unseenCount;
   if (els.countSeen) els.countSeen.textContent = seenCount;
+  if (els.countShortlist) els.countShortlist.textContent = shortlistCount;
   if (els.countAll) els.countAll.textContent = total;
+  if (els.statMatches) els.statMatches.textContent = unseenCount.toLocaleString("es-AR");
 
   if (!els.seenFilter) return;
   const optAll = els.seenFilter.querySelector('option[value="all"]');
   const optUnseen = els.seenFilter.querySelector('option[value="unseen"]');
   const optSeen = els.seenFilter.querySelector('option[value="seen"]');
+  const optShort = els.seenFilter.querySelector('option[value="shortlist"]');
   if (optAll) optAll.textContent = `Todos los enlaces (${total})`;
   if (optUnseen) optUnseen.textContent = `Solo sin ver (${unseenCount})`;
   if (optSeen) optSeen.textContent = `Solo ya vistos (${seenCount})`;
+  if (optShort) optShort.textContent = `Posibles opciones (${shortlistCount})`;
   syncTabsWithSeenFilter();
 }
 
@@ -386,8 +407,10 @@ function renderTable() {
     .filter((p) => {
       if (typeVal && p.property_type !== typeVal) return false;
       const isSeen = isPropertySeen(p.url);
+      const isShort = isPropertyShortlisted(p.url);
       if (seenVal === "unseen" && isSeen) return false;
       if (seenVal === "seen" && !isSeen) return false;
+      if (seenVal === "shortlist" && !isShort) return false;
       if (q) {
         const hay = `${p.address || ""} ${p.title || ""} ${p.seller || ""} ${p.agency_name || ""} ${p.property_type || ""}`.toLowerCase();
         if (!hay.includes(q)) return false;
@@ -402,15 +425,15 @@ function renderTable() {
     });
 
   if (!filtered.length) {
+    let emptyMsg = "No hay propiedades que coincidan con el filtro actual.";
+    if (seenVal === "unseen") {
+      emptyMsg = "No hay propiedades nuevas sin ver por ahora. Revisá la pestaña Vistas.";
+    } else if (seenVal === "shortlist") {
+      emptyMsg = "Todavía no marcaste ninguna propiedad como posible opción.";
+    }
     els.tbody.innerHTML = `
       <tr>
-        <td colspan="5" class="empty-state">
-          ${
-            seenVal === "unseen"
-              ? "No hay propiedades nuevas sin ver por ahora. Revisá la pestaña Vistas."
-              : "No hay propiedades que coincidan con el filtro actual."
-          }
-        </td>
+        <td colspan="5" class="empty-state">${emptyMsg}</td>
       </tr>
     `;
     return;
@@ -429,12 +452,13 @@ function renderTable() {
       const showTitleSub =
         p.title && p.address && p.title.toLowerCase() !== p.address.toLowerCase();
       const isSeen = isPropertySeen(p.url);
+      const isShort = isPropertyShortlisted(p.url);
       const fichaLink = p.agency_ficha_url
         ? `<a class="seller-link" href="${escapeHtml(p.agency_ficha_url)}" target="_blank" rel="noopener noreferrer">Ficha en directorio ↗</a>`
         : "";
 
       return `
-        <tr class="${isSeen ? "is-seen" : ""}">
+        <tr class="${isSeen ? "is-seen" : ""} ${isShort ? "is-shortlist" : ""}">
           <td class="col-photos">${photoCell}</td>
           <td class="col-address">
             <div class="address-main">${escapeHtml(p.address || p.title)}</div>
@@ -460,8 +484,11 @@ function renderTable() {
               <a class="btn-primary property-ext-link" href="${escapeHtml(p.url)}" data-url="${escapeHtml(p.url)}" target="_blank" rel="noopener noreferrer">
                 Ver propiedad ↗
               </a>
-              <button class="btn-seen-toggle ${isSeen ? "seen" : ""}" type="button" data-url="${escapeHtml(p.url)}" title="Marcar o desmarcar como visto">
+              <button class="btn-seen-toggle ${isSeen ? "seen" : ""}" type="button" data-url="${escapeHtml(p.url)}" title="Guardar estado visto en GitHub">
                 ${isSeen ? "✓ Visto" : "Marcar visto"}
+              </button>
+              <button class="btn-shortlist-toggle ${isShort ? "active" : ""}" type="button" data-url="${escapeHtml(p.url)}" title="Guardar como posible opción en GitHub">
+                ${isShort ? "★ Posible opción" : "☆ Posible opción"}
               </button>
             </div>
           </td>
@@ -487,25 +514,18 @@ function renderTable() {
   els.tbody.querySelectorAll(".btn-seen-toggle").forEach((btn) => {
     btn.addEventListener("click", () => toggleSeen(btn.dataset.url));
   });
+
+  els.tbody.querySelectorAll(".btn-shortlist-toggle").forEach((btn) => {
+    btn.addEventListener("click", () => toggleShortlist(btn.dataset.url));
+  });
 }
 
 async function loadProperties() {
-  seenState = loadSeenState();
-  const idbKeys = await idbGetSeen();
-  if (idbKeys.length) {
-    let merged = false;
-    idbKeys.forEach((k) => {
-      const norm = normalizeSeenKey(k);
-      if (norm && !seenState.keys.has(norm)) {
-        seenState.keys.add(norm);
-        seenState.hashes.add(hashKey(norm));
-        merged = true;
-      }
-    });
-    if (merged) saveSeenState();
+  try {
+    await fetchSeenFromGitHub();
+  } catch (err) {
+    setSyncStatus(`No se pudo leer seen_properties.json de GitHub (${err.message})`, true);
   }
-
-  await mergeServerSeenKeys();
 
   try {
     const resp = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: "no-store" });
@@ -517,8 +537,6 @@ async function loadProperties() {
     els.lastUpdated.textContent = formatArgentinaDate(data.updated_at);
 
     const st = data.stats || {};
-    const unseenTotal = allProperties.filter((p) => !isPropertySeen(p.url)).length;
-    els.statMatches.textContent = unseenTotal.toLocaleString("es-AR");
     els.statAgencies.textContent = `${st.agencies_responded ?? 0} / ${st.agencies_scanned ?? 0}`;
     els.statPages.textContent = (st.property_pages_checked ?? 0).toLocaleString("es-AR");
 
@@ -585,76 +603,38 @@ function updateAgencySnippet() {
 }
 
 els.searchInput.addEventListener("input", renderTable);
-els.typeFilter.addEventListener("change", () => {
-  saveUiFilters();
-  renderTable();
-});
+els.typeFilter.addEventListener("change", renderTable);
 if (els.seenFilter) {
   els.seenFilter.addEventListener("change", () => {
     syncTabsWithSeenFilter();
-    saveUiFilters();
     renderTable();
   });
 }
 if (els.tabNew) els.tabNew.addEventListener("click", () => setSeenMode("unseen"));
 if (els.tabSeen) els.tabSeen.addEventListener("click", () => setSeenMode("seen"));
+if (els.tabShortlist) els.tabShortlist.addEventListener("click", () => setSeenMode("shortlist"));
 if (els.tabAll) els.tabAll.addEventListener("click", () => setSeenMode("all"));
-els.sortSelect.addEventListener("change", () => {
-  saveUiFilters();
-  renderTable();
-});
+els.sortSelect.addEventListener("change", renderTable);
 els.btnRefresh.addEventListener("click", loadProperties);
 els.btnCoverage.addEventListener("click", openCoverageModal);
 
-if (els.btnExportSeen) {
-  els.btnExportSeen.addEventListener("click", () => {
-    const payload = {
-      exported_at: new Date().toISOString(),
-      seen_keys: [...seenState.keys],
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "vistos-mdp.json";
-    a.click();
-    URL.revokeObjectURL(a.href);
+if (els.btnGhAuth && els.ghAuthModal) {
+  els.btnGhAuth.addEventListener("click", () => {
+    if (els.ghTokenInput) els.ghTokenInput.value = getGhToken();
+    els.ghAuthModal.classList.remove("hidden");
+  });
+  els.ghAuthClose.addEventListener("click", () => els.ghAuthModal.classList.add("hidden"));
+  els.btnGhSave.addEventListener("click", async () => {
+    setGhToken(els.ghTokenInput.value);
+    els.ghAuthModal.classList.add("hidden");
+    await loadProperties();
+  });
+  els.btnGhClear.addEventListener("click", () => {
+    setGhToken("");
+    if (els.ghTokenInput) els.ghTokenInput.value = "";
+    els.ghAuthModal.classList.add("hidden");
   });
 }
-
-if (els.btnImportSeen && els.importSeenFile) {
-  els.btnImportSeen.addEventListener("click", () => els.importSeenFile.click());
-  els.importSeenFile.addEventListener("change", async (e) => {
-    const file = e.target.files?.[0];
-    if (!file) return;
-    try {
-      const text = await file.text();
-      const parsed = JSON.parse(text);
-      const list = Array.isArray(parsed) ? parsed : parsed.seen_keys;
-      if (Array.isArray(list)) {
-        list.forEach((item) => {
-          const norm = normalizeSeenKey(item);
-          if (norm) {
-            seenState.keys.add(norm);
-            seenState.hashes.add(hashKey(norm));
-          }
-        });
-        saveSeenState();
-        renderTable();
-      }
-    } catch {
-      alert("El archivo seleccionado no es un respaldo válido de vistos.");
-    } finally {
-      els.importSeenFile.value = "";
-    }
-  });
-}
-
-window.addEventListener("storage", (e) => {
-  if (e.key === SEEN_STORAGE_KEY) {
-    seenState = loadSeenState();
-    renderTable();
-  }
-});
 
 if (els.btnAddAgency && els.addAgencyModal) {
   els.btnAddAgency.addEventListener("click", () => {
@@ -686,7 +666,7 @@ els.photoNext.addEventListener("click", () => {
   renderModalPhoto();
 });
 
-[els.photoModal, els.coverageModal, els.addAgencyModal].filter(Boolean).forEach((modal) => {
+[els.photoModal, els.coverageModal, els.addAgencyModal, els.ghAuthModal].filter(Boolean).forEach((modal) => {
   modal.addEventListener("click", (e) => {
     if (e.target === modal) modal.classList.add("hidden");
   });
@@ -697,9 +677,11 @@ document.addEventListener("keydown", (e) => {
     els.photoModal.classList.add("hidden");
     els.coverageModal.classList.add("hidden");
     if (els.addAgencyModal) els.addAgencyModal.classList.add("hidden");
+    if (els.ghAuthModal) els.ghAuthModal.classList.add("hidden");
   }
 });
 
-restoreUiFilters();
+if (els.seenFilter) els.seenFilter.value = "unseen";
+updateGhAuthBadge();
 loadProperties();
 setInterval(loadProperties, AUTO_RELOAD_MS);

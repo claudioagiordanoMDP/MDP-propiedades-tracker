@@ -25,6 +25,9 @@
         <button id="btn-refresh" class="btn-secondary" type="button" title="Recargar datos">
           Actualizar
         </button>
+        <button id="btn-gh-auth" class="btn-secondary" type="button" title="Configurar token para guardar cambios en GitHub">
+          🔑 GitHub
+        </button>
       </div>
     </div>
   </header>
@@ -69,9 +72,13 @@
       <button id="tab-seen" class="tab-btn" type="button" role="tab" aria-selected="false">
         Vistas <span id="count-seen" class="tab-badge">0</span>
       </button>
+      <button id="tab-shortlist" class="tab-btn" type="button" role="tab" aria-selected="false">
+        Posibles opciones <span id="count-shortlist" class="tab-badge">0</span>
+      </button>
       <button id="tab-all" class="tab-btn" type="button" role="tab" aria-selected="false">
         Todas <span id="count-all" class="tab-badge">0</span>
       </button>
+      <span id="gh-sync-status" class="sync-status" aria-live="polite"></span>
     </nav>
 
     <section class="toolbar" aria-label="Filtros rápidos">
@@ -92,6 +99,7 @@
       <select id="seen-filter" aria-label="Filtrar por estado de visualización">
         <option value="unseen">Solo sin ver</option>
         <option value="seen">Solo ya vistos</option>
+        <option value="shortlist">Posibles opciones</option>
         <option value="all">Todos los enlaces</option>
       </select>
       <select id="sort-select" aria-label="Ordenar resultados">
@@ -106,13 +114,6 @@
       <button id="btn-add-agency" class="btn-secondary" type="button">
         + Agregar inmobiliaria
       </button>
-      <button id="btn-export-seen" class="btn-secondary" type="button" title="Descargar copia de tus propiedades vistas">
-        💾 Respaldar vistos
-      </button>
-      <button id="btn-import-seen" class="btn-secondary" type="button" title="Restaurar una copia guardada de tus vistos">
-        📂 Restaurar vistos
-      </button>
-      <input id="import-seen-file" type="file" accept=".json" hidden />
     </section>
 
     <section class="table-card">
@@ -203,6 +204,26 @@
         >
           Abrir extra_agencies.json en GitHub ↗
         </a>
+      </div>
+    </div>
+  </div>
+
+  <div id="gh-auth-modal" class="modal hidden" role="dialog" aria-modal="true" aria-label="Configurar conexión con GitHub">
+    <div class="modal-content add-agency-content">
+      <button id="gh-auth-close" class="modal-close" type="button" aria-label="Cerrar">×</button>
+      <h2>Guardar vistas y opciones en GitHub</h2>
+      <p class="subtitle">
+        Pegá tu Fine-grained Personal Access Token con permiso <strong>Contents: Read and write</strong> sobre
+        <code>claudioagiordanoMDP/MDP-propiedades-tracker</code>. Cada cambio se commitea directo en
+        <code>docs/data/seen_properties.json</code>.
+      </p>
+      <div class="form-row">
+        <label for="gh-token-input">GitHub Token (<code>github_pat_...</code>)</label>
+        <input id="gh-token-input" type="password" placeholder="github_pat_..." autocomplete="off" />
+      </div>
+      <div class="modal-actions">
+        <button id="btn-gh-clear" class="btn-secondary" type="button">Desconectar</button>
+        <button id="btn-gh-save" class="btn-primary" type="button">Guardar token</button>
       </div>
     </div>
   </div>
