@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:30:56.821219+00:00",
+  "updated_at": "2026-12-18T10:28:23.116320+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,8 +40,8 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 302,
-    "property_pages_checked": 4161,
+    "agencies_responded": 318,
+    "property_pages_checked": 4359,
     "matches_found": 183
   },
   "properties": [
@@ -1144,29 +1144,6 @@
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
     {
-      "url": "https://www.diegogreco.com.ar/p/8063029-Casa-en-Venta-en-Villa-Primera-México-al-800",
-      "title": "Diego Greco Inmobiliaria - Casa en Venta en Villa Primera - México al 800",
-      "property_type": "Casa",
-      "price_usd": 94900,
-      "address": "Diego Greco Inmobiliaria - Casa en Venta en Villa Primera - México al 800",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 144,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Diego Greco Inmobiliaria",
-      "agency_name": "Diego Greco Inmobiliaria",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8063029_105312911989582592913025006981398678353385100977585568521423595951135754350552_og.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_105312911989582592913025006981398678353385100977585568521423595951135754350552.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_10226799345778920814259267959866731632665856594064123443297970692138376096486.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_53869072577033132905224557042669467264253187588966709956429239883291294740637.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_74935556102348974017361321547108709567522130030472342115137977559352835870710.jpg"
-      ],
-      "first_seen_at": "2026-12-18T08:35:21.155413+00:00"
-    },
-    {
       "url": "https://www.barraganpropiedades.com.ar/ph-venta-centro_472842_propiedad-inmobiliaria.html",
       "title": "PH en Venta en Centro",
       "property_type": "PH",
@@ -1372,6 +1349,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250311/medium/img_473544_7459393_3.jpg"
       ],
       "first_seen_at": "2026-12-17T21:24:46.950514+00:00"
+    },
+    {
+      "url": "https://www.santosinmuebles.com/p/9478965-Casa-en-Venta-en-Estrada-Antonio-Alice--al-6800",
+      "title": "Santos Inmuebles - Casa en Venta en Estrada - Antonio Alice  al 6800",
+      "property_type": "Casa",
+      "price_usd": 95000,
+      "address": "Antonio Alice al 6800",
+      "bedrooms": 7,
+      "garages": 1,
+      "built_area_m2": 236,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Santos Propiedades",
+      "agency_name": "Santos Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047_og.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_46121158632663834402200679661063940812893066075045159102578244728038129669875.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_63957340444162809469903622226145351924470634324399241016461588956635995740355.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
+      ],
+      "first_seen_at": "2026-12-18T10:28:23.116320+00:00"
     },
     {
       "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
@@ -1647,29 +1647,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_465004_2934428_4.jpeg"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
-    },
-    {
-      "url": "https://www.diegogreco.com.ar/p/2140381-Casa-en-Venta-en-Puerto-Vertiz-y-Triunvirato",
-      "title": "Diego Greco Inmobiliaria - Casa en Venta en Puerto - Vertiz y Triunvirato",
-      "property_type": "Casa",
-      "price_usd": 99000,
-      "address": "Diego Greco Inmobiliaria - Casa en Venta en Puerto - Vertiz y Triunvirato",
-      "bedrooms": 5,
-      "garages": 2,
-      "built_area_m2": 168,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Diego Greco Inmobiliaria",
-      "agency_name": "Diego Greco Inmobiliaria",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/2140381_49102119629728598890620492776960984912760543526424063882930131025335155703735_og.jpg",
-        "https://static.tokkobroker.com/pictures/2140381_49102119629728598890620492776960984912760543526424063882930131025335155703735.jpg",
-        "https://static.tokkobroker.com/pictures/2140381_56223782978521586979494087200736146146813405909154258518551531136165994663187.jpg",
-        "https://static.tokkobroker.com/pictures/74234408727744974858757122998831923859555264005997628909161636441190797868908.jpg",
-        "https://static.tokkobroker.com/pictures/2140381_73271571099157518585570195411107962001930596444039795447014130857655145913312.jpg"
-      ],
-      "first_seen_at": "2026-12-18T08:35:21.155413+00:00"
     },
     {
       "url": "https://inmobiliaria-leo.com.ar/chalet-venta-punta-mogotes-mar-del-plata/9044526",
@@ -3194,7 +3171,9 @@
       "seller": "TP Tornato",
       "agency_name": "TP Tornato",
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/tp-tornato-mar-del-plata/",
-      "photos": [],
+      "photos": [
+        "https://tornatopropiedades.com.ar/wp-content/uploads/2021/04/IMG_9991.jpg"
+      ],
       "first_seen_at": "2026-12-18T08:35:21.155413+00:00"
     },
     {
@@ -3744,6 +3723,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "https://www.statipropiedades.com/p/7331587-Casa-en-Venta-en-Los-Pinares-Unamuno-entre-Rio-Negro-y-Falkner",
+      "title": "Stati Propiedades - Casa en Venta en Los Pinares - Unamuno entre Rio Negro y Falkner",
+      "property_type": "Casa",
+      "price_usd": 130000,
+      "address": "Unamuno entre Rio Negro y Falkner",
+      "bedrooms": 4,
+      "garages": 3,
+      "built_area_m2": 170,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Stati Propiedades",
+      "agency_name": "Stati Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/stati-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9075_Stati%20Propiedades/Gemini_Generated_Image_tha7aitha7aitha7.png",
+        "https://static.tokkobroker.com/pictures/7331587_51842890605875876597868440416334746291224351390345491905405087044678954315114.jpg",
+        "https://static.tokkobroker.com/pictures/7331587_95587367602104378723059033318838987543321726419552656221782958896625402977411.jpg",
+        "https://static.tokkobroker.com/pictures/7331587_66406932327032377709300065203826540957850120269212545880734166085918468940008.jpg"
+      ],
+      "first_seen_at": "2026-12-18T10:28:23.116320+00:00"
+    },
+    {
       "url": "https://www.inmobiliariamihocevich.com.ar/casa---chalet-venta-mar-del-plata_459048_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -4133,27 +4135,27 @@
       "first_seen_at": "2026-12-18T09:30:56.821219+00:00"
     },
     {
-      "url": "https://www.diegogreco.com.ar/p/6965934-Casa-en-Venta-en-Colinas-de-Peralta-Ramos-Acha--al-3000",
-      "title": "Diego Greco Inmobiliaria - Casa en Venta en Colinas de Peralta Ramos - Acha  al 3000",
+      "url": "https://www.chbpropiedades.com.ar/p/14538653-Casa-en-Venta-en-Villa-Primera-Importante-propiedad-en-Block---Marconi-esq.-Brandsen",
+      "title": "Cherú Baliña Propiedades - Casa en Venta en Villa Primera - Importante propiedad en Block - Marconi esq. Brandsen",
       "property_type": "Casa",
       "price_usd": 140000,
-      "address": "Diego Greco Inmobiliaria - Casa en Venta en Colinas de Peralta Ramos - Acha al 3000",
+      "address": "Importante propiedad en Block - Marconi esq. Brandsen",
       "bedrooms": 4,
       "garages": 2,
-      "built_area_m2": 208,
+      "built_area_m2": 260,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Diego Greco Inmobiliaria",
-      "agency_name": "Diego Greco Inmobiliaria",
-      "agency_ficha_url": null,
+      "seller": "Cheru - Baliña Propiedades",
+      "agency_name": "Cheru - Baliña Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cheru-balina-propiedades-mar-del-plata/",
       "photos": [
-        "https://static.tokkobroker.com/sm_pics/100244063_og.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_58670129554078486789946710736129009240519649026424649381589402957011316318678.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_20151467638692373840537832383492078141870798568518862973040184221676815979290.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_2514913732161783972607636386728587665184897968579536958796196750520768122415.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_98484655000529532329842811345996699968956926498325906967129530296227236783466.jpg"
+        "https://static.tokkobroker.com/sm_pics/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040_og.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_54507536790885966087026712904468745742955795415924487385428241998846154047022.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_11681155994071814812334880358749044661203105638109149744158607353076491781503.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
       ],
-      "first_seen_at": "2026-12-18T08:35:21.155413+00:00"
+      "first_seen_at": "2026-12-18T10:28:23.116320+00:00"
     },
     {
       "url": "https://www.inmobiliariacastillo.com.ar/casa---chalet-venta-chauvin_472966_propiedad-inmobiliaria.html",
@@ -4179,29 +4181,6 @@
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
     },
     {
-      "url": "http://www.pernicepropiedades.com/p/6278959-PH-en-Venta-en-Don-Bosco-Neuquen--al-1800",
-      "title": "pernicepropiedades.com - PH en Venta en Don Bosco - Neuquen  al 1800 Prueba WhatsApp",
-      "property_type": "PH",
-      "price_usd": 140000,
-      "address": "pernicepropiedades.com - PH en Venta en Don Bosco - Neuquen al 1800 Prueba WhatsApp",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 113,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Pernice Propiedades",
-      "agency_name": "Pernice Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/pernice-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/112173918_og.jpg",
-        "https://static.tokkobroker.com/pictures/6278959_55162179290162334364005402632738009852071173600629810802328812231858754137020.jpg",
-        "https://static.tokkobroker.com/pictures/6278959_76177365755979578904167483409015293812489687978535710886285660517864032511246.jpg",
-        "https://static.tokkobroker.com/pictures/6278959_30983788422330061962517001162501211289712513305833158646730558291338235429253.jpg",
-        "https://static.tokkobroker.com/pictures/6278959_12004283388045762746307905096122711908808497105915636664600731331963784215532.jpg"
-      ],
-      "first_seen_at": "2026-12-18T09:30:56.821219+00:00"
-    },
-    {
       "url": "https://www.roinichpropiedades.com/inmueble-en-block-venta-mar-del-plata_431516_propiedad-inmobiliaria.html",
       "title": "Inmueble en block en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -4221,6 +4200,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-16T19:10:38.896590+00:00"
+    },
+    {
+      "url": "https://www.santosinmuebles.com/p/7324416-Casa-en-Venta-en-Parque-Luro-Chaco-0",
+      "title": "Santos Inmuebles - Casa en Venta en Parque Luro - Chaco 0",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Chaco 0",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 200,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Santos Propiedades",
+      "agency_name": "Santos Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/107631166_og.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_15198838254615925884939550349876487538592501935078667523860928678438949422251.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_95206995361657837006788178473489035434823644333746305817577333272732847646304.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_103800178749763161917337633045270497727079350090654840592008328314568956358558.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_29581128597062757815857931862305675021059760587609365488309912184050050334372.jpg"
+      ],
+      "first_seen_at": "2026-12-18T10:28:23.116320+00:00"
     }
   ]
 }
