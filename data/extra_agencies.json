@@ -1,4 +1,4 @@
-  { "name":"Alem Propiedades - Edgardo Pernice","website":"https://alempropiedades.com/"},
+[  
   {
     "name": "Alías Propiedades",
     "website": "https://www.aliaspropiedades.com.ar/"
@@ -366,5 +366,12 @@
   {
     "name": "Zelaschi Propiedades",
     "website": "https://www.zelaschipropiedades.com.ar/"
-  }
+  },
+  { "name":"Alem Propiedades - Edgardo Pernice","website":"https://alempropiedades.com/"
+  },  
+  {"name":"Valencia Propiedades","website":"https://www.valencia.com.ar"}
+  ,{"name":"Propiedades Alem","website":"https://alemprop.com.ar/"}
+  ,{"name":"Sanz y Ordoqui Propiedades","website":"https://www.sanzyordoqui.com.ar"}
+  ,{"name":"Giromini Propiedades","website":"https://www.girominipropiedades.com.ar"}
 ]
+
