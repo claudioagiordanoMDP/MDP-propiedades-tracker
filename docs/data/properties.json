@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:15:16.044774+00:00",
+  "updated_at": "2026-12-19T15:17:26.385984+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,8 +41,8 @@
     "agencies_with_website": 429,
     "agencies_scanned": 429,
     "agencies_responded": 328,
-    "property_pages_checked": 4643,
-    "matches_found": 194
+    "property_pages_checked": 4634,
+    "matches_found": 195
   },
   "properties": [
     {
@@ -3683,6 +3683,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_471370_936749_3.jpg"
       ],
       "first_seen_at": "2026-12-19T11:15:38.991183+00:00"
+    },
+    {
+      "url": "https://www.delrossopropiedades.com.ar/casa---chalet-venta-villa-primera_468269_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Villa Primera",
+      "property_type": "Chalet",
+      "price_usd": 130000,
+      "address": "BERUTTI 5000, Villa Primera",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 100,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Del Rosso & Asociados",
+      "agency_name": "Del Rosso & Asociados",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/del-rosso-asociados-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_468269_4500092_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/img_468269_4500092_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_468269_8469826_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_468269_3169909_3.jpeg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250075/medium/img_468269_5470421_3.jpeg"
+      ],
+      "first_seen_at": "2026-12-19T15:17:26.385984+00:00"
     },
     {
       "url": "https://www.ibarrapafundi.com.ar/casa---chalet-venta-caisamar_473643_propiedad-inmobiliaria.html",
