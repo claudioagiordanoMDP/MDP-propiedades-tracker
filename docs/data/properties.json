@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:28:19.920952+00:00",
+  "updated_at": "2026-12-19T03:25:24.099269+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -42,7 +42,7 @@
     "agencies_scanned": 427,
     "agencies_responded": 326,
     "property_pages_checked": 4597,
-    "matches_found": 195
+    "matches_found": 196
   },
   "properties": [
     {
@@ -3935,6 +3935,25 @@
         "https://static.tokkobroker.com/pictures/7331587_66406932327032377709300065203826540957850120269212545880734166085918468940008.jpg"
       ],
       "first_seen_at": "2026-12-19T00:20:23.915917+00:00"
+    },
+    {
+      "url": "https://www.mendezpropiedades.com.ar/motor/ficha.php?code=253-1512",
+      "title": "Casa venta Lanus Oeste",
+      "property_type": "Casa",
+      "price_usd": 134500,
+      "address": "Casa venta Lanus Oeste",
+      "bedrooms": 2,
+      "garages": 7,
+      "built_area_m2": 195,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Mendez & Asociados Propiedades",
+      "agency_name": "Mendez & Asociados Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://www.mendezpropiedades.com.ar/fotos/253/1512/3667454145.jpg"
+      ],
+      "first_seen_at": "2026-12-19T03:25:24.099269+00:00"
     },
     {
       "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474169_propiedad-inmobiliaria.html",
