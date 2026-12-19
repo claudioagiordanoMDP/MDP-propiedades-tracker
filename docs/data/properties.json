@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:36:13.654539+00:00",
+  "updated_at": "2026-12-19T08:26:02.587797+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 324,
-    "property_pages_checked": 4589,
-    "matches_found": 196
+    "agencies_responded": 309,
+    "property_pages_checked": 4413,
+    "matches_found": 193
   },
   "properties": [
     {
@@ -1190,29 +1190,6 @@
       "first_seen_at": "2026-12-16T20:23:02.912169+00:00"
     },
     {
-      "url": "https://www.diegogreco.com.ar/p/8063029-Casa-en-Venta-en-Villa-Primera-México-al-800",
-      "title": "Diego Greco Inmobiliaria - Casa en Venta en Villa Primera - México al 800",
-      "property_type": "Casa",
-      "price_usd": 94900,
-      "address": "Diego Greco Inmobiliaria - Casa en Venta en Villa Primera - México al 800",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 144,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Diego Greco Inmobiliaria",
-      "agency_name": "Diego Greco Inmobiliaria",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8063029_105312911989582592913025006981398678353385100977585568521423595951135754350552_og.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_105312911989582592913025006981398678353385100977585568521423595951135754350552.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_10226799345778920814259267959866731632665856594064123443297970692138376096486.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_53869072577033132905224557042669467264253187588966709956429239883291294740637.jpg",
-        "https://static.tokkobroker.com/pictures/8063029_74935556102348974017361321547108709567522130030472342115137977559352835870710.jpg"
-      ],
-      "first_seen_at": "2026-12-19T01:42:08.589685+00:00"
-    },
-    {
       "url": "https://www.barraganpropiedades.com.ar/ph-venta-centro_472842_propiedad-inmobiliaria.html",
       "title": "PH en Venta en Centro",
       "property_type": "PH",
@@ -1693,29 +1670,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250311/medium/img_462030_8588462_4.jpeg"
       ],
       "first_seen_at": "2026-12-18T22:18:10.803696+00:00"
-    },
-    {
-      "url": "https://www.diegogreco.com.ar/p/2140381-Casa-en-Venta-en-Puerto-Vertiz-y-Triunvirato",
-      "title": "Diego Greco Inmobiliaria - Casa en Venta en Puerto - Vertiz y Triunvirato",
-      "property_type": "Casa",
-      "price_usd": 99000,
-      "address": "Diego Greco Inmobiliaria - Casa en Venta en Puerto - Vertiz y Triunvirato",
-      "bedrooms": 5,
-      "garages": 2,
-      "built_area_m2": 168,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Diego Greco Inmobiliaria",
-      "agency_name": "Diego Greco Inmobiliaria",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/2140381_49102119629728598890620492776960984912760543526424063882930131025335155703735_og.jpg",
-        "https://static.tokkobroker.com/pictures/2140381_49102119629728598890620492776960984912760543526424063882930131025335155703735.jpg",
-        "https://static.tokkobroker.com/pictures/2140381_56223782978521586979494087200736146146813405909154258518551531136165994663187.jpg",
-        "https://static.tokkobroker.com/pictures/74234408727744974858757122998831923859555264005997628909161636441190797868908.jpg",
-        "https://static.tokkobroker.com/pictures/2140381_73271571099157518585570195411107962001930596444039795447014130857655145913312.jpg"
-      ],
-      "first_seen_at": "2026-12-19T01:42:08.589685+00:00"
     },
     {
       "url": "https://inmobiliaria-leo.com.ar/chalet-venta-punta-mogotes-mar-del-plata/9044526",
@@ -4367,29 +4321,6 @@
         "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
       ],
       "first_seen_at": "2026-12-18T10:28:23.116320+00:00"
-    },
-    {
-      "url": "https://www.diegogreco.com.ar/p/6965934-Casa-en-Venta-en-Colinas-de-Peralta-Ramos-Acha--al-3000",
-      "title": "Diego Greco Inmobiliaria - Casa en Venta en Colinas de Peralta Ramos - Acha  al 3000",
-      "property_type": "Casa",
-      "price_usd": 140000,
-      "address": "Diego Greco Inmobiliaria - Casa en Venta en Colinas de Peralta Ramos - Acha al 3000",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 208,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Diego Greco Inmobiliaria",
-      "agency_name": "Diego Greco Inmobiliaria",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/100244063_og.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_58670129554078486789946710736129009240519649026424649381589402957011316318678.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_20151467638692373840537832383492078141870798568518862973040184221676815979290.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_2514913732161783972607636386728587665184897968579536958796196750520768122415.jpg",
-        "https://static.tokkobroker.com/pictures/6965934_98484655000529532329842811345996699968956926498325906967129530296227236783466.jpg"
-      ],
-      "first_seen_at": "2026-12-19T01:42:08.589685+00:00"
     },
     {
       "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
