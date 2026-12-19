@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19T06:22:29.221150+00:00",
+  "updated_at": "2026-12-19T07:36:13.654539+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 326,
-    "property_pages_checked": 4597,
+    "agencies_responded": 324,
+    "property_pages_checked": 4589,
     "matches_found": 196
   },
   "agencies": [
@@ -2141,8 +2141,8 @@
       "name": "Macaya Administración y Negocios Inmobiliarios",
       "website": "https://inmobiliariamacaya.com/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 2,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -2285,8 +2285,8 @@
       "name": "Mauro Musso Negocios Inmobiliarios",
       "website": "https://mauromusso.com.ar/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 6,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
