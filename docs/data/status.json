@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-19T01:42:08.589685+00:00",
+  "updated_at": "2026-12-19T02:28:19.920952+00:00",
   "summary": {
     "directory_agencies_total": 427,
     "agencies_with_website": 427,
     "agencies_scanned": 427,
-    "agencies_responded": 325,
-    "property_pages_checked": 4579,
+    "agencies_responded": 326,
+    "property_pages_checked": 4597,
     "matches_found": 195
   },
   "agencies": [
@@ -1645,8 +1645,8 @@
       "name": "Inmobiliaria Groppo",
       "website": "https://www.groppoinmobiliaria.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
