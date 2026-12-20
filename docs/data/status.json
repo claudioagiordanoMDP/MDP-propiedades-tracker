@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:24:05.737688+00:00",
+  "updated_at": "2026-12-20T04:26:25.655151+00:00",
   "summary": {
     "directory_agencies_total": 429,
     "agencies_with_website": 429,
@@ -459,18 +459,18 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://www.cabrerapropiedades.com.ar/",
-      "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://cabrerapropmdq.com/",
       "platform": "generic",
       "status": "ok",
       "checked": 13,
+      "matches": 0
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://www.cabrerapropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
