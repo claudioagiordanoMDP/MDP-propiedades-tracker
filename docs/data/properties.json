@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:12:44.622285+00:00",
+  "updated_at": "2026-12-20T01:35:54.129071+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 429,
     "agencies_with_website": 429,
     "agencies_scanned": 429,
-    "agencies_responded": 308,
-    "property_pages_checked": 4323,
-    "matches_found": 184
+    "agencies_responded": 313,
+    "property_pages_checked": 4365,
+    "matches_found": 187
   },
   "properties": [
     {
@@ -1282,6 +1282,29 @@
         "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
       ],
       "first_seen_at": "2026-12-19T12:18:57.126456+00:00"
+    },
+    {
+      "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
+      "title": "VENTA DUPLEX 3 AMB CON GARAGE/PATIO APTO CREDITO - BARRIO CONSTITUCION",
+      "property_type": "Duplex",
+      "price_usd": 95000,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 94,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Vivian Ronzoni Propiedades",
+      "agency_name": "Vivian Ronzoni Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
+      "photos": [
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MjAyMDI2MTAwMTA5MTM1NC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
+        "https://images.wasi.co/inmuebles/b1090682020261001091354.jpeg",
+        "https://images.wasi.co/empresas/b20221102122917.png",
+        "https://ronzonipropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20230616084735210207.png"
+      ],
+      "first_seen_at": "2026-12-20T01:35:54.129071+00:00"
     },
     {
       "url": "https://www.delduca.com.ar/casa---chalet-venta-parque-luro_470373_propiedad-inmobiliaria.html",
@@ -3953,6 +3976,29 @@
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
+      "url": "https://ronzonipropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/9853318",
+      "title": "VENTA CASA(3) AMB. TOTALMENTE RECICLADA - PARQUE LURO",
+      "property_type": "Casa",
+      "price_usd": 135000,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 90,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Vivian Ronzoni Propiedades",
+      "agency_name": "Vivian Ronzoni Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
+      "photos": [
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MzQyMDI2MDUxMzAzMTAzMC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
+        "https://images.wasi.co/inmuebles/b1090683420260513031030.jpeg",
+        "https://images.wasi.co/empresas/b20221102122917.png",
+        "https://ronzonipropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20230616084735210207.png"
+      ],
+      "first_seen_at": "2026-12-20T01:35:54.129071+00:00"
+    },
+    {
       "url": "http://www.bessoneinmobiliaria.com/p/14307027-PH-en-Venta-en-Pompeya-Neuquen-al-400",
       "title": "Bessone - PH en Venta en Pompeya - Neuquen al 400",
       "property_type": "PH",
@@ -4089,6 +4135,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250029/medium/img_467304_2484450_3.jpg"
       ],
       "first_seen_at": "2026-12-18T22:18:10.803696+00:00"
+    },
+    {
+      "url": "https://www.chbpropiedades.com.ar/p/14538653-Casa-en-Venta-en-Villa-Primera-Importante-propiedad-en-Block---Marconi-esq.-Brandsen",
+      "title": "Cherú Baliña Propiedades - Casa en Venta en Villa Primera - Importante propiedad en Block - Marconi esq. Brandsen",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Importante propiedad en Block - Marconi esq. Brandsen",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 260,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cheru - Baliña Propiedades",
+      "agency_name": "Cheru - Baliña Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cheru-balina-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040_og.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_54507536790885966087026712904468745742955795415924487385428241998846154047022.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_11681155994071814812334880358749044661203105638109149744158607353076491781503.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
+      ],
+      "first_seen_at": "2026-12-20T01:35:54.129071+00:00"
     },
     {
       "url": "https://www.diegogreco.com.ar/p/6965934-Casa-en-Venta-en-Colinas-de-Peralta-Ramos-Acha--al-3000",
