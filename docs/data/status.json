@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-21T05:46:53.226884+00:00",
+  "updated_at": "2026-12-21T06:49:26.040495+00:00",
   "summary": {
     "directory_agencies_total": 429,
     "agencies_with_website": 429,
     "agencies_scanned": 429,
-    "agencies_responded": 329,
-    "property_pages_checked": 4651,
+    "agencies_responded": 328,
+    "property_pages_checked": 4640,
     "matches_found": 187
   },
   "agencies": [
@@ -459,18 +459,18 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://www.cabrerapropiedades.com.ar/",
-      "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://cabrerapropmdq.com/",
       "platform": "generic",
       "status": "ok",
       "checked": 13,
+      "matches": 0
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://www.cabrerapropiedades.com.ar/",
+      "platform": "tokko",
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1493,8 +1493,8 @@
       "name": "Indra Persic Propiedades",
       "website": "https://www.indrapersicpropiedades.com/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 11,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
