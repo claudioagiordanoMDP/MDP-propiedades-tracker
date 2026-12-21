@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:26:51.484844+00:00",
+  "updated_at": "2026-12-21T22:26:57.418313+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,8 +40,8 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 304,
-    "property_pages_checked": 4385,
+    "agencies_responded": 331,
+    "property_pages_checked": 4612,
     "matches_found": 207
   },
   "properties": [
@@ -1375,29 +1375,6 @@
         "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
       ],
       "first_seen_at": "2026-12-21T16:30:09.164613+00:00"
-    },
-    {
-      "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
-      "title": "VENTA DUPLEX 3 AMB CON GARAGE/PATIO APTO CREDITO - BARRIO CONSTITUCION",
-      "property_type": "Duplex",
-      "price_usd": 95000,
-      "address": "Mar del Plata, Buenos Aires, Argentina",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 94,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Vivian Ronzoni Propiedades",
-      "agency_name": "Vivian Ronzoni Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
-      "photos": [
-        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MjAyMDI2MTAwMTA5MTM1NC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-        "https://images.wasi.co/inmuebles/b1090682020261001091354.jpeg",
-        "https://images.wasi.co/empresas/b20221102122917.png",
-        "https://ronzonipropiedades.com.ar/images/yellow man.png",
-        "https://images.wasi.co/perfiles/b20230616084735210207.png"
-      ],
-      "first_seen_at": "2026-12-20T22:25:39.478748+00:00"
     },
     {
       "url": "https://www.delduca.com.ar/casa---chalet-venta-parque-luro_470373_propiedad-inmobiliaria.html",
@@ -3072,6 +3049,25 @@
         "https://www.vigo.com.ar/media/property-24-15c0a406-32fd-43fd-bab8-b6d61891aa94.webp"
       ],
       "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
+    },
+    {
+      "url": "https://soriapropiedades.com.ar/s/ventas",
+      "title": "Soria  Propiedades",
+      "property_type": "Duplex",
+      "price_usd": 124900,
+      "address": "Argentina",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 110,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "SORIA PROPIEDADES",
+      "agency_name": "SORIA PROPIEDADES",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
+      "photos": [
+        "https://images.wasi.co/empresas/b20251218022953.png"
+      ],
+      "first_seen_at": "2026-12-21T22:26:57.418313+00:00"
     },
     {
       "url": "https://www.acamporayasoc.com/casa---chalet-venta-caisamar_450282_propiedad-inmobiliaria.html",
