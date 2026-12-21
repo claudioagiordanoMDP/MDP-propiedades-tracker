@@ -26,8 +26,8 @@ CRITERIA = {
     "operation": "venta",
     "property_types": ["casa", "chalet", "ph", "duplex", "triplex"],
     "currency": "USD",
-    "min_price": 80000,
-    "max_price": 140000,
+    "min_price": 90000,
+    "max_price": 160000,
     "city": "Mar del Plata",
     "excluded_neighborhoods": [
         "Playa Serena",
