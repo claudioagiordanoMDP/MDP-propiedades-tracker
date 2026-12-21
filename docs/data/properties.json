@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:32:19.862414+00:00",
+  "updated_at": "2026-12-21T20:25:30.468959+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 304,
-    "property_pages_checked": 4385,
-    "matches_found": 207
+    "agencies_responded": 323,
+    "property_pages_checked": 4556,
+    "matches_found": 203
   },
   "properties": [
     {
@@ -1446,29 +1446,6 @@
       "first_seen_at": "2026-12-21T04:46:35.279675+00:00"
     },
     {
-      "url": "https://www.dardopropiedades.com/propiedad/173594_ph-4-ambientes-con-quincho-y-terraza-en-venta-en-la-perla/",
-      "title": "PH 4 ambientes con quincho y terraza en venta en La Perla",
-      "property_type": "PH",
-      "price_usd": 97000,
-      "address": "Ayacucho 3714, La Perla, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 147,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2025/8/199e2d88-ac9e-4f4f-a485-456506dabc84_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/3231/7acb9c1d-7b4b-46d3-93e6-85d55840c404_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2025/8/83ce5d5b-7dab-4239-ac28-9e43939bf5b9_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2025/8/a95d6947-837c-441d-8ff6-bb3f18c9266b_wm.jpeg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
       "url": "https://www.eduardociriza.com/casa---chalet-venta-villa-primera_477185_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Villa Primera",
       "property_type": "Chalet",
@@ -2226,29 +2203,6 @@
       "first_seen_at": "2026-12-21T13:48:12.920534+00:00"
     },
     {
-      "url": "https://www.dardopropiedades.com/propiedad/85500_ph-en-venta-de-4-dormitorios-en-peralta-ramos-oeste-mundialista/",
-      "title": "PH en venta de 4 dormitorios en Peralta Ramos Oeste/ Mundialista",
-      "property_type": "PH",
-      "price_usd": 109000,
-      "address": "Av. Jacinto Peralta Ramos 505, Peralta Ramos Oeste, Mar del Plata",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 160,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/8/f382cdbf-a8ac-468e-96a8-90ff71736a6d_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/10309/259d6dba-3f61-428c-b740-dc6cce8172cd_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/8/ac6b7451-f957-411f-bc59-2eedac83f21a_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/8/e3837bb0-83a7-4a14-9edd-ce52bcf647ac_wm.jpeg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
       "url": "https://www.nadiamastrangelo.com/casa---chalet-venta-villa-primera_315751_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Villa Primera",
       "property_type": "Chalet",
@@ -2845,29 +2799,6 @@
       "first_seen_at": "2026-12-21T13:48:12.920534+00:00"
     },
     {
-      "url": "https://www.dardopropiedades.com/propiedad/184077_ph-en-venta-de-4-ambientes-con-garage-patio-y-terraza-en-barrio-sarmiento/",
-      "title": "PH en venta de 4 ambientes con garage, patio y terraza en Barrio Sarmiento",
-      "property_type": "PH",
-      "price_usd": 120000,
-      "address": "Teodoro Bronzini 1996, Barrio Sarmiento, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 170,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/6/6d35ea1e-877f-47f9-b314-d900bbd953b7_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/3231/f2bf28b9-1bf9-4ed1-b8b3-66cc131e334d_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/6/07ba6a90-9497-42bc-bdb4-7ffd22c222d0_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2025/10/1e1a4c97-c320-4fb5-acac-5c263f7afb85_wm.jpeg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
-    },
-    {
       "url": "https://www.eduardociriza.com/duplex-venta-villa-primera_468571_propiedad-inmobiliaria.html",
       "title": "Dúplex en Venta en Villa Primera",
       "property_type": "Duplex",
@@ -3116,29 +3047,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250281/medium/img_472871_2775241_3.jpg"
       ],
       "first_seen_at": "2026-12-21T04:46:35.279675+00:00"
-    },
-    {
-      "url": "https://www.dardopropiedades.com/propiedad/134081_chalet-3-ambientes-con-patio-y-cochera-para-2-autos-barrio-florencio-sanchez/",
-      "title": "Chalet 3 ambientes, con patio y cochera para 2 autos, Barrio Florencio Sánchez",
-      "property_type": "Chalet",
-      "price_usd": 125000,
-      "address": "Nápoles 6381, Sánchez Florencio, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 140,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2024/9/3c93246a-8c09-4dec-8185-fceb3ccb33a9_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/10309/259d6dba-3f61-428c-b740-dc6cce8172cd_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2024/9/479aa79a-2905-4a36-a703-e9994bf85b92_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2024/9/dd321f03-fbe1-40fa-b1a2-2b6324383c52_wm.jpeg"
-      ],
-      "first_seen_at": "2026-12-14T01:23:20.974891+00:00"
     },
     {
       "url": "http://www.forcicpropiedades.com/p/7641093-PH-en-Venta-en-Punta-Mogotes",
