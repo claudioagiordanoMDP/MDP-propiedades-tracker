@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:27:03.027835+00:00",
+  "updated_at": "2026-12-22T23:22:07.986087+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 302,
-    "property_pages_checked": 4359,
-    "matches_found": 217
+    "agencies_responded": 330,
+    "property_pages_checked": 4654,
+    "matches_found": 218
   },
   "properties": [
     {
@@ -3383,6 +3383,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250289/medium/img_476085_4863377_3.jpg"
       ],
       "first_seen_at": "2026-12-21T04:46:35.279675+00:00"
+    },
+    {
+      "url": "https://www.fulquetpropiedades.com.ar/casa---chalet-venta-pinos-de-anchorena_469067_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Pinos de Anchorena",
+      "property_type": "Chalet",
+      "price_usd": 139000,
+      "address": "Chaco 3191, Pinos de Anchorena",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 200,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Fulquet Propiedades",
+      "agency_name": "Fulquet Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_8137660_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/img_469067_8137660_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_7420440_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_6122494_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250370/medium/img_469067_3582002_3.jpg"
+      ],
+      "first_seen_at": "2026-12-22T23:22:07.986087+00:00"
     },
     {
       "url": "https://www.homes-land.com.ar/ph-venta-san-carlos_475560_propiedad-inmobiliaria.html",
