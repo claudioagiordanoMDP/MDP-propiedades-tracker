@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:35:16.213023+00:00",
+  "updated_at": "2026-12-23T20:24:43.108103+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 329,
-    "property_pages_checked": 4605,
-    "matches_found": 231
+    "agencies_responded": 330,
+    "property_pages_checked": 4631,
+    "matches_found": 232
   },
   "properties": [
     {
@@ -3847,6 +3847,29 @@
       "first_seen_at": "2026-12-23T12:31:32.874300+00:00"
     },
     {
+      "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
+      "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Falkner al 6700",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 137,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_name": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/goncebate-loscalzo-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779_og.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_97572032917286767643555950884780811852222141462251307107944499902290708565695.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_59562620172908904741853664349784098973055634922297512402325600089207271648418.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_38526602220138885804776003484374561055401149198470456671150569624765591312827.jpg"
+      ],
+      "first_seen_at": "2026-12-23T20:24:43.108103+00:00"
+    },
+    {
       "url": "https://www.inmobiliariacaiani.com.ar/casa---chalet-venta-pompeya_471244_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Pompeya",
       "property_type": "Chalet",
@@ -4626,7 +4649,7 @@
       "first_seen_at": "2026-12-23T04:37:43.272177+00:00"
     },
     {
-      "url": "https://www.valencia.com.ar/p/7316980-Casa-en-Venta-en-Caisamar-Benito-Juárez--y-Zaccagnini",
+      "url": "http://www.valencia.ar/p/7316980-Casa-en-Venta-en-Caisamar-Benito-Juárez--y-Zaccagnini",
       "title": "Valencia Consultores Inmobiliarios - Casa en Venta en Caisamar - Benito Juárez  y Zaccagnini",
       "property_type": "Casa",
       "price_usd": 150000,
@@ -4636,9 +4659,9 @@
       "built_area_m2": 159,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Valencia Propiedades",
-      "agency_name": "Valencia Propiedades",
-      "agency_ficha_url": null,
+      "seller": "Valencia Consultores Inmobiliarios",
+      "agency_name": "Valencia Consultores Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/valencia-consultores-inmobiliarios-mar-del-plata/",
       "photos": [
         "https://static.tokkobroker.com/sm_pics/108087064_og.jpg",
         "https://static.tokkobroker.com/tfw_images/787_Valencia%20Consultores%20Inmobiliarios/JPG%203.jpg",
@@ -4646,7 +4669,7 @@
         "https://static.tokkobroker.com/pictures/7316980_72361060638341350574986937490567859366607553939325949619019731633794915829640.jpg",
         "https://static.tokkobroker.com/pictures/7316980_87374957352645651335342907309362930683417416079396061158613690817942310581606.jpg"
       ],
-      "first_seen_at": "2026-12-23T19:35:16.213023+00:00"
+      "first_seen_at": "2026-12-23T20:24:43.108103+00:00"
     },
     {
       "url": "https://www.vigo.com.ar/propiedades/chalet-3-ambientes-punta-mogotes",
