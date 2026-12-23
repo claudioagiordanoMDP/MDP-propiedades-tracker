@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:35:49.003212+00:00",
+  "updated_at": "2026-12-23T07:52:22.564219+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 323,
-    "property_pages_checked": 4508,
-    "matches_found": 220
+    "agencies_responded": 330,
+    "property_pages_checked": 4633,
+    "matches_found": 222
   },
   "properties": [
     {
@@ -3569,6 +3569,29 @@
       "first_seen_at": "2026-12-23T04:37:43.272177+00:00"
     },
     {
+      "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
+      "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Falkner al 6700",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 137,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_name": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/goncebate-loscalzo-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779_og.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_97572032917286767643555950884780811852222141462251307107944499902290708565695.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_59562620172908904741853664349784098973055634922297512402325600089207271648418.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_38526602220138885804776003484374561055401149198470456671150569624765591312827.jpg"
+      ],
+      "first_seen_at": "2026-12-23T07:52:22.564219+00:00"
+    },
+    {
       "url": "https://www.inmobiliariacaiani.com.ar/casa---chalet-venta-pompeya_471244_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Pompeya",
       "property_type": "Chalet",
@@ -4255,6 +4278,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250316/medium/424924_8863881_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjExMDkyODEzMDIyNDg0NjAyMDkzNy5qcGVnIiwiZ.jpg"
       ],
       "first_seen_at": "2026-12-22T01:50:02.415994+00:00"
+    },
+    {
+      "url": "http://www.pelemenepropiedades.com/p/8650776-Casa-en-Venta-en-Los-Pinares-Strobel-al-6300",
+      "title": "Pelemene Propiedades - Casa en Venta en Los Pinares - Strobel al 6300 Prueba WhatsApp",
+      "property_type": "Casa",
+      "price_usd": 150000,
+      "address": "Strobel al 6300",
+      "bedrooms": 4,
+      "garages": 3,
+      "built_area_m2": 160,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Pelemene Propiedades",
+      "agency_name": "Pelemene Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/pelemene-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/134911666_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9676_Pelemene%20Propiedades/PELEMENE.png",
+        "https://static.tokkobroker.com/pictures/8650776_38491509169721305399311385091449751012672254242384715987867719668850000369073.jpg",
+        "https://static.tokkobroker.com/pictures/8650776_86833820278703734036784178722198662561687006109843561233561356041573965249.jpg",
+        "https://static.tokkobroker.com/pictures/8650776_21489146830918315799678257331460479820024051597085833055199625917426910795932.jpg"
+      ],
+      "first_seen_at": "2026-12-23T07:52:22.564219+00:00"
     },
     {
       "url": "https://soriapropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/10644180",
