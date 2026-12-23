@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T13:45:51.868776+00:00",
+  "updated_at": "2026-12-23T14:38:35.020874+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 331,
-    "property_pages_checked": 4656,
+    "agencies_responded": 332,
+    "property_pages_checked": 4667,
     "matches_found": 221
   },
   "agencies": [
@@ -1373,8 +1373,8 @@
       "name": "Grasso Inmobiliaria",
       "website": "https://www.grassoinmobiliaria.com.ar/",
       "platform": "sitemap",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 9,
       "matches": 0
     },
     {
@@ -2014,7 +2014,7 @@
       "website": "https://latinipropiedades.com.ar/",
       "platform": "wordpress",
       "status": "ok",
-      "checked": 1,
+      "checked": 3,
       "matches": 0
     },
     {
