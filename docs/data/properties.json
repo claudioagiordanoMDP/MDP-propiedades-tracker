@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:36:40.260146+00:00",
+  "updated_at": "2026-12-23T10:34:27.675602+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 296,
-    "property_pages_checked": 4219,
-    "matches_found": 215
+    "agencies_responded": 297,
+    "property_pages_checked": 4241,
+    "matches_found": 217
   },
   "properties": [
     {
@@ -526,6 +526,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_464710_6848178_4.jpeg"
       ],
       "first_seen_at": "2026-12-22T14:36:12.406960+00:00"
+    },
+    {
+      "url": "https://www.santosinmuebles.com/p/9478965-Casa-en-Venta-en-Estrada-Antonio-Alice--al-6800",
+      "title": "Santos Inmuebles - Casa en Venta en Estrada - Antonio Alice  al 6800",
+      "property_type": "Casa",
+      "price_usd": 95000,
+      "address": "Antonio Alice al 6800",
+      "bedrooms": 7,
+      "garages": 1,
+      "built_area_m2": 236,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Santos Propiedades",
+      "agency_name": "Santos Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047_og.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_30789646987872917588148959804605880746134218765670267915653825940909365907047.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_46121158632663834402200679661063940812893066075045159102578244728038129669875.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_63957340444162809469903622226145351924470634324399241016461588956635995740355.jpg",
+        "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
+      ],
+      "first_seen_at": "2026-12-23T10:34:27.675602+00:00"
     },
     {
       "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
@@ -3611,6 +3634,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-21T04:46:35.279675+00:00"
+    },
+    {
+      "url": "https://www.santosinmuebles.com/p/7324416-Casa-en-Venta-en-Parque-Luro-Chaco-0",
+      "title": "Santos Inmuebles - Casa en Venta en Parque Luro - Chaco 0",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Chaco 0",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 200,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Santos Propiedades",
+      "agency_name": "Santos Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/santos-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/107631166_og.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_15198838254615925884939550349876487538592501935078667523860928678438949422251.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_95206995361657837006788178473489035434823644333746305817577333272732847646304.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_103800178749763161917337633045270497727079350090654840592008328314568956358558.jpg",
+        "https://static.tokkobroker.com/pictures/7324416_29581128597062757815857931862305675021059760587609365488309912184050050334372.jpg"
+      ],
+      "first_seen_at": "2026-12-23T10:34:27.675602+00:00"
     },
     {
       "url": "https://www.walterburga.com.ar/casa---chalet-venta-caisamar_468666_propiedad-inmobiliaria.html",
