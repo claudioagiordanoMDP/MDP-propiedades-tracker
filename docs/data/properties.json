@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T07:53:19.451420+00:00",
+  "updated_at": "2026-12-24T08:42:14.633482+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 289,
-    "property_pages_checked": 4035,
-    "matches_found": 203
+    "agencies_responded": 301,
+    "property_pages_checked": 4229,
+    "matches_found": 202
   },
   "properties": [
     {
@@ -3429,29 +3429,6 @@
         "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
       ],
       "first_seen_at": "2026-12-24T05:37:11.721024+00:00"
-    },
-    {
-      "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
-      "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
-      "property_type": "Casa",
-      "price_usd": 140000,
-      "address": "Falkner al 6700",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 137,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Goncebate Loscalzo Negocios Inmobiliarios",
-      "agency_name": "Goncebate Loscalzo Negocios Inmobiliarios",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/goncebate-loscalzo-negocios-inmobiliarios-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779_og.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_97572032917286767643555950884780811852222141462251307107944499902290708565695.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_59562620172908904741853664349784098973055634922297512402325600089207271648418.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_38526602220138885804776003484374561055401149198470456671150569624765591312827.jpg"
-      ],
-      "first_seen_at": "2026-12-24T07:53:19.451420+00:00"
     },
     {
       "url": "https://www.inmobiliariacaiani.com.ar/casa---chalet-venta-pompeya_471244_propiedad-inmobiliaria.html",
