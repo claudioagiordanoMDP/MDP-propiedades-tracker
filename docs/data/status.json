@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T14:34:59.628295+00:00",
+  "updated_at": "2026-12-24T15:32:26.992604+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 308,
-    "property_pages_checked": 4362,
+    "agencies_responded": 296,
+    "property_pages_checked": 4236,
     "matches_found": 205
   },
   "agencies": [
@@ -365,8 +365,8 @@
       "name": "BIANCHIVENDE",
       "website": "https://bianchivende.com/",
       "platform": "sitemap",
-      "status": "ok",
-      "checked": 8,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -973,8 +973,8 @@
       "name": "Espatolero y Lorenzo Desarrollos - Inmobiliaria",
       "website": "http://www.espatoleroylorenzo.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 3,
       "matches": 0
     },
     {
@@ -1365,16 +1365,16 @@
       "name": "Grande Propiedades",
       "website": "https://grandepropiedades.com/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
       "name": "Grasso Inmobiliaria",
       "website": "https://www.grassoinmobiliaria.com.ar/",
       "platform": "sitemap",
-      "status": "ok",
-      "checked": 9,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -1397,8 +1397,8 @@
       "name": "Grupo Garcia S.R.L",
       "website": "https://www.garciapropiedades.com.ar/",
       "platform": "xintel",
-      "status": "ok",
-      "checked": 7,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -1429,8 +1429,8 @@
       "name": "Gustavo Teruel Inmobiliaria",
       "website": "https://gustavoteruel.com/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 6,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -1613,8 +1613,8 @@
       "name": "Inmobiliaria del Cabo",
       "website": "https://inmobiliariadelcabo.com.ar/",
       "platform": "sitemap",
-      "status": "ok",
-      "checked": 1,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -1797,8 +1797,8 @@
       "name": "Inmobiliaria Robles Casas & Campos Mar del Plata",
       "website": "https://roblescasascampos.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -1957,8 +1957,8 @@
       "name": "Knez",
       "website": "https://knez.com.ar/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 1,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -2485,8 +2485,8 @@
       "name": "NESCA propiedades",
       "website": "https://nescapropiedades.com/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 17,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -2773,8 +2773,8 @@
       "name": "Potente Propiedades",
       "website": "https://potentepropiedades.com/",
       "platform": "sitemap",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -2973,8 +2973,8 @@
       "name": "Sandra allende",
       "website": "https://inmobiliariassandraallende.com.ar/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 6,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -3110,7 +3110,7 @@
       "website": "http://www.xn--estudiososarodrguez-z1b.com.ar/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 8,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3197,16 +3197,16 @@
       "name": "Tomasini Bienes Raices",
       "website": "https://tomasinibienesraices.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
       "name": "Tormes Propiedades",
       "website": "https://www.tormespropiedades.com/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 12,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
