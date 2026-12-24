@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T23:24:52.432706+00:00",
+  "updated_at": "2026-12-24T00:24:10.855476+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,7 +41,7 @@
     "agencies_with_website": 430,
     "agencies_scanned": 430,
     "agencies_responded": 332,
-    "property_pages_checked": 4667,
+    "property_pages_checked": 4668,
     "matches_found": 232
   },
   "properties": [
@@ -3714,7 +3714,7 @@
       "property_type": "Chalet",
       "price_usd": 139000,
       "address": "Chaco 3191, Pinos de Anchorena",
-      "bedrooms": 4,
+      "bedrooms": 2,
       "garages": 2,
       "built_area_m2": 200,
       "has_patio": true,

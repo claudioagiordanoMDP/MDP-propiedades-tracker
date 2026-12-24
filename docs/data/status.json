@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-23T23:24:52.432706+00:00",
+  "updated_at": "2026-12-24T00:24:10.855476+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
     "agencies_responded": 332,
-    "property_pages_checked": 4667,
+    "property_pages_checked": 4668,
     "matches_found": 232
   },
   "agencies": [
@@ -2198,7 +2198,7 @@
       "website": "http://www.escobedopropiedades.com/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 17,
+      "checked": 18,
       "matches": 1
     },
     {
