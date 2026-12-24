@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T00:24:10.855476+00:00",
+  "updated_at": "2026-12-24T01:49:47.973131+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 332,
-    "property_pages_checked": 4668,
-    "matches_found": 232
+    "agencies_responded": 305,
+    "property_pages_checked": 4388,
+    "matches_found": 233
   },
   "properties": [
     {
@@ -4119,6 +4119,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250281/medium/img_473880_1553857_3.jpg"
       ],
       "first_seen_at": "2026-12-22T01:50:02.415994+00:00"
+    },
+    {
+      "url": "https://www.celestetorres.com/ph-venta-primera-junta_473175_propiedad-inmobiliaria.html",
+      "title": "PH en Venta en Primera Junta",
+      "property_type": "PH",
+      "price_usd": 145000,
+      "address": "Saavedra 2445, Primera Junta",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 94,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Celeste Torres Negocios Inmobiliarios",
+      "agency_name": "Celeste Torres Negocios Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/celeste-torres-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_473175_4538675_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/img_473175_4538675_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_473175_2542520_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_473175_8952686_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250358/medium/img_473175_5777174_3.jpg"
+      ],
+      "first_seen_at": "2026-12-24T01:49:47.973131+00:00"
     },
     {
       "url": "https://gama-inmobiliaria.com.ar/propiedades/ph/venta/Argentina-Costa+Atlantica-Mar+Del+Plata",
