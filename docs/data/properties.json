@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T23:26:46.611146+00:00",
+  "updated_at": "2026-12-25T00:24:54.089951+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 300,
-    "property_pages_checked": 4322,
-    "matches_found": 211
+    "agencies_responded": 331,
+    "property_pages_checked": 4658,
+    "matches_found": 216
   },
   "properties": [
     {
@@ -388,6 +388,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474152_zp_3.jpg"
       ],
       "first_seen_at": "2026-12-22T01:50:02.415994+00:00"
+    },
+    {
+      "url": "https://www.diegogreco.com.ar/p/8063029-Casa-en-Venta-en-Villa-Primera-México-al-800",
+      "title": "Diego Greco Inmobiliaria - Casa en Venta en Villa Primera - México al 800",
+      "property_type": "Casa",
+      "price_usd": 94900,
+      "address": "Diego Greco Inmobiliaria - Casa en Venta en Villa Primera - México al 800",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 144,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Diego Greco Inmobiliaria",
+      "agency_name": "Diego Greco Inmobiliaria",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/8063029_105312911989582592913025006981398678353385100977585568521423595951135754350552_og.jpg",
+        "https://static.tokkobroker.com/pictures/8063029_105312911989582592913025006981398678353385100977585568521423595951135754350552.jpg",
+        "https://static.tokkobroker.com/pictures/8063029_10226799345778920814259267959866731632665856594064123443297970692138376096486.jpg",
+        "https://static.tokkobroker.com/pictures/8063029_53869072577033132905224557042669467264253187588966709956429239883291294740637.jpg",
+        "https://static.tokkobroker.com/pictures/8063029_74935556102348974017361321547108709567522130030472342115137977559352835870710.jpg"
+      ],
+      "first_seen_at": "2026-12-25T00:24:54.089951+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/ph-venta-centro_472842_propiedad-inmobiliaria.html",
@@ -824,6 +847,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_465004_2934428_4.jpeg"
       ],
       "first_seen_at": "2026-12-21T04:46:35.279675+00:00"
+    },
+    {
+      "url": "https://www.diegogreco.com.ar/p/2140381-Casa-en-Venta-en-Puerto-Vertiz-y-Triunvirato",
+      "title": "Diego Greco Inmobiliaria - Casa en Venta en Puerto - Vertiz y Triunvirato",
+      "property_type": "Casa",
+      "price_usd": 99000,
+      "address": "Diego Greco Inmobiliaria - Casa en Venta en Puerto - Vertiz y Triunvirato",
+      "bedrooms": 5,
+      "garages": 2,
+      "built_area_m2": 168,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Diego Greco Inmobiliaria",
+      "agency_name": "Diego Greco Inmobiliaria",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/2140381_49102119629728598890620492776960984912760543526424063882930131025335155703735_og.jpg",
+        "https://static.tokkobroker.com/pictures/2140381_49102119629728598890620492776960984912760543526424063882930131025335155703735.jpg",
+        "https://static.tokkobroker.com/pictures/2140381_56223782978521586979494087200736146146813405909154258518551531136165994663187.jpg",
+        "https://static.tokkobroker.com/pictures/74234408727744974858757122998831923859555264005997628909161636441190797868908.jpg",
+        "https://static.tokkobroker.com/pictures/2140381_73271571099157518585570195411107962001930596444039795447014130857655145913312.jpg"
+      ],
+      "first_seen_at": "2026-12-25T00:24:54.089951+00:00"
     },
     {
       "url": "https://inmobiliaria-leo.com.ar/chalet-venta-punta-mogotes-mar-del-plata/9044526",
@@ -3551,6 +3597,29 @@
       "first_seen_at": "2026-12-24T18:23:59.082461+00:00"
     },
     {
+      "url": "https://www.diegogreco.com.ar/p/6965934-Casa-en-Venta-en-Colinas-de-Peralta-Ramos-Acha--al-3000",
+      "title": "Diego Greco Inmobiliaria - Casa en Venta en Colinas de Peralta Ramos - Acha  al 3000",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Diego Greco Inmobiliaria - Casa en Venta en Colinas de Peralta Ramos - Acha al 3000",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 208,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Diego Greco Inmobiliaria",
+      "agency_name": "Diego Greco Inmobiliaria",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/100244063_og.jpg",
+        "https://static.tokkobroker.com/pictures/6965934_58670129554078486789946710736129009240519649026424649381589402957011316318678.jpg",
+        "https://static.tokkobroker.com/pictures/6965934_20151467638692373840537832383492078141870798568518862973040184221676815979290.jpg",
+        "https://static.tokkobroker.com/pictures/6965934_2514913732161783972607636386728587665184897968579536958796196750520768122415.jpg",
+        "https://static.tokkobroker.com/pictures/6965934_98484655000529532329842811345996699968956926498325906967129530296227236783466.jpg"
+      ],
+      "first_seen_at": "2026-12-25T00:24:54.089951+00:00"
+    },
+    {
       "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
       "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
       "property_type": "Casa",
@@ -4192,6 +4261,29 @@
       "first_seen_at": "2026-12-23T04:37:43.272177+00:00"
     },
     {
+      "url": "https://www.valencia.com.ar/p/7316980-Casa-en-Venta-en-Caisamar-Benito-Juárez--y-Zaccagnini",
+      "title": "Valencia Consultores Inmobiliarios - Casa en Venta en Caisamar - Benito Juárez  y Zaccagnini",
+      "property_type": "Casa",
+      "price_usd": 150000,
+      "address": "Benito Juárez y Zaccagnini",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 159,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Valencia Propiedades",
+      "agency_name": "Valencia Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/108087064_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/787_Valencia%20Consultores%20Inmobiliarios/JPG%203.jpg",
+        "https://static.tokkobroker.com/pictures/7316980_44545058222067502966211839758854654588560586681981219741750362663835193016537.jpg",
+        "https://static.tokkobroker.com/pictures/7316980_72361060638341350574986937490567859366607553939325949619019731633794915829640.jpg",
+        "https://static.tokkobroker.com/pictures/7316980_87374957352645651335342907309362930683417416079396061158613690817942310581606.jpg"
+      ],
+      "first_seen_at": "2026-12-25T00:24:54.089951+00:00"
+    },
+    {
       "url": "https://www.vigo.com.ar/propiedades/chalet-3-ambientes-punta-mogotes",
       "title": "Casa de 3 ambientes con cochera a pocas cuadras del mar en Punta Mogotes",
       "property_type": "Chalet",
@@ -4579,6 +4671,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
       ],
       "first_seen_at": "2026-12-22T01:50:02.415994+00:00"
+    },
+    {
+      "url": "https://www.diegogreco.com.ar/p/7856716-Casa-en-Venta-en-Caisamar-Avda.-Estrada-al-5900",
+      "title": "Diego Greco Inmobiliaria - Casa en Venta en Caisamar - Avda. Estrada al 5900",
+      "property_type": "Casa",
+      "price_usd": 159900,
+      "address": "Diego Greco Inmobiliaria - Casa en Venta en Caisamar - Avda. Estrada al 5900",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 187,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Diego Greco Inmobiliaria",
+      "agency_name": "Diego Greco Inmobiliaria",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/119204482_og.jpg",
+        "https://static.tokkobroker.com/pictures/7856716_113050864296755476753634034352840451120169333938533013394685446985954097478027.jpg",
+        "https://static.tokkobroker.com/pictures/7856716_71866200044049740778461212441026826849211607092440702918343243394612817532207.jpg",
+        "https://static.tokkobroker.com/pictures/7856716_110908704532375742644137278787784936624489525603240017754439000739332747760199.jpg",
+        "https://static.tokkobroker.com/pictures/7856716_60182349205810273404432490979087868961618354265791589582011155160708506835671.jpg"
+      ],
+      "first_seen_at": "2026-12-25T00:24:54.089951+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/casa---chalet-venta-punta-mogotes_471259_propiedad-inmobiliaria.html",
