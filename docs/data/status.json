@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T22:26:30.635377+00:00",
+  "updated_at": "2026-12-25T23:21:09.456988+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 321,
-    "property_pages_checked": 4473,
-    "matches_found": 223
+    "agencies_responded": 331,
+    "property_pages_checked": 4658,
+    "matches_found": 226
   },
   "agencies": [
     {
@@ -1630,7 +1630,7 @@
       "website": "http://dienerinmobiliaria.com/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 11,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1653,8 +1653,8 @@
       "name": "Inmobiliaria Groppo",
       "website": "https://www.groppoinmobiliaria.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2198,7 +2198,7 @@
       "website": "http://www.escobedopropiedades.com/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 18,
+      "checked": 17,
       "matches": 1
     },
     {
@@ -2941,8 +2941,8 @@
       "name": "RUSSILLO INMOBILIARIA",
       "website": "http://www.russilloinmobiliaria.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2957,8 +2957,8 @@
       "name": "Saggese Nexo Inmobiliario",
       "website": "http://www.saggesepropiedades.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2981,9 +2981,9 @@
       "name": "Santos Propiedades",
       "website": "https://www.santosinmuebles.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
-      "matches": 0
+      "status": "ok",
+      "checked": 18,
+      "matches": 2
     },
     {
       "name": "Sanz y Ordoqui Propiedades - Inmobiliaria Mar del Plata",
@@ -3109,8 +3109,8 @@
       "name": "Sosa Rodríguez Estudio Inmobiliario",
       "website": "http://www.xn--estudiososarodrguez-z1b.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3125,9 +3125,9 @@
       "name": "Stati Propiedades",
       "website": "https://www.statipropiedades.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
-      "matches": 0
+      "status": "ok",
+      "checked": 18,
+      "matches": 1
     },
     {
       "name": "Suarez Propiedades",
@@ -3197,16 +3197,16 @@
       "name": "Tomasini Bienes Raices",
       "website": "https://tomasinibienesraices.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
       "name": "Tormes Propiedades",
       "website": "https://www.tormespropiedades.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 17,
       "matches": 0
     },
     {
@@ -3285,9 +3285,9 @@
       "name": "Valencia Consultores Inmobiliarios",
       "website": "http://www.valencia.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
-      "matches": 0
+      "status": "ok",
+      "checked": 18,
+      "matches": 1
     },
     {
       "name": "Valencia Propiedades",
@@ -3301,8 +3301,8 @@
       "name": "VAN GOOL Bienes Raices",
       "website": "http://www.vangool.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
