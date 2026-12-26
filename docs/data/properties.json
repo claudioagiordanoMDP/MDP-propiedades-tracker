@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:41:17.205287+00:00",
+  "updated_at": "2026-12-26T08:29:08.235829+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 302,
-    "property_pages_checked": 4264,
-    "matches_found": 199
+    "agencies_responded": 319,
+    "property_pages_checked": 4456,
+    "matches_found": 204
   },
   "properties": [
     {
@@ -228,6 +228,29 @@
         "https://static.tokkobroker.com/pictures/6756546_110607036885427043425767835645751772065628436328882164357844554186478391854662.jpg"
       ],
       "first_seen_at": "2026-12-25T22:26:30.635377+00:00"
+    },
+    {
+      "url": "https://www.gonzalezpropiedades.com/p/7923652-Casa-en-Venta-en-Los-Pinares-VALENCIA--al-6900",
+      "title": "Gonzalez Propiedades - Casa en Venta en Los Pinares - VALENCIA  al 6900",
+      "property_type": "Casa",
+      "price_usd": 92000,
+      "address": "VALENCIA al 6900",
+      "bedrooms": 3,
+      "garages": 3,
+      "built_area_m2": 280,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Federico Gonzalez Propiedades",
+      "agency_name": "Federico Gonzalez Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/federico-gonzalez-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/pictures/7923652_81576157758494748527077036406313604789320309426666958755709664944871631386401.jpg",
+        "https://static.tokkobroker.com/pictures/7923652_92701322896687073654656678625692226951202310333039711932872718990238906766181.jpg",
+        "https://static.tokkobroker.com/pictures/7923652_104746578068781178720264415212605682064451776992170153787043460583088123952808.jpg",
+        "https://static.tokkobroker.com/pictures/7923652_13905382728986581160737276707776013732343042192993256026292990847516947823628.jpg",
+        "https://static.tokkobroker.com/pictures/7923652_99426371786280696431378507590943013726367075929579918556849917591231651843368.jpg"
+      ],
+      "first_seen_at": "2026-12-26T08:29:08.235829+00:00"
     },
     {
       "url": "https://www.homes-land.com.ar/casa---chalet-venta-los-pinares_466541_propiedad-inmobiliaria.html",
@@ -3271,6 +3294,29 @@
       "first_seen_at": "2026-12-25T18:25:40.217844+00:00"
     },
     {
+      "url": "https://www.chbpropiedades.com.ar/p/14538653-Casa-en-Venta-en-Villa-Primera-Importante-propiedad-en-Block---Marconi-esq.-Brandsen",
+      "title": "Cherú Baliña Propiedades - Casa en Venta en Villa Primera - Importante propiedad en Block - Marconi esq. Brandsen",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Importante propiedad en Block - Marconi esq. Brandsen",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 260,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cheru - Baliña Propiedades",
+      "agency_name": "Cheru - Baliña Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/cheru-balina-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040_og.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_3329157897567100466191280923474353712104122973070560336038548654554672333040.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_54507536790885966087026712904468745742955795415924487385428241998846154047022.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_11681155994071814812334880358749044661203105638109149744158607353076491781503.jpg",
+        "https://static.tokkobroker.com/pictures/14538653_115016550835546707385962544030496499201524279463341889165188703492812939150956.jpg"
+      ],
+      "first_seen_at": "2026-12-26T08:29:08.235829+00:00"
+    },
+    {
       "url": "https://www.diegogreco.com.ar/p/6965934-Casa-en-Venta-en-Colinas-de-Peralta-Ramos-Acha--al-3000",
       "title": "Diego Greco Inmobiliaria - Casa en Venta en Colinas de Peralta Ramos - Acha  al 3000",
       "property_type": "Casa",
@@ -3821,6 +3867,29 @@
       "first_seen_at": "2026-12-21T16:16:34.736708+00:00"
     },
     {
+      "url": "http://www.degennaropropiedades.com/p/7067013-Casa-en-Venta-en-Mar-Del-Plata-Guemes-al-4600",
+      "title": "De Gennaro propiedades - Casa en Venta en Mar Del Plata - Guemes al 4600",
+      "property_type": "Casa",
+      "price_usd": 150000,
+      "address": "Guemes al 4600",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 127,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "De Gennaro Propiedades",
+      "agency_name": "De Gennaro Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/de-gennaro-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/101893080_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9061_De%20Gennaro%20propiedades/7f275d58-4c2f-45f2-acba-aa88493b9fe5.png",
+        "https://static.tokkobroker.com/pictures/7067013_7439072161803699040045118312201936511390266778194700316657601859150117591137.jpg",
+        "https://static.tokkobroker.com/pictures/7067013_59902698624275330194107390890920210139401475899603784858097850449245486002727.jpg",
+        "https://static.tokkobroker.com/pictures/7067013_58864934125310215013798819104672416876326776848687397620894708361307311359637.jpg"
+      ],
+      "first_seen_at": "2026-12-26T08:29:08.235829+00:00"
+    },
+    {
       "url": "https://www.eduardociriza.com/inmueble-en-block-venta-centro_476542_propiedad-inmobiliaria.html",
       "title": "Inmueble en block en Venta en Centro",
       "property_type": "Duplex",
@@ -4163,6 +4232,52 @@
       "first_seen_at": "2026-12-22T01:50:02.415994+00:00"
     },
     {
+      "url": "http://www.depedropropiedades.com/p/11169683-Casa-en-Venta-en-Los-Pinares-Daireaux-al-200",
+      "title": "De Pedro Propiedades - Casa en Venta en Los Pinares - Daireaux al 200",
+      "property_type": "Casa",
+      "price_usd": 155000,
+      "address": "Daireaux al 200",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 180,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "De Pedro Propiedades Reg.3560",
+      "agency_name": "De Pedro Propiedades Reg.3560",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/de-pedro-propiedades-reg-3560-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/11169683_55308930924315154998434331922538198675873572714908725284794926642852406975344_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/8823_De%20Pedro%20Propiedades/IMG_5428.PNG",
+        "https://static.tokkobroker.com/pictures/11169683_55308930924315154998434331922538198675873572714908725284794926642852406975344.jpg",
+        "https://static.tokkobroker.com/pictures/11169683_63409726637650008584623866296164421834173218342946557281093525413142646227485.jpg",
+        "https://static.tokkobroker.com/pictures/11169683_10222643504249384531803299892045707478940832110573001647934043563232405428556.jpg"
+      ],
+      "first_seen_at": "2026-12-26T08:29:08.235829+00:00"
+    },
+    {
+      "url": "https://www.fernandobressi.com/p/7833695-Casa-en-Venta-en-Villa-Primera-Uruguay-al-1200",
+      "title": "Fernando Bressi Estudio Inmobiliario - Casa en Venta en Villa Primera - Uruguay al 1200",
+      "property_type": "Casa",
+      "price_usd": 155000,
+      "address": "Uruguay al 1200",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 209,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Fernando Bressi Estudio Inmobiliario",
+      "agency_name": "Fernando Bressi Estudio Inmobiliario",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/fernando-bressi-estudio-inmobiliario-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7833695_113802767304816411080275433499853141223706351299961874128889086916991442407644_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/12039_Fernando%20Bressi%20Estudio%20Inmobiliario/Screenshot_20240618-201158.png",
+        "https://static.tokkobroker.com/pictures/7833695_113802767304816411080275433499853141223706351299961874128889086916991442407644.jpg",
+        "https://static.tokkobroker.com/pictures/7833695_104496205000925696445498565961218642051632112017001527524842090264001184935537.jpg",
+        "https://static.tokkobroker.com/pictures/7833695_49858682961125828332053644143457680420538705556814003889803401782624398936343.jpg"
+      ],
+      "first_seen_at": "2026-12-26T08:29:08.235829+00:00"
+    },
+    {
       "url": "https://www.maccionepropiedades.com.ar/casa---chalet-venta-san-jose_458474_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en San José",
       "property_type": "Chalet",
@@ -4392,6 +4507,29 @@
       "first_seen_at": "2026-12-26T07:41:17.205287+00:00"
     },
     {
+      "url": "https://www.gonzalezpropiedades.com/p/7873050-PH-en-Venta-en-Barrio-Zacagnini-Alfonsina-Storni--al-4900",
+      "title": "Gonzalez Propiedades - PH en Venta en Barrio Zacagnini - Alfonsina Storni  al 4900",
+      "property_type": "PH",
+      "price_usd": 160000,
+      "address": "Alfonsina Storni al 4900",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 120,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Federico Gonzalez Propiedades",
+      "agency_name": "Federico Gonzalez Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/federico-gonzalez-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/pictures/7873050_67954131303926667424531319040456991573152820023564770724803903359005431500009.jpg",
+        "https://static.tokkobroker.com/pictures/7873050_92109634158197548024909885069079235829414521444088995443477808664061653690100.jpg",
+        "https://static.tokkobroker.com/pictures/7873050_12387517854607196737312168575445011051539909591544450708534455944297863662750.jpg",
+        "https://static.tokkobroker.com/pictures/7873050_24599274802731466242920586615130399635394218082357518815201720077467912149616.jpg",
+        "https://static.tokkobroker.com/pictures/7873050_87757386965473401806286363907023219804562953333507288147765113979601061822816.jpg"
+      ],
+      "first_seen_at": "2026-12-26T08:29:08.235829+00:00"
+    },
+    {
       "url": "https://www.dantepropiedades.com/casa---chalet-venta-la-caleta_475557_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en La Caleta",
       "property_type": "Chalet",
@@ -4526,29 +4664,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/img_461368_7560944_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/img_461368_2434968_4.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250196/medium/img_461368_3437534_4.jpg"
-      ],
-      "first_seen_at": "2026-12-26T07:41:17.205287+00:00"
-    },
-    {
-      "url": "http://www.escobedopropiedades.com/p/7896450-PH-en-Venta-en-Barrio-Zacagnini-Alfonsina-Storni-al-4900",
-      "title": "Marcelo Escobedo Propiedades - PH en Venta en Barrio Zacagnini - Alfonsina Storni al 4900",
-      "property_type": "PH",
-      "price_usd": 160000,
-      "address": "Alfonsina Storni al 4900",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 108,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Marcelo Escobedo Propiedades (Reg. 3747)",
-      "agency_name": "Marcelo Escobedo Propiedades (Reg. 3747)",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/marcelo-escobedo-propiedades-reg-3747-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/pictures/7896450_3796748167353573550314697310651277310069024395375954103257794787827417099912.jpg",
-        "https://static.tokkobroker.com/tfw_images/9587_Marcelo%20Escobedo%20Propiedades/marcelo%20escobedo%20estampa.jpg",
-        "https://static.tokkobroker.com/pictures/7896450_89236872814581718570730833627008012728236830539273047649087710549519585150772.jpg",
-        "https://static.tokkobroker.com/pictures/7896450_111944720993943654612547276275301411733249648612362616776951771422377673519299.jpg",
-        "https://static.tokkobroker.com/pictures/7896450_10386142275453260109458389105528852038387173481536229035135432119705923564403.jpg"
       ],
       "first_seen_at": "2026-12-26T07:41:17.205287+00:00"
     },
