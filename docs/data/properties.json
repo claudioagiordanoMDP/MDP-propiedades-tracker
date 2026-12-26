@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:18:47.642785+00:00",
+  "updated_at": "2026-12-26T16:19:38.126727+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 331,
-    "property_pages_checked": 4659,
-    "matches_found": 209
+    "agencies_responded": 329,
+    "property_pages_checked": 4646,
+    "matches_found": 208
   },
   "properties": [
     {
@@ -2486,29 +2486,6 @@
       "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gmc-propiedades-mar-del-plata/",
       "photos": [
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_468086_4235425_3.jfif"
-      ],
-      "first_seen_at": "2026-12-21T04:46:35.279675+00:00"
-    },
-    {
-      "url": "https://www.dantepropiedades.com/duplex-venta-los-pinares_474325_propiedad-inmobiliaria.html",
-      "title": "Dúplex en Venta en Los Pinares",
-      "property_type": "Duplex",
-      "price_usd": 128000,
-      "address": "Rejon 6335, Los Pinares",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 90,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Inmobiliaria Dante",
-      "agency_name": "Inmobiliaria Dante",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-dante-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_474325_808246_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/img_474325_808246_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_474325_2326060_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_474325_2608923_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250032/medium/img_474325_4719429_3.jpg"
       ],
       "first_seen_at": "2026-12-21T04:46:35.279675+00:00"
     },
