@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:35:41.605364+00:00",
+  "updated_at": "2026-12-27T14:21:13.170312+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 331,
-    "property_pages_checked": 4660,
-    "matches_found": 219
+    "agencies_responded": 330,
+    "property_pages_checked": 4654,
+    "matches_found": 218
   },
   "properties": [
     {
@@ -2243,25 +2243,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250282/medium/img_463967_2080105_4.jpg"
       ],
       "first_seen_at": "2026-12-27T09:23:25.938077+00:00"
-    },
-    {
-      "url": "https://soriapropiedades.com.ar/s/ventas",
-      "title": "Soria  Propiedades",
-      "property_type": "Duplex",
-      "price_usd": 124900,
-      "address": "Argentina",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 110,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "SORIA PROPIEDADES",
-      "agency_name": "SORIA PROPIEDADES",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/soria-propiedades-mar-del-plata/",
-      "photos": [
-        "https://images.wasi.co/empresas/b20251218022953.png"
-      ],
-      "first_seen_at": "2026-12-27T13:35:41.605364+00:00"
     },
     {
       "url": "https://www.acamporayasoc.com/casa---chalet-venta-caisamar_450282_propiedad-inmobiliaria.html",
