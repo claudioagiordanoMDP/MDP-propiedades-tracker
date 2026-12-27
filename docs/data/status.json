@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T10:22:38.384758+00:00",
+  "updated_at": "2026-12-27T11:26:04.661741+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 326,
-    "property_pages_checked": 4579,
+    "agencies_responded": 331,
+    "property_pages_checked": 4660,
     "matches_found": 217
   },
   "agencies": [
@@ -1326,7 +1326,7 @@
       "website": "http://www.goncebateloscalzo.com/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 15,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1493,8 +1493,8 @@
       "name": "Iciar Propiedades",
       "website": "http://iciarpropiedades.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1525,8 +1525,8 @@
       "name": "Inmobiliaria Berengeno",
       "website": "http://www.berengeno.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1565,8 +1565,8 @@
       "name": "Inmobiliaria Colantonio y San Martín",
       "website": "http://www.colantoniosanmartin.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 16,
       "matches": 0
     },
     {
@@ -1629,8 +1629,8 @@
       "name": "Inmobiliaria Diener Contreras",
       "website": "http://dienerinmobiliaria.com/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -1654,7 +1654,7 @@
       "website": "https://www.groppoinmobiliaria.com/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 12,
+      "checked": 18,
       "matches": 0
     },
     {
@@ -2149,8 +2149,8 @@
       "name": "Macaya Administración y Negocios Inmobiliarios",
       "website": "https://inmobiliariamacaya.com/",
       "platform": "wordpress",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 2,
       "matches": 0
     },
     {
