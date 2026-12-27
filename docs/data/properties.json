@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:15:57.996365+00:00",
+  "updated_at": "2026-12-27T00:19:03.459175+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 328,
-    "property_pages_checked": 4646,
-    "matches_found": 228
+    "agencies_responded": 327,
+    "property_pages_checked": 4604,
+    "matches_found": 227
   },
   "properties": [
     {
@@ -4368,29 +4368,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250316/medium/424924_8863881_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjExMDkyODEzMDIyNDg0NjAyMDkzNy5qcGVnIiwiZ.jpg"
       ],
       "first_seen_at": "2026-12-26T21:18:33.159592+00:00"
-    },
-    {
-      "url": "http://www.pelemenepropiedades.com/p/8650776-Casa-en-Venta-en-Los-Pinares-Strobel-al-6300",
-      "title": "Pelemene Propiedades - Casa en Venta en Los Pinares - Strobel al 6300 Prueba WhatsApp",
-      "property_type": "Casa",
-      "price_usd": 150000,
-      "address": "Strobel al 6300",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 160,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Pelemene Propiedades",
-      "agency_name": "Pelemene Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/pelemene-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/134911666_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9676_Pelemene%20Propiedades/PELEMENE.png",
-        "https://static.tokkobroker.com/pictures/8650776_38491509169721305399311385091449751012672254242384715987867719668850000369073.jpg",
-        "https://static.tokkobroker.com/pictures/8650776_86833820278703734036784178722198662561687006109843561233561356041573965249.jpg",
-        "https://static.tokkobroker.com/pictures/8650776_21489146830918315799678257331460479820024051597085833055199625917426910795932.jpg"
-      ],
-      "first_seen_at": "2026-12-26T12:22:45.629971+00:00"
     },
     {
       "url": "https://soriapropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/10644180",
