@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T03:41:11.081858+00:00",
+  "updated_at": "2026-12-28T04:52:23.505027+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 331,
-    "property_pages_checked": 4635,
+    "agencies_responded": 332,
+    "property_pages_checked": 4670,
     "matches_found": 221
   },
   "agencies": [
@@ -3206,7 +3206,7 @@
       "website": "https://www.tormespropiedades.com/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 12,
+      "checked": 17,
       "matches": 0
     },
     {
@@ -3286,8 +3286,8 @@
       "website": "http://www.valencia.ar/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 6,
-      "matches": 0
+      "checked": 18,
+      "matches": 1
     },
     {
       "name": "Valencia Propiedades",
@@ -3301,8 +3301,8 @@
       "name": "VAN GOOL Bienes Raices",
       "website": "http://www.vangool.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
