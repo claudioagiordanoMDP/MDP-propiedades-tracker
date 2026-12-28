@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:31:51.784448+00:00",
+  "updated_at": "2026-12-28T18:28:24.132439+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,8 +41,8 @@
     "agencies_with_website": 430,
     "agencies_scanned": 430,
     "agencies_responded": 332,
-    "property_pages_checked": 4672,
-    "matches_found": 215
+    "property_pages_checked": 4664,
+    "matches_found": 216
   },
   "properties": [
     {
@@ -1142,29 +1142,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/442868_6465833_Vista .jpeg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250326/medium/img_477322_4065140_3.jpg",
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Content/Adm/imgs/colegioMartilleros.png"
-      ],
-      "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
-    },
-    {
-      "url": "https://www.depaolipropiedades.com.ar/casa---chalet-venta-peralta-ramos-oeste_474803_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Peralta Ramos Oeste",
-      "property_type": "Chalet",
-      "price_usd": 103000,
-      "address": "Irala 6150, Peralta Ramos Oeste",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 128,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "DePaoli Propiedades",
-      "agency_name": "DePaoli Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_9571017_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/img_474803_9571017_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_3131210_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_1867439_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250133/medium/img_474803_3182210_3.jpg"
       ],
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
     },
@@ -2587,6 +2564,29 @@
       "first_seen_at": "2026-12-26T20:16:00.806075+00:00"
     },
     {
+      "url": "https://www.cabrerapropiedades.com.ar/p/8083490-Casa-en-Venta-en-Banfield-Este-Rincon-653",
+      "title": "Cabrera Propiedades - Casa en Venta en Banfield Este - Rincon 653",
+      "property_type": "Casa",
+      "price_usd": 129000,
+      "address": "Rincon 653",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 130,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Cabrera Propiedades",
+      "agency_name": "Cabrera Propiedades",
+      "agency_ficha_url": null,
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/8083490_2709371271294117080988104815882533871075501744089165277350943489148522306684_og.jpg",
+        "https://static.tokkobroker.com/pictures/8083490_2709371271294117080988104815882533871075501744089165277350943489148522306684.jpg",
+        "https://static.tokkobroker.com/pictures/8083490_1058339141949906102457213430469613886183294025127308182388846649469843818032.jpg",
+        "https://static.tokkobroker.com/pictures/8083490_16715762252227816726374152844628387423743169849884113860036474832761338913408.jpg",
+        "https://static.tokkobroker.com/pictures/8083490_31993715818742922332071981283504991044955019339763407122122505611858051715935.jpg"
+      ],
+      "first_seen_at": "2026-12-28T18:28:24.132439+00:00"
+    },
+    {
       "url": "https://www.matiasrugerpropiedades.com/site/properties/604148/venta-duplex-3-ambientes-con-cochera-y-patio",
       "title": "Ruger Negocios Inmobiliarios Ruger Negocios Inmobiliarios",
       "property_type": "Duplex",
@@ -3457,6 +3457,29 @@
         "https://static.tokkobroker.com/pictures/6965934_98484655000529532329842811345996699968956926498325906967129530296227236783466.jpg"
       ],
       "first_seen_at": "2026-12-28T14:40:09.115340+00:00"
+    },
+    {
+      "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
+      "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
+      "property_type": "Casa",
+      "price_usd": 140000,
+      "address": "Falkner al 6700",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 137,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_name": "Goncebate Loscalzo Negocios Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/goncebate-loscalzo-negocios-inmobiliarios-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779_og.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_97572032917286767643555950884780811852222141462251307107944499902290708565695.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_59562620172908904741853664349784098973055634922297512402325600089207271648418.jpg",
+        "https://static.tokkobroker.com/w_pics/7995666_38526602220138885804776003484374561055401149198470456671150569624765591312827.jpg"
+      ],
+      "first_seen_at": "2026-12-28T18:28:24.132439+00:00"
     },
     {
       "url": "https://www.inmobiliariacaiani.com.ar/casa---chalet-venta-pompeya_471244_propiedad-inmobiliaria.html",
