@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:36:07.503147+00:00",
+  "updated_at": "2026-12-28T17:31:51.784448+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,8 +41,8 @@
     "agencies_with_website": 430,
     "agencies_scanned": 430,
     "agencies_responded": 332,
-    "property_pages_checked": 4665,
-    "matches_found": 216
+    "property_pages_checked": 4672,
+    "matches_found": 215
   },
   "properties": [
     {
@@ -1075,29 +1075,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250227/medium/img_462516_3420896_4.jpg"
       ],
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
-    },
-    {
-      "url": "https://www.nizzipropiedades.com/chalet-4-amb-apto-credito-santa-monica-ficha-niz2761",
-      "title": "Chalet 4 amb apto crédito Santa Mónica",
-      "property_type": "Chalet",
-      "price_usd": 100000,
-      "address": "Chalet 4 amb apto crédito Santa Mónica",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 107,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Nizzi Propiedades",
-      "agency_name": "Nizzi Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/nizzi-propiedades-mar-del-plata/",
-      "photos": [
-        "https://cdn.nizzipropiedades.com/propiedades/2759/Paso_4488-6997a6b9c2873.jpeg",
-        "https://www.nizzipropiedades.com/og/propiedad/2761",
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6b9c2873.jpeg",
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6b9d5e3b.jpeg",
-        "https://cdn.nizzipropiedades.com/thumbnails/propiedades/2759/Paso_4488-6997a6ba40069.jpeg"
-      ],
-      "first_seen_at": "2026-12-23T15:34:00.723258+00:00"
     },
     {
       "url": "https://www.salerno-propiedades.com.ar/ph-venta-san-carlos_400708_propiedad-inmobiliaria.html",
@@ -4233,7 +4210,7 @@
       "first_seen_at": "2026-12-23T04:37:43.272177+00:00"
     },
     {
-      "url": "https://www.valencia.com.ar/p/7316980-Casa-en-Venta-en-Caisamar-Benito-Juárez--y-Zaccagnini",
+      "url": "http://www.valencia.ar/p/7316980-Casa-en-Venta-en-Caisamar-Benito-Juárez--y-Zaccagnini",
       "title": "Valencia Consultores Inmobiliarios - Casa en Venta en Caisamar - Benito Juárez  y Zaccagnini",
       "property_type": "Casa",
       "price_usd": 150000,
@@ -4243,9 +4220,9 @@
       "built_area_m2": 159,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Valencia Propiedades",
-      "agency_name": "Valencia Propiedades",
-      "agency_ficha_url": null,
+      "seller": "Valencia Consultores Inmobiliarios",
+      "agency_name": "Valencia Consultores Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/valencia-consultores-inmobiliarios-mar-del-plata/",
       "photos": [
         "https://static.tokkobroker.com/sm_pics/108087064_og.jpg",
         "https://static.tokkobroker.com/tfw_images/787_Valencia%20Consultores%20Inmobiliarios/JPG%203.jpg",
@@ -4253,7 +4230,7 @@
         "https://static.tokkobroker.com/pictures/7316980_72361060638341350574986937490567859366607553939325949619019731633794915829640.jpg",
         "https://static.tokkobroker.com/pictures/7316980_87374957352645651335342907309362930683417416079396061158613690817942310581606.jpg"
       ],
-      "first_seen_at": "2026-12-28T16:36:07.503147+00:00"
+      "first_seen_at": "2026-12-28T17:31:51.784448+00:00"
     },
     {
       "url": "https://www.vigo.com.ar/propiedades/chalet-3-ambientes-punta-mogotes",
