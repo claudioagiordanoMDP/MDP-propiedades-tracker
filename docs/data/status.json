@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T17:31:19.214291+00:00",
+  "updated_at": "2026-12-29T18:28:41.585718+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 330,
-    "property_pages_checked": 4634,
+    "agencies_responded": 329,
+    "property_pages_checked": 4609,
     "matches_found": 227
   },
   "agencies": [
@@ -1966,7 +1966,7 @@
       "website": "https://www.kuhnpropiedades.com.ar/",
       "platform": "generic",
       "status": "ok",
-      "checked": 10,
+      "checked": 12,
       "matches": 1
     },
     {
@@ -3285,8 +3285,8 @@
       "name": "Valencia Consultores Inmobiliarios",
       "website": "http://www.valencia.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -3302,7 +3302,7 @@
       "website": "http://www.vangool.com.ar/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 18,
+      "checked": 9,
       "matches": 0
     },
     {
