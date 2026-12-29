@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:37:56.941997+00:00",
+  "updated_at": "2026-12-29T20:29:30.357824+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,8 +41,8 @@
     "agencies_with_website": 430,
     "agencies_scanned": 430,
     "agencies_responded": 331,
-    "property_pages_checked": 4654,
-    "matches_found": 228
+    "property_pages_checked": 4651,
+    "matches_found": 226
   },
   "properties": [
     {
@@ -3480,29 +3480,6 @@
       "first_seen_at": "2026-12-29T11:34:16.989906+00:00"
     },
     {
-      "url": "https://www.cabrerapropiedades.com.ar/p/7301613-Casa-en-Venta-en-Remedios-De-Escalada-Cordero-363-",
-      "title": "Cabrera Propiedades - Casa en Venta en Remedios De Escalada - Cordero 363",
-      "property_type": "Casa",
-      "price_usd": 139000,
-      "address": "Cordero 363",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 130,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Cabrera Propiedades",
-      "agency_name": "Cabrera Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/116756701_og.jpg",
-        "https://static.tokkobroker.com/pictures/7301613_62258901964076487031304712226755342986143708173082179259385071376844156403564.jpg",
-        "https://static.tokkobroker.com/pictures/7301613_110973083217833561381226764133843499540874376580362948015911400498075295846433.jpg",
-        "https://static.tokkobroker.com/pictures/7301613_15833061622642811900521384803222334194850464191524070636072924302846669307785.jpg",
-        "https://static.tokkobroker.com/pictures/7301613_25252928224537622582967435495940121862747083802585229419101890226676795036912.jpg"
-      ],
-      "first_seen_at": "2026-12-29T13:47:48.648324+00:00"
-    },
-    {
       "url": "https://www.farias-inmobiliaria.com.ar/casa---chalet-venta-chauvin_476085_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Chauvín",
       "property_type": "Chalet",
@@ -3616,29 +3593,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250264/medium/451013_4624288_2025051.jpg"
       ],
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
-    },
-    {
-      "url": "https://www.cabrerapropiedades.com.ar/p/7387516-Casa-en-Venta-en-Banfield-Oeste-Las-Heras-785-Planta-Baja--UF-3-C",
-      "title": "Cabrera Propiedades - Casa en Venta en Banfield Oeste - Las Heras 785 Planta Baja  UF 3 C",
-      "property_type": "Casa",
-      "price_usd": 140000,
-      "address": "Las Heras 785 Planta Baja UF 3 C",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 79,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Cabrera Propiedades",
-      "agency_name": "Cabrera Propiedades",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/109009105_og.jpg",
-        "https://static.tokkobroker.com/pictures/7387516_110154557385589341034712450131726252746780892864680326774985979634485610596186.jpg",
-        "https://static.tokkobroker.com/pictures/7387516_32836093445016310534029410387613659340417990594733098506285217692062484052921.jpg",
-        "https://static.tokkobroker.com/pictures/7387516_43674192908864763158731386015867560532378608393254641598087021284681208982448.jpg",
-        "https://static.tokkobroker.com/pictures/7387516_103101282776432608760113186330833767713192680273947627476563447996499975698644.jpg"
-      ],
-      "first_seen_at": "2026-12-29T13:47:48.648324+00:00"
     },
     {
       "url": "https://www.chbpropiedades.com.ar/p/14538653-Casa-en-Venta-en-Villa-Primera-Importante-propiedad-en-Block---Marconi-esq.-Brandsen",
