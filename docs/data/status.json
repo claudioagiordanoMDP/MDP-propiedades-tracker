@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-29T03:00:27.217507+00:00",
+  "updated_at": "2026-12-29T05:38:41.418817+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 331,
-    "property_pages_checked": 4653,
+    "agencies_responded": 330,
+    "property_pages_checked": 4636,
     "matches_found": 223
   },
   "agencies": [
@@ -406,7 +406,7 @@
       "website": "https://www.bombinapropiedades.com/",
       "platform": "generic",
       "status": "ok",
-      "checked": 5,
+      "checked": 6,
       "matches": 0
     },
     {
@@ -1541,8 +1541,8 @@
       "name": "Inmobiliaria Calvari",
       "website": "https://www.calvari.com.ar/",
       "platform": "tokko",
-      "status": "no_candidates",
-      "checked": 0,
+      "status": "ok",
+      "checked": 18,
       "matches": 0
     },
     {
@@ -3287,7 +3287,7 @@
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
-      "matches": 1
+      "matches": 0
     },
     {
       "name": "Valencia Propiedades",
@@ -3301,8 +3301,8 @@
       "name": "VAN GOOL Bienes Raices",
       "website": "http://www.vangool.com.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
@@ -3413,8 +3413,8 @@
       "name": "VQL Vaquel Bazán",
       "website": "https://www.vqlpropiedades.ar/",
       "platform": "tokko",
-      "status": "ok",
-      "checked": 18,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
