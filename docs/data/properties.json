@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:26:15.345582+00:00",
+  "updated_at": "2026-12-30T19:38:32.826773+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,8 +40,8 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 332,
-    "property_pages_checked": 4671,
+    "agencies_responded": 331,
+    "property_pages_checked": 4647,
     "matches_found": 228
   },
   "properties": [
@@ -1901,29 +1901,6 @@
       "first_seen_at": "2026-12-29T11:34:16.989906+00:00"
     },
     {
-      "url": "https://www.vqlpropiedades.ar/p/15059243-Casa-en-Venta-en-Malvinas-Argentinas",
-      "title": "VQL Real Estate - Casa en Venta en Malvinas Argentinas - Malvinas Argentinas",
-      "property_type": "Casa",
-      "price_usd": 115000,
-      "address": "Malvinas Argentinas",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 162,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "VQL Vaquel Bazán",
-      "agency_name": "VQL Vaquel Bazán",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/15059243_89244973737061162916230653952848982154450509892760711778030447573615504967454_og.jpg",
-        "https://static.tokkobroker.com/pictures/15059243_89244973737061162916230653952848982154450509892760711778030447573615504967454.jpg",
-        "https://static.tokkobroker.com/pictures/15059243_11384190820473950845174798219116378783488502180296801638618267398368650550939.jpg",
-        "https://static.tokkobroker.com/pictures/15059243_33302895563528581840287239798489298928137854828796238391142733650205415506046.jpg",
-        "https://static.tokkobroker.com/pictures/15059243_80545901494074726519617268325111151801295080464001337271308731418978032974311.jpg"
-      ],
-      "first_seen_at": "2026-12-30T17:29:18.851583+00:00"
-    },
-    {
       "url": "https://www.magarzopropiedades.com.ar/venta/mar-del-plata",
       "title": "Propiedades en venta en Mar del Plata, Buenos Aires",
       "property_type": "PH",
@@ -3177,6 +3154,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/446429_5551692_IMG-20250.jpg"
       ],
       "first_seen_at": "2026-12-30T12:29:18.493468+00:00"
+    },
+    {
+      "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474169_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 135000,
+      "address": "Pasteur 2043, Mar del Plata",
+      "bedrooms": 2,
+      "garages": 2,
+      "built_area_m2": 200,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474169_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_3.jpg"
+      ],
+      "first_seen_at": "2026-12-30T19:38:32.826773+00:00"
     },
     {
       "url": "https://www.gmcpropiedades.com/casa---chalet-venta-mar-del-plata_464128_propiedad-inmobiliaria.html",
