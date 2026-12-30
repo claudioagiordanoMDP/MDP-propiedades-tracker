@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:35:50.995669+00:00",
+  "updated_at": "2026-12-30T16:31:39.191150+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 305,
-    "property_pages_checked": 4287,
-    "matches_found": 219
+    "agencies_responded": 295,
+    "property_pages_checked": 4134,
+    "matches_found": 216
   },
   "properties": [
     {
@@ -276,29 +276,6 @@
       "first_seen_at": "2026-12-30T00:23:29.915841+00:00"
     },
     {
-      "url": "http://www.parodigiaquinta.com/p/6756546-Casa-en-Venta-en-Bosque-Alegre-Los-Eucaliptos--8657",
-      "title": "Parodi Giaquinta Propiedades - Casa en Venta en Bosque Alegre - Los Eucaliptos  8657",
-      "property_type": "Casa",
-      "price_usd": 90000,
-      "address": "Los Eucaliptos 8657",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 167,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_name": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/parodi-giaquinta-propiedades-inmobiliaria-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/94468159_og.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_47868813961764414609800181762845625310874835389450679844419951093696071644793.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_28961615194627915673823342568049359042840616258367560443433957634776626689075.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_84663861455180992588580811204006626128995279158111226107327510993021366542342.jpg",
-        "https://static.tokkobroker.com/pictures/6756546_110607036885427043425767835645751772065628436328882164357844554186478391854662.jpg"
-      ],
-      "first_seen_at": "2026-12-30T14:38:44.564990+00:00"
-    },
-    {
       "url": "https://www.bocianpropiedades.com/ph-venta-mar-del-plata_431890_propiedad-inmobiliaria.html",
       "title": "PH en Venta en Mar del Plata",
       "property_type": "PH",
@@ -411,29 +388,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250171/medium/444598_7492925_Tarjeta mensaje de feliz navidad y próspero.png"
       ],
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474152_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
-      "property_type": "Chalet",
-      "price_usd": 94900,
-      "address": "Agua Blanca 3209, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 115,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474152_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474152_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474152_zp_1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474152_zp_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474152_zp_3.jpg"
-      ],
-      "first_seen_at": "2026-12-26T20:16:00.806075+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/ph-venta-centro_472842_propiedad-inmobiliaria.html",
@@ -620,27 +574,27 @@
       "first_seen_at": "2026-12-28T10:40:09.492348+00:00"
     },
     {
-      "url": "http://www.parodigiaquinta.com/p/4606846-Casa-en-Venta-en-Bosque-Alegre-Magallanes-8964",
-      "title": "Parodi Giaquinta Propiedades - Casa en Venta en Bosque Alegre - Magallanes 8964",
-      "property_type": "Casa",
+      "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
+      "title": "VENTA DUPLEX 3 AMB CON GARAGE/PATIO APTO CREDITO - BARRIO CONSTITUCION",
+      "property_type": "Duplex",
       "price_usd": 95000,
-      "address": "Magallanes 8964",
-      "bedrooms": 6,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
       "garages": 2,
-      "built_area_m2": 190,
+      "built_area_m2": 94,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_name": "Parodi Giaquinta Propiedades Inmobiliaria",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/parodi-giaquinta-propiedades-inmobiliaria-mar-del-plata/",
+      "seller": "Vivian Ronzoni Propiedades",
+      "agency_name": "Vivian Ronzoni Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
       "photos": [
-        "https://static.tokkobroker.com/sm_pics/4606846_36282016949712485745191290789296917019037666707474538988977481614504672160594_og.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_36282016949712485745191290789296917019037666707474538988977481614504672160594.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_62987454180165085987833473481755951819059109705687307261308760201007444596663.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_69466359315632476191072904804123227110918887559899984551716867577897163743326.jpg",
-        "https://static.tokkobroker.com/pictures/4606846_59228626282483805745264455536823143456041568383730788180733244801749256262823.jpg"
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MjAyMDI2MTAwMTA5MTM1NC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
+        "https://images.wasi.co/inmuebles/b1090682020261001091354.jpeg",
+        "https://images.wasi.co/empresas/b20221102122917.png",
+        "https://ronzonipropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20230616084735210207.png"
       ],
-      "first_seen_at": "2026-12-29T12:34:18.961963+00:00"
+      "first_seen_at": "2026-12-30T16:31:39.191150+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/casa---chalet-venta-florencio-sanchez_476603_propiedad-inmobiliaria.html",
@@ -1784,29 +1738,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250340/medium/img_470810_854451_3.jpeg"
       ],
       "first_seen_at": "2026-12-30T00:23:29.915841+00:00"
-    },
-    {
-      "url": "https://www.inmueblesbienestar.com.ar/casa---chalet-venta-don-bosco_474561_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Don Bosco",
-      "property_type": "Chalet",
-      "price_usd": 115000,
-      "address": "Garay 5400, Don Bosco",
-      "bedrooms": 5,
-      "garages": 1,
-      "built_area_m2": 149,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Inmuebles Bienestar",
-      "agency_name": "Inmuebles Bienestar",
-      "agency_ficha_url": null,
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250152/medium/img_474561_2024517_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250152/img_474561_2024517_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250152/medium/img_474561_9371017_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250152/medium/img_474561_4057093_3.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250152/medium/img_474561_501388_3.jpg"
-      ],
-      "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
     },
     {
       "url": "https://monteagudopropiedades.com.ar/duplex-venta-mar-del-plata_458716_propiedad-inmobiliaria.html",
@@ -3292,6 +3223,29 @@
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
     },
     {
+      "url": "https://ronzonipropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/9853318",
+      "title": "VENTA CASA(3) AMB. TOTALMENTE RECICLADA - PARQUE LURO",
+      "property_type": "Casa",
+      "price_usd": 135000,
+      "address": "Mar del Plata, Buenos Aires, Argentina",
+      "bedrooms": 2,
+      "garages": 1,
+      "built_area_m2": 90,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Vivian Ronzoni Propiedades",
+      "agency_name": "Vivian Ronzoni Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
+      "photos": [
+        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MzQyMDI2MDUxMzAzMTAzMC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
+        "https://images.wasi.co/inmuebles/b1090683420260513031030.jpeg",
+        "https://images.wasi.co/empresas/b20221102122917.png",
+        "https://ronzonipropiedades.com.ar/images/yellow man.png",
+        "https://images.wasi.co/perfiles/b20230616084735210207.png"
+      ],
+      "first_seen_at": "2026-12-30T16:31:39.191150+00:00"
+    },
+    {
       "url": "https://www.palmapropiedades.com.ar/casa---chalet-venta-parque-luro_472356_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Parque Luro",
       "property_type": "Chalet",
@@ -4229,29 +4183,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250271/medium/435362_844236_2024050.jpg"
       ],
       "first_seen_at": "2026-12-27T22:20:07.088155+00:00"
-    },
-    {
-      "url": "http://www.pelemenepropiedades.com/p/8650776-Casa-en-Venta-en-Los-Pinares-Strobel-al-6300",
-      "title": "Pelemene Propiedades - Casa en Venta en Los Pinares - Strobel al 6300 Prueba WhatsApp",
-      "property_type": "Casa",
-      "price_usd": 150000,
-      "address": "Strobel al 6300",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 160,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Pelemene Propiedades",
-      "agency_name": "Pelemene Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/pelemene-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/134911666_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/9676_Pelemene%20Propiedades/PELEMENE.png",
-        "https://static.tokkobroker.com/pictures/8650776_38491509169721305399311385091449751012672254242384715987867719668850000369073.jpg",
-        "https://static.tokkobroker.com/pictures/8650776_86833820278703734036784178722198662561687006109843561233561356041573965249.jpg",
-        "https://static.tokkobroker.com/pictures/8650776_21489146830918315799678257331460479820024051597085833055199625917426910795932.jpg"
-      ],
-      "first_seen_at": "2026-12-29T12:34:18.961963+00:00"
     },
     {
       "url": "https://soriapropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/10644180",
