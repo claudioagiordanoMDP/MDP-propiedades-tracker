@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:41:32.324341+00:00",
+  "updated_at": "2026-12-30T05:40:30.986376+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -41,7 +41,7 @@
     "agencies_with_website": 430,
     "agencies_scanned": 430,
     "agencies_responded": 331,
-    "property_pages_checked": 4656,
+    "property_pages_checked": 4655,
     "matches_found": 228
   },
   "properties": [
@@ -2598,7 +2598,7 @@
       "property_type": "Chalet",
       "price_usd": 125000,
       "address": "VERGARA 1751, Punta Mogotes",
-      "bedrooms": 2,
+      "bedrooms": 4,
       "garages": 2,
       "built_area_m2": 130,
       "has_patio": true,
