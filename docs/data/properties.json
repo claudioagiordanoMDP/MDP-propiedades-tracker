@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:29:18.851583+00:00",
+  "updated_at": "2026-12-30T18:26:15.345582+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -42,7 +42,7 @@
     "agencies_scanned": 430,
     "agencies_responded": 332,
     "property_pages_checked": 4671,
-    "matches_found": 226
+    "matches_found": 228
   },
   "properties": [
     {
@@ -1466,6 +1466,29 @@
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
     },
     {
+      "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474149_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 110000,
+      "address": "Pacheco de Melo 4586, Mar del Plata",
+      "bedrooms": 3,
+      "garages": 1,
+      "built_area_m2": 108,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474149_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474149_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474149_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474149_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474149_zp_3.jpg"
+      ],
+      "first_seen_at": "2026-12-30T18:26:15.345582+00:00"
+    },
+    {
       "url": "https://www.walterburga.com.ar/casa---chalet-venta-mar-del-plata_433823_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -2476,7 +2499,7 @@
       "property_type": "Chalet",
       "price_usd": 125000,
       "address": "VERGARA 1751, Punta Mogotes",
-      "bedrooms": 4,
+      "bedrooms": 3,
       "garages": 2,
       "built_area_m2": 130,
       "has_patio": true,
@@ -4960,6 +4983,29 @@
         "https://static.tokkobroker.com/pictures/7856716_60182349205810273404432490979087868961618354265791589582011155160708506835671.jpg"
       ],
       "first_seen_at": "2026-12-30T17:29:18.851583+00:00"
+    },
+    {
+      "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474150_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Mar del Plata",
+      "property_type": "Chalet",
+      "price_usd": 160000,
+      "address": "chaco 662, Mar del Plata",
+      "bedrooms": 3,
+      "garages": 2,
+      "built_area_m2": 200,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Barletta propiedades",
+      "agency_name": "Barletta propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474150_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474150_zp_0.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474150_zp_1.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474150_zp_2.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474150_zp_3.jpg"
+      ],
+      "first_seen_at": "2026-12-30T18:26:15.345582+00:00"
     },
     {
       "url": "https://www.barraganpropiedades.com.ar/casa---chalet-venta-punta-mogotes_471259_propiedad-inmobiliaria.html",
