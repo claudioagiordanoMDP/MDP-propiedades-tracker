@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T21:24:59.302420+00:00",
+  "updated_at": "2026-12-31T22:25:36.876906+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 330,
-    "property_pages_checked": 4635,
+    "agencies_responded": 329,
+    "property_pages_checked": 4633,
     "matches_found": 214
   },
   "agencies": [
@@ -2149,8 +2149,8 @@
       "name": "Macaya Administración y Negocios Inmobiliarios",
       "website": "https://inmobiliariamacaya.com/",
       "platform": "wordpress",
-      "status": "ok",
-      "checked": 2,
+      "status": "no_candidates",
+      "checked": 0,
       "matches": 0
     },
     {
