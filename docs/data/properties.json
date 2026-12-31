@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T14:38:58.943747+00:00",
+  "updated_at": "2026-12-31T15:34:48.101640+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -42,7 +42,7 @@
     "agencies_scanned": 430,
     "agencies_responded": 330,
     "property_pages_checked": 4636,
-    "matches_found": 212
+    "matches_found": 209
   },
   "properties": [
     {
@@ -572,29 +572,6 @@
         "https://static.tokkobroker.com/pictures/9478965_14639181546388389468966218120380458139186200031470497986732930560865711004653.jpg"
       ],
       "first_seen_at": "2026-12-31T06:42:01.879151+00:00"
-    },
-    {
-      "url": "https://ronzonipropiedades.com.ar/duplex-venta-barrio-constitucion-mar-del-plata/9319433",
-      "title": "VENTA DUPLEX 3 AMB CON GARAGE/PATIO APTO CREDITO - BARRIO CONSTITUCION",
-      "property_type": "Duplex",
-      "price_usd": 95000,
-      "address": "Mar del Plata, Buenos Aires, Argentina",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 94,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Vivian Ronzoni Propiedades",
-      "agency_name": "Vivian Ronzoni Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
-      "photos": [
-        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MjAyMDI2MTAwMTA5MTM1NC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-        "https://images.wasi.co/inmuebles/b1090682020261001091354.jpeg",
-        "https://images.wasi.co/empresas/b20221102122917.png",
-        "https://ronzonipropiedades.com.ar/images/yellow man.png",
-        "https://images.wasi.co/perfiles/b20230616084735210207.png"
-      ],
-      "first_seen_at": "2026-12-31T03:37:16.591334+00:00"
     },
     {
       "url": "https://www.delduca.com.ar/casa---chalet-venta-parque-luro_470373_propiedad-inmobiliaria.html",
@@ -3155,29 +3132,6 @@
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
     },
     {
-      "url": "https://ronzonipropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/9853318",
-      "title": "VENTA CASA(3) AMB. TOTALMENTE RECICLADA - PARQUE LURO",
-      "property_type": "Casa",
-      "price_usd": 135000,
-      "address": "Mar del Plata, Buenos Aires, Argentina",
-      "bedrooms": 2,
-      "garages": 1,
-      "built_area_m2": 90,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Vivian Ronzoni Propiedades",
-      "agency_name": "Vivian Ronzoni Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
-      "photos": [
-        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MzQyMDI2MDUxMzAzMTAzMC5qcGVnIiwiZWRpdHMiOnsicm90YXRlIjowLCJyZXNpemUiOnsid2lkdGgiOjU1NSwiaGVpZ2h0Ijo0MTYsImZpdCI6ImNvbnRhaW4iLCJiYWNrZ3JvdW5kIjp7InIiOjI1NSwiZyI6MjU1LCJiIjoyNTUsImFscGhhIjoxfX19fQ==",
-        "https://images.wasi.co/inmuebles/b1090683420260513031030.jpeg",
-        "https://images.wasi.co/empresas/b20221102122917.png",
-        "https://ronzonipropiedades.com.ar/images/yellow man.png",
-        "https://images.wasi.co/perfiles/b20230616084735210207.png"
-      ],
-      "first_seen_at": "2026-12-31T03:37:16.591334+00:00"
-    },
-    {
       "url": "https://www.palmapropiedades.com.ar/casa---chalet-venta-parque-luro_472356_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Parque Luro",
       "property_type": "Chalet",
@@ -4321,29 +4275,6 @@
         "https://static.tokkobroker.com/pictures/8377196_70008595855744632578614780585346799537418954620005582664019787449258159956494.jpg"
       ],
       "first_seen_at": "2026-12-22T01:50:02.415994+00:00"
-    },
-    {
-      "url": "https://ronzonipropiedades.com.ar/casa-venta-los-pianres-mar-del-plata/10026814",
-      "title": "VENTA CHALET 5 AMB APTO CREDITO - LOS PINARES",
-      "property_type": "Chalet",
-      "price_usd": 154900,
-      "address": "Mar del Plata, Buenos Aires, Argentina",
-      "bedrooms": 4,
-      "garages": 3,
-      "built_area_m2": 230,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Vivian Ronzoni Propiedades",
-      "agency_name": "Vivian Ronzoni Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vivian-ronzoni-propiedades-mar-del-plata/",
-      "photos": [
-        "https://image.wasi.co/eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMTA5MDY4MTgyMDI2MDYwMzEwNDAxMy5wbmciLCJlZGl0cyI6eyJyb3RhdGUiOjAsInJlc2l6ZSI6eyJ3aWR0aCI6NTU1LCJoZWlnaHQiOjQxNiwiZml0IjoiY29udGFpbiIsImJhY2tncm91bmQiOnsiciI6MjU1LCJnIjoyNTUsImIiOjI1NSwiYWxwaGEiOjF9fX19",
-        "https://images.wasi.co/inmuebles/b1090681820260603104013.png",
-        "https://images.wasi.co/empresas/b20221102122917.png",
-        "https://ronzonipropiedades.com.ar/images/yellow man.png",
-        "https://images.wasi.co/perfiles/b20230616084735210207.png"
-      ],
-      "first_seen_at": "2026-12-31T03:37:16.591334+00:00"
     },
     {
       "url": "http://www.bonomoprop.com.ar/p/14586010-Casa-en-Venta-en-La-Perla-Ituzaingo--al-3600",
