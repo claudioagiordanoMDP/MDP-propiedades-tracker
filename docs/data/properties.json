@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:31:38.689115+00:00",
+  "updated_at": "2026-12-31T18:27:25.135347+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 330,
-    "property_pages_checked": 4636,
-    "matches_found": 212
+    "agencies_responded": 329,
+    "property_pages_checked": 4618,
+    "matches_found": 214
   },
   "properties": [
     {
@@ -549,6 +549,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250376/medium/img_464710_6848178_4.jpeg"
       ],
       "first_seen_at": "2026-12-28T10:40:09.492348+00:00"
+    },
+    {
+      "url": "http://www.parodigiaquinta.com/p/4606846-Casa-en-Venta-en-Bosque-Alegre-Magallanes-8964",
+      "title": "Parodi Giaquinta Propiedades - Casa en Venta en Bosque Alegre - Magallanes 8964",
+      "property_type": "Casa",
+      "price_usd": 95000,
+      "address": "Magallanes 8964",
+      "bedrooms": 6,
+      "garages": 2,
+      "built_area_m2": 190,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Parodi Giaquinta Propiedades Inmobiliaria",
+      "agency_name": "Parodi Giaquinta Propiedades Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/parodi-giaquinta-propiedades-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/4606846_36282016949712485745191290789296917019037666707474538988977481614504672160594_og.jpg",
+        "https://static.tokkobroker.com/pictures/4606846_36282016949712485745191290789296917019037666707474538988977481614504672160594.jpg",
+        "https://static.tokkobroker.com/pictures/4606846_62987454180165085987833473481755951819059109705687307261308760201007444596663.jpg",
+        "https://static.tokkobroker.com/pictures/4606846_69466359315632476191072904804123227110918887559899984551716867577897163743326.jpg",
+        "https://static.tokkobroker.com/pictures/4606846_59228626282483805745264455536823143456041568383730788180733244801749256262823.jpg"
+      ],
+      "first_seen_at": "2026-12-31T18:27:25.135347+00:00"
     },
     {
       "url": "https://www.sendrapropiedades.com/casa---chalet-venta-chauvin_473544_propiedad-inmobiliaria.html",
@@ -4071,6 +4094,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250316/medium/424924_8863881_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nMjAyMjExMDkyODEzMDIyNDg0NjAyMDkzNy5qcGVnIiwiZ.jpg"
       ],
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
+    },
+    {
+      "url": "http://www.pelemenepropiedades.com/p/8650776-Casa-en-Venta-en-Los-Pinares-Strobel-al-6300",
+      "title": "Pelemene Propiedades - Casa en Venta en Los Pinares - Strobel al 6300 Prueba WhatsApp",
+      "property_type": "Casa",
+      "price_usd": 150000,
+      "address": "Strobel al 6300",
+      "bedrooms": 4,
+      "garages": 3,
+      "built_area_m2": 160,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Pelemene Propiedades",
+      "agency_name": "Pelemene Propiedades",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/pelemene-propiedades-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/134911666_og.jpg",
+        "https://static.tokkobroker.com/tfw_images/9676_Pelemene%20Propiedades/PELEMENE.png",
+        "https://static.tokkobroker.com/pictures/8650776_38491509169721305399311385091449751012672254242384715987867719668850000369073.jpg",
+        "https://static.tokkobroker.com/pictures/8650776_86833820278703734036784178722198662561687006109843561233561356041573965249.jpg",
+        "https://static.tokkobroker.com/pictures/8650776_21489146830918315799678257331460479820024051597085833055199625917426910795932.jpg"
+      ],
+      "first_seen_at": "2026-12-31T18:27:25.135347+00:00"
     },
     {
       "url": "https://soriapropiedades.com.ar/casa-venta-parque-luro-mar-del-plata/10644180",
