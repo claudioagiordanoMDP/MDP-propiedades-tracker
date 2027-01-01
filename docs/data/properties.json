@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:31:47.554965+00:00",
+  "updated_at": "2027-01-01T20:24:01.411876+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 330,
-    "property_pages_checked": 4635,
-    "matches_found": 221
+    "agencies_responded": 329,
+    "property_pages_checked": 4617,
+    "matches_found": 222
   },
   "properties": [
     {
@@ -2519,6 +2519,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250053/medium/427817_6946603_eyJidWNrZXQiOiJzdGF0aWN3Iiwia2V5IjoiaW5tdWVibGVzXC9nX2JhcnJpb19sb3Blel9kZV9nb21hcmFfY2hhbGV0XzE2.jpg"
       ],
       "first_seen_at": "2026-12-31T01:46:20.769544+00:00"
+    },
+    {
+      "url": "https://www.carloslucasprop.com.ar/casa---chalet-venta-punta-mogotes_477763_propiedad-inmobiliaria.html",
+      "title": "Casa - Chalet en Venta en Punta Mogotes",
+      "property_type": "Chalet",
+      "price_usd": 125000,
+      "address": "VERGARA 1751, Punta Mogotes",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 130,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Inmobiliaria Carlos Lucas",
+      "agency_name": "Inmobiliaria Carlos Lucas",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/inmobiliaria-carlos-lucas-mar-del-plata/",
+      "photos": [
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_477763_3924381_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/img_477763_3924381_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_477763_6332084_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_477763_5418237_3.jpg",
+        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250079/medium/img_477763_8284525_3.jpg"
+      ],
+      "first_seen_at": "2027-01-01T20:24:01.411876+00:00"
     },
     {
       "url": "https://www.katyacevedo.com.ar/duplex-venta-colinas-de-peralta-ramos_442088_propiedad-inmobiliaria.html",
