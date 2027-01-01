@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-31T23:22:07.728521+00:00",
+  "updated_at": "2027-01-01T00:24:22.962088+00:00",
   "summary": {
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
     "agencies_responded": 330,
-    "property_pages_checked": 4632,
+    "property_pages_checked": 4635,
     "matches_found": 214
   },
   "agencies": [
@@ -459,18 +459,18 @@
     },
     {
       "name": "Cabrera Propiedades",
-      "website": "https://cabrerapropmdq.com/",
-      "platform": "generic",
-      "status": "ok",
-      "checked": 13,
-      "matches": 0
-    },
-    {
-      "name": "Cabrera Propiedades",
       "website": "https://www.cabrerapropiedades.com.ar/",
       "platform": "tokko",
       "status": "ok",
       "checked": 18,
+      "matches": 0
+    },
+    {
+      "name": "Cabrera Propiedades",
+      "website": "https://cabrerapropmdq.com/",
+      "platform": "generic",
+      "status": "ok",
+      "checked": 13,
       "matches": 0
     },
     {
@@ -2198,7 +2198,7 @@
       "website": "http://www.escobedopropiedades.com/",
       "platform": "tokko",
       "status": "ok",
-      "checked": 18,
+      "checked": 17,
       "matches": 1
     },
     {
@@ -2726,7 +2726,7 @@
       "website": "https://alempropiedades.com/",
       "platform": "sitemap",
       "status": "ok",
-      "checked": 14,
+      "checked": 18,
       "matches": 0
     },
     {
