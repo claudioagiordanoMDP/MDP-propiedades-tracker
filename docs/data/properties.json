@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T16:32:50.411641+00:00",
+  "updated_at": "2027-01-01T17:27:03.920127+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 330,
-    "property_pages_checked": 4636,
-    "matches_found": 222
+    "agencies_responded": 319,
+    "property_pages_checked": 4471,
+    "matches_found": 215
   },
   "properties": [
     {
@@ -251,6 +251,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250197/medium/402455_3689776_CBB84C35-4A55-4586.jpeg"
       ],
       "first_seen_at": "2027-01-01T14:37:53.539974+00:00"
+    },
+    {
+      "url": "http://www.parodigiaquinta.com/p/6756546-Casa-en-Venta-en-Bosque-Alegre-Los-Eucaliptos--8657",
+      "title": "Parodi Giaquinta Propiedades - Casa en Venta en Bosque Alegre - Los Eucaliptos  8657",
+      "property_type": "Casa",
+      "price_usd": 90000,
+      "address": "Los Eucaliptos 8657",
+      "bedrooms": 4,
+      "garages": 1,
+      "built_area_m2": 167,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "Parodi Giaquinta Propiedades Inmobiliaria",
+      "agency_name": "Parodi Giaquinta Propiedades Inmobiliaria",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/parodi-giaquinta-propiedades-inmobiliaria-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/94468159_og.jpg",
+        "https://static.tokkobroker.com/pictures/6756546_47868813961764414609800181762845625310874835389450679844419951093696071644793.jpg",
+        "https://static.tokkobroker.com/pictures/6756546_28961615194627915673823342568049359042840616258367560443433957634776626689075.jpg",
+        "https://static.tokkobroker.com/pictures/6756546_84663861455180992588580811204006626128995279158111226107327510993021366542342.jpg",
+        "https://static.tokkobroker.com/pictures/6756546_110607036885427043425767835645751772065628436328882164357844554186478391854662.jpg"
+      ],
+      "first_seen_at": "2027-01-01T17:27:03.920127+00:00"
     },
     {
       "url": "https://www.bocianpropiedades.com/ph-venta-mar-del-plata_431890_propiedad-inmobiliaria.html",
@@ -1397,29 +1420,6 @@
       "first_seen_at": "2026-12-28T23:27:40.179424+00:00"
     },
     {
-      "url": "https://www.dardopropiedades.com/propiedad/85500_ph-en-venta-de-4-dormitorios-en-peralta-ramos-oeste-mundialista/",
-      "title": "PH en venta de 4 dormitorios en Peralta Ramos Oeste/ Mundialista",
-      "property_type": "PH",
-      "price_usd": 109000,
-      "address": "Av. Jacinto Peralta Ramos 505, Peralta Ramos Oeste, Mar del Plata",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 160,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/8/f382cdbf-a8ac-468e-96a8-90ff71736a6d_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/10309/259d6dba-3f61-428c-b740-dc6cce8172cd_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/8/ac6b7451-f957-411f-bc59-2eedac83f21a_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2023/8/e3837bb0-83a7-4a14-9edd-ce52bcf647ac_wm.jpeg"
-      ],
-      "first_seen_at": "2026-12-31T11:31:57.112820+00:00"
-    },
-    {
       "url": "https://www.fulquetpropiedades.com.ar/casa---chalet-venta-la-armonia_473159_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en La Armonía",
       "property_type": "Chalet",
@@ -2178,37 +2178,14 @@
       "first_seen_at": "2027-01-01T01:53:29.461406+00:00"
     },
     {
-      "url": "https://www.dardopropiedades.com/propiedad/184077_ph-en-venta-de-4-ambientes-con-garage-patio-y-terraza-en-barrio-sarmiento/",
-      "title": "PH en venta de 4 ambientes con garage, patio y terraza en Barrio Sarmiento",
-      "property_type": "PH",
-      "price_usd": 120000,
-      "address": "Teodoro Bronzini 1996, Barrio Sarmiento, Mar del Plata",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 170,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/6/6d35ea1e-877f-47f9-b314-d900bbd953b7_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/3231/7acb9c1d-7b4b-46d3-93e6-85d55840c404_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2026/6/07ba6a90-9497-42bc-bdb4-7ffd22c222d0_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2025/10/1e1a4c97-c320-4fb5-acac-5c263f7afb85_wm.jpeg"
-      ],
-      "first_seen_at": "2026-12-31T11:31:57.112820+00:00"
-    },
-    {
       "url": "https://www.echeverriaprop.com/casa---chalet-venta-bernardino-rivadavia_476626_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Bernardino Rivadavia",
       "property_type": "Chalet",
       "price_usd": 120000,
       "address": "primero de mayo 2885, Bernardino Rivadavia",
-      "bedrooms": 2,
+      "bedrooms": 3,
       "garages": 2,
-      "built_area_m2": 430,
+      "built_area_m2": 300,
       "has_patio": true,
       "apto_credito": true,
       "seller": "Echeverría Propiedades",
@@ -2406,29 +2383,6 @@
       "first_seen_at": "2026-12-27T19:25:56.693839+00:00"
     },
     {
-      "url": "https://www.dardopropiedades.com/propiedad/134081_chalet-3-ambientes-con-patio-y-cochera-para-2-autos-barrio-florencio-sanchez/",
-      "title": "Chalet 3 ambientes, con patio y cochera para 2 autos, Barrio Florencio Sánchez",
-      "property_type": "Chalet",
-      "price_usd": 125000,
-      "address": "Nápoles 6381, Sánchez Florencio, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 140,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Dardo Propiedades",
-      "agency_name": "Dardo Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/dardo-propiedades-mar-del-plata/",
-      "photos": [
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2024/9/3c93246a-8c09-4dec-8185-fceb3ccb33a9_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/web-images/2023/5/fdef6de2-4515-4336-9816-e9a2ba6202c5.png",
-        "https://storage.googleapis.com/portales-prod-images/2257/users/10309/259d6dba-3f61-428c-b740-dc6cce8172cd_thumbnail.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2024/9/479aa79a-2905-4a36-a703-e9994bf85b92_wm.jpeg",
-        "https://storage.googleapis.com/portales-prod-images/2257/property-images/2024/9/dd321f03-fbe1-40fa-b1a2-2b6324383c52_wm.jpeg"
-      ],
-      "first_seen_at": "2026-12-31T11:31:57.112820+00:00"
-    },
-    {
       "url": "https://echarrenestudioinmobiliario.com/casa---chalet-venta-mar-del-plata_465644_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -2450,29 +2404,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250085/medium/img_465644_zp_3.jpg"
       ],
       "first_seen_at": "2027-01-01T01:53:29.461406+00:00"
-    },
-    {
-      "url": "http://www.forcicpropiedades.com/p/7641093-PH-en-Venta-en-Punta-Mogotes",
-      "title": "Forcic Propiedades - PH en Venta-Alquiler-Alquiler temporario en Punta Mogotes - Punta Mogotes",
-      "property_type": "PH",
-      "price_usd": 125000,
-      "address": "Punta Mogotes",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 80,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Forcic Propiedades",
-      "agency_name": "Forcic Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/forcic-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/122353496_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/8875_Forcic%20Propiedades/GH5NiESm_2x.jpeg",
-        "https://static.tokkobroker.com/pictures/7641093_10398577005526912369857079039300496323826885136027176124414826959337489954673.jpg",
-        "https://static.tokkobroker.com/pictures/7641093_95549878031565235446564706693043637261931640999859505345248309888866267237916.jpg",
-        "https://static.tokkobroker.com/pictures/7641093_35386546731735513465652097532218495644903772042910644936688602290635676885377.jpg"
-      ],
-      "first_seen_at": "2027-01-01T16:32:50.411641+00:00"
     },
     {
       "url": "https://www.gonzalez-propiedades.com/duplex-venta-constitucion_475207_propiedad-inmobiliaria.html",
@@ -3229,29 +3160,6 @@
       "first_seen_at": "2027-01-01T14:37:53.539974+00:00"
     },
     {
-      "url": "https://www.gagopropiedades.com/p/8071823-Casa-en-Venta-en-Mar-Del-Plata-Gaboto--4700",
-      "title": "Gago Estudio Inmobiliario - Casa en Venta en Mar Del Plata - Gaboto  4700",
-      "property_type": "Casa",
-      "price_usd": 135000,
-      "address": "Gaboto 4700",
-      "bedrooms": 4,
-      "garages": 1,
-      "built_area_m2": 175,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Gago Estudio Inmobiliario",
-      "agency_name": "Gago Estudio Inmobiliario",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/gago-estudio-inmobiliario-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349_og.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_74036573930431740481816597321965174284836888160064561356671250370933228555349.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_57001649547634059835697294703219082212206554094304174865810440211624931950779.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_44136524291448060096945011756788036825118005424223204291489925197447002588638.jpg",
-        "https://static.tokkobroker.com/pictures/8071823_51217314841876774053652681139863813442969698831297956874205462626112261290552.jpg"
-      ],
-      "first_seen_at": "2027-01-01T16:32:50.411641+00:00"
-    },
-    {
       "url": "https://www.gonzalez-propiedades.com/casa---chalet-venta-caisamar_472659_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Caisamar",
       "property_type": "Chalet",
@@ -3434,29 +3342,6 @@
       "first_seen_at": "2027-01-01T14:37:53.539974+00:00"
     },
     {
-      "url": "https://www.giomettipropiedades.com/p/4820971-PH-en-Venta-en-Macrocentro-Rawson-2074",
-      "title": "Giometti Propiedades - PH en Venta en Macrocentro - Rawson 2074",
-      "property_type": "PH",
-      "price_usd": 138000,
-      "address": "Rawson 2074",
-      "bedrooms": 3,
-      "garages": 1,
-      "built_area_m2": 96,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Giometti Propiedades",
-      "agency_name": "Giometti Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/giometti-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/113722223_og.jpg",
-        "https://static.tokkobroker.com/pictures/4820971_108833589861124860064269756975069423927929557927189533074592373417973515095761.jpg",
-        "https://static.tokkobroker.com/pictures/4820971_15259541311008698386567053741151295952181670064822307242767992245104100884401.jpg",
-        "https://static.tokkobroker.com/pictures/4820971_109967073120078277872428529860981565238309447521395733687314562158025732912902.jpg",
-        "https://static.tokkobroker.com/pictures/4820971_85325035973903909313935825486528368028091640684047763186411902950875586910397.jpg"
-      ],
-      "first_seen_at": "2027-01-01T16:32:50.411641+00:00"
-    },
-    {
       "url": "https://www.depaolipropiedades.com.ar/casa---chalet-venta-mar-del-plata_393935_propiedad-inmobiliaria.html",
       "title": "Casa - Chalet en Venta en Mar del Plata",
       "property_type": "Chalet",
@@ -3636,29 +3521,6 @@
         "https://static.tokkobroker.com/pictures/6965934_98484655000529532329842811345996699968956926498325906967129530296227236783466.jpg"
       ],
       "first_seen_at": "2027-01-01T06:45:05.643931+00:00"
-    },
-    {
-      "url": "http://www.goncebateloscalzo.com/p/7995666-Casa-en-Venta-en-Mar-Del-Plata-Falkner-al-6700",
-      "title": "Goncebate Loscalzo Negocios Inmobiliarios - Casa en Venta en Mar Del Plata - Falkner al 6700",
-      "property_type": "Casa",
-      "price_usd": 140000,
-      "address": "Falkner al 6700",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 137,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Goncebate Loscalzo Negocios Inmobiliarios",
-      "agency_name": "Goncebate Loscalzo Negocios Inmobiliarios",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/goncebate-loscalzo-negocios-inmobiliarios-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779_og.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_41678114378137839609640105712628441643995938138377908428450020893399555813779.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_97572032917286767643555950884780811852222141462251307107944499902290708565695.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_59562620172908904741853664349784098973055634922297512402325600089207271648418.jpg",
-        "https://static.tokkobroker.com/w_pics/7995666_38526602220138885804776003484374561055401149198470456671150569624765591312827.jpg"
-      ],
-      "first_seen_at": "2027-01-01T16:32:50.411641+00:00"
     },
     {
       "url": "https://www.inmobiliariacaiani.com.ar/casa---chalet-venta-pompeya_471244_propiedad-inmobiliaria.html",
@@ -4617,29 +4479,6 @@
         "https://static.tokkobroker.com/pictures/7833695_49858682961125828332053644143457680420538705556814003889803401782624398936343.jpg"
       ],
       "first_seen_at": "2027-01-01T15:36:36.230893+00:00"
-    },
-    {
-      "url": "http://www.forcicpropiedades.com/p/8491750-Casa-en-Venta-en-Los-Pinares",
-      "title": "Forcic Propiedades - Casa en Venta en Los Pinares - Los Pinares",
-      "property_type": "Casa",
-      "price_usd": 155000,
-      "address": "Los Pinares",
-      "bedrooms": 4,
-      "garages": 2,
-      "built_area_m2": 180,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Forcic Propiedades",
-      "agency_name": "Forcic Propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/forcic-propiedades-mar-del-plata/",
-      "photos": [
-        "https://static.tokkobroker.com/sm_pics/8491750_46250076580372074714661234571514457800002157086412991331157949495387833785005_og.jpg",
-        "https://static.tokkobroker.com/tfw_images/8875_Forcic%20Propiedades/GH5NiESm_2x.jpeg",
-        "https://static.tokkobroker.com/pictures/8491750_46250076580372074714661234571514457800002157086412991331157949495387833785005.jpg",
-        "https://static.tokkobroker.com/pictures/8491750_9139719205594438065961236215758624788323091492703525553036027379375214434225.jpg",
-        "https://static.tokkobroker.com/pictures/8491750_11658850243335528215797982235576051691103355112455606945756747365415757936198.jpg"
-      ],
-      "first_seen_at": "2027-01-01T16:32:50.411641+00:00"
     },
     {
       "url": "https://www.gmcpropiedades.com/casa---chalet-venta-mar-del-plata_466839_propiedad-inmobiliaria.html",
