@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:42:39.551172+00:00",
+  "updated_at": "2027-01-01T09:38:16.317360+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -40,9 +40,9 @@
     "directory_agencies_total": 430,
     "agencies_with_website": 430,
     "agencies_scanned": 430,
-    "agencies_responded": 327,
-    "property_pages_checked": 4581,
-    "matches_found": 213
+    "agencies_responded": 331,
+    "property_pages_checked": 4653,
+    "matches_found": 214
   },
   "properties": [
     {
@@ -1742,6 +1742,29 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250250/medium/img_461569_6716219_4.jpeg"
       ],
       "first_seen_at": "2026-12-29T11:34:16.989906+00:00"
+    },
+    {
+      "url": "https://www.vqlpropiedades.ar/p/15059243-Casa-en-Venta-en-Malvinas-Argentinas",
+      "title": "VQL Real Estate - Casa en Venta en Malvinas Argentinas - Malvinas Argentinas",
+      "property_type": "Casa",
+      "price_usd": 115000,
+      "address": "Malvinas Argentinas",
+      "bedrooms": 4,
+      "garages": 2,
+      "built_area_m2": 162,
+      "has_patio": true,
+      "apto_credito": true,
+      "seller": "VQL Vaquel Bazán",
+      "agency_name": "VQL Vaquel Bazán",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/vql-vaquel-bazan-mar-del-plata/",
+      "photos": [
+        "https://static.tokkobroker.com/sm_pics/15059243_89244973737061162916230653952848982154450509892760711778030447573615504967454_og.jpg",
+        "https://static.tokkobroker.com/pictures/15059243_89244973737061162916230653952848982154450509892760711778030447573615504967454.jpg",
+        "https://static.tokkobroker.com/pictures/15059243_11384190820473950845174798219116378783488502180296801638618267398368650550939.jpg",
+        "https://static.tokkobroker.com/pictures/15059243_33302895563528581840287239798489298928137854828796238391142733650205415506046.jpg",
+        "https://static.tokkobroker.com/pictures/15059243_80545901494074726519617268325111151801295080464001337271308731418978032974311.jpg"
+      ],
+      "first_seen_at": "2027-01-01T09:38:16.317360+00:00"
     },
     {
       "url": "https://www.magarzopropiedades.com.ar/venta/mar-del-plata",
@@ -4186,7 +4209,7 @@
       "first_seen_at": "2026-12-30T04:41:32.324341+00:00"
     },
     {
-      "url": "https://www.valencia.com.ar/p/7316980-Casa-en-Venta-en-Caisamar-Benito-Juárez--y-Zaccagnini",
+      "url": "http://www.valencia.ar/p/7316980-Casa-en-Venta-en-Caisamar-Benito-Juárez--y-Zaccagnini",
       "title": "Valencia Consultores Inmobiliarios - Casa en Venta en Caisamar - Benito Juárez  y Zaccagnini",
       "property_type": "Casa",
       "price_usd": 150000,
@@ -4196,9 +4219,9 @@
       "built_area_m2": 159,
       "has_patio": true,
       "apto_credito": true,
-      "seller": "Valencia Propiedades",
-      "agency_name": "Valencia Propiedades",
-      "agency_ficha_url": null,
+      "seller": "Valencia Consultores Inmobiliarios",
+      "agency_name": "Valencia Consultores Inmobiliarios",
+      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/valencia-consultores-inmobiliarios-mar-del-plata/",
       "photos": [
         "https://static.tokkobroker.com/sm_pics/108087064_og.jpg",
         "https://static.tokkobroker.com/tfw_images/787_Valencia%20Consultores%20Inmobiliarios/JPG%203.jpg",
@@ -4206,7 +4229,7 @@
         "https://static.tokkobroker.com/pictures/7316980_72361060638341350574986937490567859366607553939325949619019731633794915829640.jpg",
         "https://static.tokkobroker.com/pictures/7316980_87374957352645651335342907309362930683417416079396061158613690817942310581606.jpg"
       ],
-      "first_seen_at": "2027-01-01T08:42:39.551172+00:00"
+      "first_seen_at": "2027-01-01T09:38:16.317360+00:00"
     },
     {
       "url": "https://www.vigo.com.ar/propiedades/chalet-3-ambientes-punta-mogotes",
