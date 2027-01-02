@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:29:31.068210+00:00",
+  "updated_at": "2027-01-02T09:24:23.767381+00:00",
   "source_directory": "https://estudioinmobiliariopropiedades.com.ar/buenos-aires/mar-del-plata/inmobiliarias/",
   "criteria": {
     "operation": "venta",
@@ -42,7 +42,7 @@
     "agencies_scanned": 430,
     "agencies_responded": 330,
     "property_pages_checked": 4635,
-    "matches_found": 212
+    "matches_found": 211
   },
   "properties": [
     {
@@ -2906,29 +2906,6 @@
         "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250334/medium/446429_5551692_IMG-20250.jpg"
       ],
       "first_seen_at": "2027-01-02T03:31:15.092406+00:00"
-    },
-    {
-      "url": "https://barlettapropiedades.com/casa---chalet-venta-mar-del-plata_474169_propiedad-inmobiliaria.html",
-      "title": "Casa - Chalet en Venta en Mar del Plata",
-      "property_type": "Chalet",
-      "price_usd": 135000,
-      "address": "Pasteur 2043, Mar del Plata",
-      "bedrooms": 2,
-      "garages": 2,
-      "built_area_m2": 200,
-      "has_patio": true,
-      "apto_credito": true,
-      "seller": "Barletta propiedades",
-      "agency_name": "Barletta propiedades",
-      "agency_ficha_url": "https://estudioinmobiliariopropiedades.com.ar/ficha/barletta-propiedades-mar-del-plata/",
-      "photos": [
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/medium/img_474169_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_0.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_1.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_2.jpg",
-        "https://imagenes.inmobiliaticaweb.com/imagenes-propiedades/Files/250385/img_474169_zp_3.jpg"
-      ],
-      "first_seen_at": "2026-12-30T19:38:32.826773+00:00"
     },
     {
       "url": "https://www.gmcpropiedades.com/casa---chalet-venta-mar-del-plata_464128_propiedad-inmobiliaria.html",
